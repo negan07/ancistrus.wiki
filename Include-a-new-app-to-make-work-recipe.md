@@ -1,8 +1,8 @@
-Edit work/dirs.mak
+## Edit work/dirs.mak
 
-_Look at the other included apps as example._
+### _Look at the other included apps as example._
 
-Add the related variables in this way:
+### Add the related variables in this way:
 
 `NEWAPP_NAME		:= newapp`
 
@@ -40,18 +40,18 @@ Add the related variables in this way:
 
 `TARLIST			+= $(NEWAPP)`
 
-change NEWAPP with app name and on VER_$(APP_NAME) x.x.x with the app version: 
-follow the opkg documentation for naming and versioning.
+### change NEWAPP with app name and on VER_$(APP_NAME) x.x.x with the app version: 
+### follow the opkg documentation for naming and versioning.
 
-SEC_$(NEWAPP) must have builtin|builtinlib|thirdpartylib|thirdparty depending;
+### SEC_$(NEWAPP) must have builtin|builtinlib|thirdpartylib|thirdparty depending;
 
-DEP_$(NEWAPP) includes the dependencies (the packet needed to make this run): if more than 1, they are separated with comma , (e.g. nvram,iproute2,...);
+### DEP_$(NEWAPP) includes the dependencies (the packet needed to make this run): if more than 1, they are separated with comma , (e.g. nvram,iproute2,...);
 
-DESC_$(NEWAPP) is a summary brief description of the newapp;
+### DESC_$(NEWAPP) is a summary brief description of the newapp;
 
-DIRLIST to append ( += ) newapp into dir list for make treatment: if you build a brand new and you don't include patches on diff dir app don't append it;
+### DIRLIST to append ( += ) newapp into dir list for make treatment: if you build a brand new and you don't include patches on diff dir app don't append it;
 
-TARLIST to append ( += ) newapp downloaded pack into tar list for make treatment: if you don't need to download anything don't append it;
+### TARLIST to append ( += ) newapp downloaded pack into tar list for make treatment: if you don't need to download anything don't append it;
 
-Finally append $(NEWAPP) to either BUILTINLIB or BUILTIN or THIRDPARTYLIB or THIRDPARTY depending.
-e.g.: THIRDPARTY += $(NEWAPP)
+### Finally append $(NEWAPP) to either BUILTINLIB or BUILTIN or THIRDPARTYLIB or THIRDPARTY depending.
+### e.g.: THIRDPARTY += $(NEWAPP)
