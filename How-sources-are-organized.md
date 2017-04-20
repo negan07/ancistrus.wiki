@@ -1,0 +1,94 @@
+# diffs
+Includes patch applied before compiling.
+
+Organized into subdirs.
+
+Patch files must have .diff extension.
+
+Files must be named: 
+`projectname_fwversion_dirname-patchordernum(3dgt)-patchcontent(title).diff` .
+
+Each patch file is assumed to be applied from git root with -p0 option.
+
+Patch dirs:
+
+* apps				
+Built-in apps modifications: it contains subdirs.
+
+* crosstools
+Toolchain modifications adaptations fixes.
+
+* kernel
+Kernel source additions & adaptations.
+
+* misc
+Source makefiles & environmental vars adaptations & modifications.
+
+* uclibc
+Uclibc libs fixes, tunings, adaptations.
+
+* work
+Work-thirdparty dir fixes, tunings, ...: it contains subdirs.
+
+
+# scripts
+The scripts used.
+
+Each script has its own documentation inside itself.
+
+* apply_patch.sh
+Apply source code diff patches before compiling.
+
+* dl_sources.sh
+Download & extract source codes.
+
+* founddiff.sh
+Found code differences between firmware versions.
+
+* git_info.sh
+For commit versioning & changelog usage.
+
+* hostprepare.sh
+Apt download & install necessary packets.
+
+* opkg-utils-x.x.x
+Dir containing packet building scripts & tools.
+
+* receive
+Prepare debug environment on running router.
+
+* startup.sh
+Initialize router for package installations.
+
+* tchainprepare.sh
+Toolchain crosstools extract & patch modifications.
+
+
+# work
+The workjob dir contaning the apps.
+
+
+# Settings.mak
+Includes the main flags, macro aliases, and dir variables.
+
+## DEBUG
+debug mode: compile all packages and apps to be run on router ram (/tmp subdirs) with debug messages and temporary paths: used on debug mode only in addition with _receive_ script.
+
+## LOCAL: 
+to compile tools and apps locally on host PC machine for safer/quicker debug way: generally used in addition with DEBUG flag.
+
+## BUILD: 
+to distinguish between .ipk packages creation and simple install: generally it is already invoked by main Makefile when needed.
+
+
+# work/dirs.mak
+Includes app vars information and apps subdirs var list: a sort of rudimental Config.in for make menuconfig.
+Here apps can be included of excluded from compiling.
+
+
+work/env.mak
+Includes dirs used on package installation, arch-dependent flag used on preprocessing compiling and linking.
+
+
+work/Rules.mak
+Dynamically created at runtime by makefile: don't edit directly.
