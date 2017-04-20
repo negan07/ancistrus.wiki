@@ -1,9 +1,9 @@
 Packages are located in work dir.
 Work dir is divided in 4 main segments:
-* builtinlib			Modified built-in shared libraries.
-* builtin			Modified built-in apps.
-* thirdpartylib			Additional .so libs not included into the original firmware.
-* thirdparty			Additional apps not included into the original firmware.
+* builtinlib: modified built-in shared libraries.
+* builtin: modified built-in apps.
+* thirdpartylib: additional libs not included into the original firmware.
+* thirdparty: additional apps not included into the original firmware.
 
 A possible approach is as follows.
 Distinguish if: 
