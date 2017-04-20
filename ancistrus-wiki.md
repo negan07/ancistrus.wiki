@@ -1,0 +1,1 @@
+A brief explanation on how to understand and treat this repository.
