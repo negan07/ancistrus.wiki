@@ -5,22 +5,39 @@ _Look at the other included apps as example._
 Add the related variables in this way:
 
 `NEWAPP_NAME		:= newapp`
+
 `VER_$(NEWAPP_NAME)	:= x.x.x`
+
 `NEWAPP		:= $(APP_NAME)-$(VER_$(NEWAPP_NAME))`
+
 `NAME_$(NEWAPP)	:= $(NEWAPP_NAME)`
+
 `ifdef DEBUG`
+
 `NAME_$(NEWAPP)	:= $(NEWAPP_NAME)-debug`
+
 `endif`
+
 `VER_$(NEWAPP)		:= $(VER_$(NEWAPP_NAME))`
+
 `DL_$(NEWAPP)		:= https://www.newapp.com`
+
 `TAR_$(NEWAPP)		:= $(NEWAPP).tar.gz`
+
 `HOME_$(NEWAPP)	:= https://www.newapp.com`
+
 `LIC_$(NEWAPP)		:= GPLv2`
+
 `SEC_$(NEWAPP)		:= builtin`
+
 `PRIO_$(NEWAPP)	:= standard`
+
 `DEP_$(NEWAPP)		:= `
+
 `DESC_$(NEWAPP)	:= a useful tool for useful use`
+
 `DIRLIST			+= $(NEWAPP)`
+
 `TARLIST			+= $(NEWAPP)`
 
 change NEWAPP with app name and on VER_$(APP_NAME) x.x.x with the app version: follow the opkg documentation for naming and versioning.
