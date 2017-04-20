@@ -86,9 +86,9 @@ Includes app vars information and apps subdirs var list: a sort of rudimental Co
 Here apps can be included of excluded from compiling.
 
 
-work/env.mak
+## work/env.mak
 Includes dirs used on package installation, arch-dependent flag used on preprocessing compiling and linking.
 
 
-work/Rules.mak
+## work/Rules.mak
 Dynamically created at runtime by makefile: don't edit directly.
