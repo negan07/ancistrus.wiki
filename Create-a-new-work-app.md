@@ -8,9 +8,13 @@ Work dir is divided in 4 main segments:
 
 A possible approach is as follows.
 Distinguish if: 
-1. app/package is already present on netgear's firmware source pack (builtin) (e.g. iproute2, utelnetd, nvram, ...)
-2. app/package not present on netgear's firmware source pack (e.g. netperf, opkg, ...) (thirdparty)
-3. a brand new one is to be created from zero (e.g. ancistrus-core) (thirdparty)
+
+**1. app/package is already present on netgear's firmware source pack (builtin) (e.g. iproute2, utelnetd, nvram, ...)**
+
+**2. app/package not present on netgear's firmware source pack (e.g. netperf, opkg, ...) (thirdparty)**
+
+**3. a brand new one is to be created from zero (e.g. ancistrus-core) (thirdparty)**
+
 
 ## 1) Obtain the original source pack of the app: 
 _be sure to get the same version_ (usually not the last available).
