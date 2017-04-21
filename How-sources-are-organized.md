@@ -28,34 +28,25 @@ Patch dirs:
 # scripts
 The scripts used.
 
-Each script has its own documentation inside itself.
+Each script has its own built documentation inside.
 
-* apply_patch.sh
-Apply source code diff patches before compiling.
+**apply_patch.sh** - Apply source code diff patches before compiling.
 
-* dl_sources.sh
-Download & extract source codes.
+**dl_sources.sh** - Download & extract source codes.
 
-* founddiff.sh
-Found code differences between firmware versions.
+**founddiff.sh** - Found code differences between firmware versions.
 
-* git_info.sh
-For commit versioning & changelog usage.
+**git_info.sh** - For commit versioning & changelog usage.
 
-* hostprepare.sh
-Apt download & install necessary packets.
+**hostprepare.sh** - Apt download & install necessary packets.
 
-* opkg-utils-x.x.x
-Dir containing packet building scripts & tools.
+**opkg-utils-x.x.x** - Dir containing packet building scripts & tools.
 
-* receive
-Prepare debug environment on running router.
+**receive** - Prepare debug environment on running router.
 
-* startup.sh
-Initialize router for package installations.
+**startup.sh** - Initialize router for package installations.
 
-* tchainprepare.sh
-Toolchain crosstools extract & patch modifications.
+**tchainprepare.sh** - Toolchain crosstools extract & patch modifications.
 
 
 # work
