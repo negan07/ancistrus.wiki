@@ -11,12 +11,13 @@ Distinguish if:
 
 **1. app/package is already present on netgear's firmware source pack (builtin) (e.g. iproute2, utelnetd, nvram, ...)**
 
-**2. app/package not present on netgear's firmware source pack (e.g. netperf, opkg, ...) (thirdparty)**
+**2. app/package not present on netgear's firmware source pack (thirdparty) (e.g. netperf, opkg, ...)**
 
-**3. a brand new one is to be created from zero (e.g. ancistrus-core) (thirdparty)**
+**3. a brand new one is to be created from zero (thirdparty) (e.g. ancistrus-core)**
 
 
-## 1) Obtain the original source pack of the app: 
+## 1) App/package is already present on netgear's firmware source pack (builtin/builtinlib)
+Obtain the original source pack of the app: 
 _be sure to get the same version_ (usually not the last available).
 
 Compare with `diff -urN origpack netgearpack > pack.diff` the sources coming from app developers and the one coming from netgear's sources.
@@ -41,7 +42,8 @@ Test the app and when ready diff your own modified app with the original source 
 separate the patch .diff files in a logical way (see the other patches on diff dir as example to follow).
 
 
-## 2) Fetch, download and unpack the latest version of the app.
+## 2) App/package not present on netgear's firmware source pack (thirdparty/thirdpartylib)
+Fetch, download and unpack the latest version of the app.
 
 Then make you own modification to run the app correctly, if needed.
 
@@ -56,6 +58,7 @@ If needed, create the opkg controls script inside the main Makefile (see opkg do
 Test the app and when ready diff your own modified app with the original source app: 
 separate the patch .diff files in a logical way (see the other patches on diff dir as example to follow).
 
-## 3) Create your own app 
+## 3) A brand new one is to be created from zero (thirdparty/thirdpartylib)
+Create your own app 
 
 (typically: bash/awk script or c program), create a Makefile including control files creation for opkg if needed and test it.
