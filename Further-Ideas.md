@@ -2,7 +2,7 @@
 
 * ### Add some more different qos packages.
 
-* ### Add smart usage class priority for services.
+* ### Add qos smart usage class priority for services.
 
 * ### Create more space available for apps.
 
