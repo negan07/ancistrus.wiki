@@ -12,23 +12,17 @@ Each patch file is assumed to be applied from git root with -p0 option.
 
 Patch dirs:
 
-* apps				
-Built-in apps modifications: it contains subdirs.
+**apps** - Built-in apps modifications: it contains subdirs.
 
-* crosstools
-Toolchain modifications adaptations fixes.
+**crosstools** - Toolchain modifications adaptations fixes.
 
-* kernel
-Kernel source additions & adaptations.
+**kernel** - Kernel source additions & adaptations.
 
-* misc
-Source makefiles & environmental vars adaptations & modifications.
+**misc** - Source makefiles & environmental vars adaptations & modifications.
 
-* uclibc
-Uclibc libs fixes, tunings, adaptations.
+**uclibc** - Uclibc libs fixes, tunings, adaptations.
 
-* work
-Work-thirdparty dir fixes, tunings, ...: it contains subdirs.
+**work** - Work-thirdparty dir fixes, tunings, ...: it contains subdirs.
 
 
 # scripts
