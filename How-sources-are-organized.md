@@ -58,10 +58,10 @@ The workjob dir contaning the apps.
 Includes the main flags, macro aliases, and dir variables.
 
 ### DEBUG
-debug mode: compile all packages and apps to be run on router ram (/tmp subdirs) with debug messages and temporary paths: used on debug mode only in addition with _receive_ script.
+debug mode: compile all packages and apps to be run on router ram (/tmp subdirs) with debug messages and temporary paths: used in addition with _receive_ script.
 
 ### LOCAL: 
-to compile tools and apps locally on host PC machine for safer/quicker debug way: generally used in addition with DEBUG flag.
+to compile tools and apps locally on host PC machine generally for safer/quicker debug way: generally used in addition with DEBUG flag.
 
 ### BUILD: 
 to distinguish between .ipk packages creation and simple install: generally it is already invoked by main Makefile when needed.
@@ -69,7 +69,7 @@ to distinguish between .ipk packages creation and simple install: generally it i
 
 ## work/dirs.mak
 Includes app vars information and apps subdirs var list: a sort of rudimental Config.in for make menuconfig.
-Here apps can be included of excluded from compiling.
+Here apps can be included or excluded from compiling.
 
 
 ## work/env.mak
