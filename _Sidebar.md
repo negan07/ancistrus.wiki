@@ -1,1 +1,0 @@
-### [Initialization script **startup.sh**](https://raw.githubusercontent.com/negan07/ancistrus/master/scripts/startup.sh)
