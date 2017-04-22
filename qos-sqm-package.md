@@ -1,4 +1,6 @@
-It a part of **CeroWrt** project, created to minimize buffer-bloat and other stuffs.
+This package is a part of **CeroWrt** project, created to minimize buffer-bloat and other stuffs.
+
+It has been adapted for this router.
 
 _############################################################################_
 
@@ -88,9 +90,47 @@ qos_ipt_mask - Iptables mask (Def. **0xff**).
 
 **qos_htb_quantum_function** - Scale quantum with bandwidth to lower computation cost. Values are: linear / step / other-unknown (Def. **linear**).
 
-All settings can be setup at once with 'anc nvram set qos_enable 1 qos_uplink_rate 400 qos_dwlink_rate 15000 ... VARN VALN'
-Finally, settings must be stored permanently with: 'anc nvram commit' or 'nvram commit' .
-They can also be setup singularly with 'anc nvram set qos_enable 1' 'anc nvram set qos_uplink_rate 400' 'anc nvram set qos_dwlink_rate 15000' ... 'anc nvram set VARN VALN' 'anc nvram commit' .
+## Setup
 
-If you wanna look for previously stored value, type: 'anc nvram get qos_enable qos_uplink_rate qos_dwlink_rate ... VARN'
-or singularly with 'anc nvram get qos_enable' 'anc nvram get qos_uplink_rate' 'anc nvram get qos_dwlink_rate' ... 'anc nvram get VARN' .
+All settings can be setup at once with:
+
+`anc nvram set qos_enable 1 qos_uplink_rate 400 qos_dwlink_rate 15000 ... VARN VALN`
+
+Finally, settings must be stored permanently with: 
+
+`anc nvram commit` or `nvram commit` .
+
+
+They can also be setup singularly with:
+
+
+`anc nvram set qos_enable 1`
+
+`anc nvram set qos_uplink_rate 400`
+
+`anc nvram set qos_dwlink_rate 15000`
+
+...
+
+`anc nvram set VARN VALN`
+
+`anc nvram commit` .
+
+
+If you wanna look for previously stored value, type: 
+
+`anc nvram get qos_enable qos_uplink_rate qos_dwlink_rate ... VARN`
+
+
+or singularly with 
+
+
+`anc nvram get qos_enable`
+
+`anc nvram get qos_uplink_rate`
+
+`anc nvram get qos_dwlink_rate`
+
+...
+
+`anc nvram get VARN` .
