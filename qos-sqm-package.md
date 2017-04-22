@@ -147,3 +147,8 @@ or singularly with
 ...
 
 `anc nvram get VARN` .
+
+
+Reload then qos-sqm typing:
+
+`rc qos restart`
