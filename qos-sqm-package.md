@@ -1,6 +1,6 @@
 It a part of **CeroWrt** project, created to minimize buffer-bloat and other stuffs.
 
-_################################################################################_
+_############################################################################_
 
 _# (Cero3 Shaper)_
 
@@ -12,12 +12,14 @@ _#       Eric Luehrsen_
 
 _#_
 
-_################################################################################_
+_############################################################################_
 
 
 Help related to ancistrus versioning: **0.1.0**
 
-Usage: /usr/sbin/rc_app/rc_qos < start restart stop show stats version help > (< debug >) (< verbose >)
+### Usage
+
+`/usr/sbin/rc_app/rc_qos < start restart stop show stats version help > (< debug >) (< verbose >)`
 
 ## Settings
 
@@ -26,7 +28,7 @@ There are many settings, but the **main** are the most important to know and to 
 
 ### Main
 
-**qos_enable** - 0: disable qos / 1: enable qos. (Default: 0).
+**qos_enable** - 0: disable qos / 1: enable qos. (Default: **0**).
 
 **qos_uplink_rate** - real upload bandwith in kbps (no bearer no max): it can be discovered with `speedtest` or with **network-test** package `betterspeedtest.sh` script. It is the most important parameter, bad setting may bring to qos failure. (Default: **512**).
 
