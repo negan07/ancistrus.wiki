@@ -1,7 +1,11 @@
 This package is a part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
-It has been adapted for this router to minimize **buffer-bloat** issue and **it completely substitute the builtin qos stuff**.
-It includes **sch_fq_codel** kernel module, **act_ipt** & **cls_flow** (see the repository code).
+It has been adapted for this router to minimize its **buffer-bloat** issue.
+
+**It completely substitute the builtin qos stuff**.
+
+It includes also  **sch_fq_codel** kernel module, **act_ipt** & **cls_flow** (see the repository code).
+
 
 Some Docs:
 
