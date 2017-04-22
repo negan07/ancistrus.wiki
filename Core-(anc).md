@@ -1,5 +1,5 @@
 ## General
-**Core** (**ancistrus-core**) can be threated as a bridge between original firmware and work modifications.
+**Core** (**ancistrus-core**) `anc` can be considered as a bridge between original firmware and work modifications.
 
 Actually it includes all the nvram settings treatments included into modified lbscnvram: in the future can contain web gui code and other stuffs.
 
