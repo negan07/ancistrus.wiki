@@ -20,7 +20,7 @@ All settings can be setup at once with:
 
 Finally, settings must be stored permanently with: 
 
-`anc nvram commit' or 'nvram commit` .
+`anc nvram commit` or `nvram commit` .
 
 
 They can also be setup singularly with:
