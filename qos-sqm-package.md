@@ -1,6 +1,15 @@
-This package is a part of **CeroWrt** project, created to minimize buffer-bloat and other stuffs.
+This package is a part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
-It has been adapted for this router.
+It has been adapted for this router to minimize **buffer-bloat** issue and **it completely substitute the builtin qos stuff**.
+It includes **sch_fq_codel** kernel module, **act_ipt** & **cls_flow** (see the repository code).
+
+Some Docs:
+
+[https://github.com/tohojo/sqm-scripts](https://github.com/tohojo/sqm-scripts)
+
+[https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/](https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/)
+
+
 
 _############################################################################_
 
