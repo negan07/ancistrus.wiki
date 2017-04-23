@@ -8,7 +8,8 @@ Some **opkg** Docs:
 
 [https://wiki.openwrt.org/doc/techref/opkg](https://wiki.openwrt.org/doc/techref/opkg)
 
-** Libarchive
+
+## Libarchive
 
 The **opkg** binary contains statically inside the **archive** lib, needed to treat the compressed archives inside **.ipk** packages.
 
@@ -17,7 +18,7 @@ Some **libarchive** Docs
 [http://www.libarchive.org/](http://www.libarchive.org/)
 
 
-** Zlib
+## Zlib
 
 **Libarchive** in turn contains statically inside the **zlib** lib needed to let the utility work with **.gz** compression format. 
 
