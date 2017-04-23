@@ -1,3 +1,5 @@
+_Doc related to package version: **0.1.0** ._
+
 ## General
 **Core** (**ancistrus-core**) `anc` can be considered as a bridge between original firmware and work modifications.
 
