@@ -9,15 +9,15 @@ It initializes router for package installations downloading and installing **opk
 
 ## How to obtain startup.sh script
 
-Web-login the router and enable debug mode. 
+Web-login the router and enable **debug mode**. 
 
 With the default lan ip setting:
 
 [http://192.168.0.1/setup.cgi?todo=debug](http://192.168.0.1/setup.cgi?todo=debug)
 
-telnet the router (login: root):
+**telnet** the router ( login: **root** ):
 
-execute the following console command
+Execute the following console commands:
 
 `cd /etc`
 
