@@ -8,7 +8,7 @@ It requires the installation of one of the latest version of **iproute2** ( with
 
 Installation of **iproute2** is automatic when installing **qos-sqm** because it is included into the package dependencies.
 
-**It completely substitute the builtin qos stuff**.
+**It completely substitute the builtin qos stuff** and supports both **ingress** and **egress** modes.
 
 It includes also  **sch_fq_codel** kernel module, **act_ipt** & **cls_flow** (see the repository code).
 
