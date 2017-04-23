@@ -36,7 +36,7 @@ Follow the instructions on terminal.
 The script act in this way:
 
 * Download a file called **opkg.zip** from this repository and extract it on router ram: 
-* the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
+the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
 
 * Update the repository packages index list.
 
