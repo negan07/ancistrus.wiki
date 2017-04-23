@@ -1,3 +1,5 @@
+_Doc related to package version: **0.1.0** ._
+
 This package is a part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
 It has been adapted for this router to minimize its **buffer-bloat** issue.
@@ -29,8 +31,6 @@ _#_
 
 _############################################################################_
 
-
-Help related to ancistrus versioning: **0.1.0**
 
 ### Usage
 
