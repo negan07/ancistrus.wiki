@@ -50,7 +50,7 @@ Used in conjuntion with general netgear code builtin command `rc qos` for automa
 
 ### Other recipes
 
-**/usr/sbin/rc_app/rc_qos show **: show class & filter in use.
+**/usr/sbin/rc_app/rc_qos show** : show class & filter in use.
 
 **/usr/sbin/rc_app/rc_qos stats**: show class & filter in use with the related statistics.
 
