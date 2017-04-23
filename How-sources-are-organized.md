@@ -1,3 +1,21 @@
+# git root dir
+
+## Makefile
+Type `make help` to see the make help recipe usage.
+
+## Settings.mak
+Includes the main flags, macro aliases, and dir variables.
+
+### DEBUG
+debug mode: compile all packages and apps to be run on router ram (/tmp subdirs) with debug messages and temporary paths: used in addition with _receive_ script.
+
+### LOCAL: 
+to compile tools and apps locally on host PC machine generally for safer/quicker debug way: generally used in addition with DEBUG flag.
+
+### BUILD: 
+to distinguish between .ipk packages creation and simple install: generally it is already invoked by main Makefile when needed.
+
+
 # diffs
 Includes patch applied before compiling.
 
@@ -54,19 +72,6 @@ Each script has its own built documentation inside.
 The workjob dir contaning the apps.
 
 
-## Settings.mak
-Includes the main flags, macro aliases, and dir variables.
-
-### DEBUG
-debug mode: compile all packages and apps to be run on router ram (/tmp subdirs) with debug messages and temporary paths: used in addition with _receive_ script.
-
-### LOCAL: 
-to compile tools and apps locally on host PC machine generally for safer/quicker debug way: generally used in addition with DEBUG flag.
-
-### BUILD: 
-to distinguish between .ipk packages creation and simple install: generally it is already invoked by main Makefile when needed.
-
-
 ## work/dirs.mak
 Includes app vars information and apps subdirs var list: a sort of rudimental Config.in for make menuconfig.
 Here apps can be included or excluded from compiling.
@@ -79,6 +84,3 @@ Includes dirs used on package installation, arch-dependent flag used on preproce
 ## work/Rules.mak
 Dynamically created at runtime by makefile: don't edit directly.
 
-
-## Makefile
-Type `make help` to see the make help recipe usage.
