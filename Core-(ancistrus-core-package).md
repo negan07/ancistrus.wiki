@@ -8,7 +8,7 @@ Type `anc` for general help.
 Type `anc nvram` for nvram detailed help.
 
 ## Usage
-Use `anc` for generic setting storage into `/config/nvram` (mtd3) permanent settings.
+Use `anc nvram < option >` for generic setting manipulation and permanent storage. See the related usage help.
 
 ## Examples
 
@@ -60,15 +60,19 @@ or singularly with
 
 ## Other settings usage
 
-libscnvram has been updated with more internal options making setting treatment easier & more flexible.
+### Nvram structure explanation
 
-Nvram settings are organized into a binary file ( `/tmp/nvram` ) containing a list of var=value separated by **NULL** endofstring (**\0**) char. 
+**libscnvram** has been updated with more internal options making setting treatment easier & more flexible.
+
+Nvram settings are included into a binary file ( `/tmp/nvram` ) containing a list of var=value separated by **NULL** endofstring (**\0**) char. 
+
+This file is loaded from a dedicated flash partition (mounted in `/config/nvram` ) by `nvram init` and then mounted into ram ( `/tmp` ).
 
 At the end of the nvram file there's another **NULL** (so last 2 chars are **NULLNULL**).
 
 `var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_script=simple.qosNULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL`
 
-Each var can also be compund of subvars.
+Each var can also be compound of subvars.
 
 Each subvar is separated by **\1** char (separator) at the end: 
 first subval doesn't start with **\1** and the last doesn't finish with **\1**. 
@@ -77,28 +81,34 @@ So a var with a single subvar is equivalent to a simple var.
 
 `varlist=var1\1var2\1var3\1...varn`
 
+The volatile settings `/tmp/nvram` are saved permanently into its flash partition by `nvram commit` .
+
+There is also another nvram file, volatile only, called `/tmp/nvram.bcm` dedicated to broadcom settings: generally not needed for this use.
+
 
 ### Options
 
 
-**show**:  nvram name=value list & status.
+**anc nvram show**:  nvram name=value list & status.
 
-**get var1 var2 ... varn**:  get a var series: output is ready for `eval` cmd (var1=val1 var2=val2 ... varn=valn).
+**anc nvram get var1 var2 ... varn**:  get a var series: output is ready for `eval` cmd (var1=val1 var2=val2 ... varn=valn).
 
-**SET var1 val1 var2 val2 ... varn valn**:  set vars (on ram only).
+**anc nvram set var1 val1 var2 val2 ... varn valn**:  set vars.
 
-**unset var1 var2 ... varn**:  unset vars (on ram only).
+**anc nvram unset var1 var2 ... varn**:  unset vars.
 
-**add/append varlist subval1 subval2 .. subvaln**:  append subvars at the end of the queue (on ram only): if var not existing, create it, if val already existing shift at last.
+**anc nvram add varlist subval1 subval2 .. subvaln**:  append subvars at the end of the queue: if var not existing, create it, if val already existing shift at last.
+
+**anc nvram append varlist subval1 subval2 .. subvaln**: same as `anc nvram add` .
 	
-**delete varlist subval1 subval2 .. subvaln**:  delete a subvar (on ram only): if not existing, do nothing.
+**anc nvram delete varlist subval1 subval2 .. subvaln**:  delete a subvar: if not existing, do nothing.
 
-**insert varlist subval1 subval2 .. subvaln**:  insert a subvar at the beginning of the queue (on ram only): if varlist not existing, create it, if subval already existing, shift as first.
+**anc nvram insert varlist subval1 subval2 .. subvaln**:  insert a subvar at the beginning of the queue: if varlist not existing, create it, if subval already existing, shift as first.
 
-**change varlist subval1 subval2 ... subvalm subvaln**:  make a substitution of a subval1 with a new one subval2 (on ram only): if varlist or subval1 not existing or subval1==subval2, do nothing.
+**anc nvram change varlist subval1 subval2 ... subvalm subvaln**:  make a substitution of a subval1 with a new one subval2: if varlist or subval1 not existing or subval1==subval2, do nothing.
 		
-**reset**:  reset to default settings (on ram only).
+**anc nvram reset**:  reset to default settings.
 
-**init**:  load nvram from flash: use with caution, will delete all settings not already committed.
+**anc nvram init**:  load nvram from flash: use with caution, will delete all settings not already committed.
 
-**commit**:  save settings permanently to flash (equivalent of `nvram commit`).
+**anc nvram commit**:  save settings permanently to flash (equivalent of `nvram commit`).
