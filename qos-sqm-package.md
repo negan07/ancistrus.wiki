@@ -161,6 +161,10 @@ They can also be setup singularly with:
 
 `anc nvram commit` .
 
+Reload then qos-sqm by typing:
+
+`rc qos restart`
+
 
 If you wanna look for previously stored value, type: 
 
@@ -179,8 +183,3 @@ or singularly with
 ...
 
 `anc nvram get VARN` .
-
-
-Reload then qos-sqm typing:
-
-`rc qos restart`
