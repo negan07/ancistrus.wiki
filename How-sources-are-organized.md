@@ -78,3 +78,7 @@ Includes dirs used on package installation, arch-dependent flag used on preproce
 
 ## work/Rules.mak
 Dynamically created at runtime by makefile: don't edit directly.
+
+
+## Makefile
+Type `make help` to see the make help recipe usage.
