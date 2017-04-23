@@ -36,6 +36,36 @@ _############################################################################_
 
 `/usr/sbin/rc_app/rc_qos < start restart stop show stats version help > (< debug >) (< verbose >)`
 
+
+### Main recipes
+
+Used in conjuntion with general netgear code builtin command `rc qos` for automating startup .
+
+**rc qos start** : stop and start qos-sqm; remove qdisc class & netfilter rules then build them all.
+
+**rc qos restart** : same as `rc qos start` .
+
+**rc qos stop** : stop qos-sqm: remove qdisc class & netfilter rules.
+
+
+### Other recipes
+
+**/usr/sbin/rc_app/rc_qos show **: show class & filter in use.
+
+**/usr/sbin/rc_app/rc_qos stats**: show class & filter in use with the related statistics.
+
+**/usr/sbin/rc_app/rc_qos version**: versioning and help usage.
+
+**/usr/sbin/rc_app/rc_qos help**: same as `/usr/sbin/rc_app/rc_qos version` .
+
+
+To debug the scripts, in addition with previous there are this 2 last options ( _use as lasts in order_ ):
+
+**debug **: during scripts execution it creates a debug temporary file `/tmp/qosdebug.log` for debug purpose usage.
+
+**verbose**: _used only in addition with debug parameter_  it shows pedantic messages during scripts execution. 
+
+
 ## Settings
 
 There are many settings, but the **main** are the most important to know and to be modified for best usage.
