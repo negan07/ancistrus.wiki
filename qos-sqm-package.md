@@ -63,7 +63,7 @@ Used in conjuntion with general netgear code builtin command `rc qos` for automa
 
 To debug the scripts, in addition with previous there are this 2 last options ( _use as lasts in order_ ):
 
-** debug **: during scripts execution it creates a debug temporary file `/tmp/qosdebug.log` for debug purpose usage.
+**debug**: during scripts execution it creates a debug temporary file `/tmp/qosdebug.log` for debug purpose usage.
 
 **verbose**: _used only in addition with debug parameter_  it shows pedantic messages during scripts execution. 
 
