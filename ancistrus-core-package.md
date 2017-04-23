@@ -15,11 +15,11 @@ The package updates also the **rcS** router startup script (making a backup of t
 
 The most important are:
 
-* update of the /etc/passwd root password in place of no password login of the debug mode.
+* update of the **/etc/passwd** root password in place of no password login of the debug mode.
 
-* deactivation of the non root user login making the router console access more sure.
+* deactivation of the **non root user login** making the router console access more sure.
 
-* activation of the telnet access directly without passing through the web url injection debug mode.
+* activation of the **telnet** access directly without passing through the web url injection debug mode.
 
 
 ## Usage
