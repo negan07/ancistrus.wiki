@@ -9,6 +9,19 @@ Type `anc` for general help.
 
 Type `anc nvram` for nvram detailed help.
 
+## rcS
+
+The package updates also the **rcS** router startup script (making a backup of the original **rcS.orig** ) adding some features at boot stage.
+
+The most important are:
+
+* update of the /etc/passwd root password in place of no password login of the debug mode.
+
+* deactivation of the non root user login making the router console access more sure.
+
+* activation of the telnet access directly without passing through the web url injection debug mode.
+
+
 ## Usage
 Use `anc nvram < option >` for generic setting manipulation and permanent storage. See the related usage help.
 
