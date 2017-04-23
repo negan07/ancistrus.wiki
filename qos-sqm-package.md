@@ -4,6 +4,10 @@ This package is a part of **sqm-scripts** **CeroWrt** project, created to minimi
 
 It has been adapted for this router to minimize its **buffer-bloat** issue.
 
+It requires the installation of one of the latest version of **iproute2** ( with necessary patches) supporting fq_codel inside and more.
+
+Installation of **iproute2** is automatic when installing **qos-sqm** because it is included into the package dependencies.
+
 **It completely substitute the builtin qos stuff**.
 
 It includes also  **sch_fq_codel** kernel module, **act_ipt** & **cls_flow** (see the repository code).
@@ -14,6 +18,8 @@ Some Docs:
 [https://github.com/tohojo/sqm-scripts](https://github.com/tohojo/sqm-scripts)
 
 [https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/](https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/)
+
+[https://wiki.linuxfoundation.org/networking/iproute2](https://wiki.linuxfoundation.org/networking/iproute2)
 
 
 
