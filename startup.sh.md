@@ -35,14 +35,14 @@ Follow the instructions on terminal.
 
 The script act in this way:
 
-Download a file called **opkg.zip** from this repository and extract it on router ram: 
-the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
+* Download a file called **opkg.zip** from this repository and extract it on router ram: 
+* the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
 
-Update the repository packages index list.
+* Update the repository packages index list.
 
-Install **opkg** itself to flash.
+* Install **opkg** itself to flash.
 
-Deletes the temporary files from router ram.
+* Deletes the temporary files from router ram.
 
-Script can be deleted after finishing.
+* Script can be deleted after finishing.
 
