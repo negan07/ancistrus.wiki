@@ -44,5 +44,5 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 
 * Deletes the temporary files from router ram.
 
-* Script can be deleted after finishing.
+* The **startup.sh** script can be deleted after finishing.
 
