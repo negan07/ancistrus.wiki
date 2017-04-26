@@ -4,7 +4,7 @@ This package is a part of **sqm-scripts** **CeroWrt** project, created to minimi
 
 It has been adapted for this router to minimize its **buffer-bloat** issue.
 
-It requires the installation of one of the latest version of **iproute2** ( with necessary patches) supporting fq_codel inside and more.
+It requires the installation of one of the latest version of **iproute2** ( with necessary patches) supporting **fq_codel** algorithm and other needed features.
 
 Installation of **iproute2** is automatic when installing **qos-sqm** because it is included into the package dependencies.
 
