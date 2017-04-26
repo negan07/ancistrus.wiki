@@ -167,7 +167,7 @@ They can also be setup singularly with:
 
 `anc nvram commit` .
 
-Reload then qos-sqm by typing:
+Reload then **qos-sqm** by typing:
 
 `rc qos restart`
 
@@ -189,3 +189,12 @@ or singularly with
 ...
 
 `anc nvram get VARN` .
+
+
+### Setup with web-gui
+
+You can only setup `qos_uplink_rate` Kbps value and `enable/disable` **qos-sqm** with the related **gui web interface page** (tick/untick **enable qos**). 
+
+At this stage, other settings ( `qos_dwlink_rate`, `qos_script`, ... ) seen before must be setup by **terminal console** only. 
+
+**N.B.**: the other class settings and services present in the gui web page won't affect **qos-sqm**: it doesn't use the NG original classification method.
