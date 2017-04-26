@@ -135,7 +135,7 @@ Consider that ingress=download, egress=upload.
 
 **qos_codel_target** - Target of 5ms is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated (Def. **5ms**).
 
-qos_ipt_mask - Iptables mask (Def. **0xff**).
+**qos_ipt_mask** - Iptables mask (Def. **0xff**).
 
 **qos_shaper_burst** - 1: set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded / 0: Default Burst, HTB will use MTU plus shipping and handling. (Def. **1**).
 
