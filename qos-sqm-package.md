@@ -62,7 +62,7 @@ Used in conjuntion with general netgear code builtin command `rc qos` for automa
 
 **/usr/sbin/rc_app/rc_qos version**: versioning and help usage.
 
-**/usr/sbin/rc_app/rc_qos help**: same as `/usr/sbin/rc_app/rc_qos version` .
+**/usr/sbin/rc_app/rc_qos help**: same as **version** .
 
 
 ### Debug
