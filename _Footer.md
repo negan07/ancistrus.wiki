@@ -1,3 +1,3 @@
 **[HOMEPAGE URL](https://negan07.github.io/ancistrus/)**
 
-**[DOWNLOAD INITIALIZATION SCRIPT](https://raw.githubusercontent.com/negan07/ancistrus/master/scripts/startup.sh)**
+**[DOWNLOAD INITIALIZATION SCRIPT](https://negan07.github.io/ancistrus/scripts/ancistrus-arm-D7000/startup.sh)**
