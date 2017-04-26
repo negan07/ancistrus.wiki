@@ -3,7 +3,7 @@ _Doc related to package version: **0.1.0** ._
 ## General
 **Core** (**ancistrus-core**) `anc` can be considered as a bridge between original firmware and work modifications.
 
-Actually it includes all the nvram settings treatments included into modified lbscnvram: in the future can contain web gui code and other stuffs.
+Actually it includes all the nvram settings treatments included into modified **libscnvram.so** : in the future can contain web gui code and other stuffs.
 
 Type `anc` for general help.
 
