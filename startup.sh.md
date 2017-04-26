@@ -1,4 +1,4 @@
-The startup.sh script must be downloaded into running router at the `/etc` dir.
+The **startup.sh** script must be downloaded into running router at the `/etc` dir.
 
 See also the documentation inside the script itself.
 
