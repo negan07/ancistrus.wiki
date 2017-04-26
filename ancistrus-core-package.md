@@ -89,7 +89,10 @@ At the end of the nvram file there's another **NULL** (so last 2 chars are **NUL
 
 `var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_script=simple.qosNULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL`
 
-Each var can also be compound of subvars.
+
+### Nvram subvalues
+
+Each nvram var can also be compound of **subvars**.
 
 Each subvar is separated by **\1** char (separator) at the end: 
 first subval doesn't start with **\1** and the last doesn't finish with **\1**. 
@@ -98,9 +101,15 @@ So a var with a single subvar is equivalent to a simple var.
 
 `varlist=var1\1var2\1var3\1...varn`
 
+
+### Nvram commit changes
+
 The volatile settings `/tmp/nvram` are saved permanently into its flash partition by `nvram commit` .
 
-There is also another nvram file, volatile only, called `/tmp/nvram.bcm` dedicated to broadcom settings: generally not needed for this use.
+
+### Other nvram files
+
+There is also another nvram file, volatile only, called `/tmp/nvram.bcm` dedicated to broadcom settings: generally not needed for this usage.
 
 
 ### Options
