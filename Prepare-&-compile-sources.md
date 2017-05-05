@@ -49,7 +49,7 @@ Typing: `make` will begin all the building stage.
 * Download Netgear firmware sources including toolchain;
 * Patch & compile the toolchain;
 * Patch & compile kernel & original netgear sources;
-* Download & patch work thirdparty apps from this repository;
+* Download & patch work dir thirdparty apps;
 * Make work thirdparty apps;
 * Build an opkg local bin app & use it to offline-install work thirdparty packages on target netgear sources;
 * Prepare & build the .img firmware with the included work thirdparty modifications.
