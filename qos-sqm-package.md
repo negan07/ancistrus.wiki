@@ -45,7 +45,7 @@ _############################################################################_
 
 ### Main recipes
 
-Used in conjuntion with general netgear code builtin command `rc qos` for automating startup .
+Used in conjuntion with general netgear code builtin command `rc qos` including startup .
 
 **rc qos start** : stop and start qos-sqm; remove qdisc class & netfilter rules then build them all.
 
