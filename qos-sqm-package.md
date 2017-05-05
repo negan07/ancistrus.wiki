@@ -95,9 +95,9 @@ There are many settings, but the **main** are the most important to know and to 
 Default values should commonly satisfy: change them only if you know what to do. 
 Consider that ingress=download, egress=upload. 
 
-**qos_disc** - The qos disc sched algorithm used (the related sched .ko module must be present and loaded): fq_codel is the recommended for most usage (Default: **fq_codel**).
+**qos_disc** - the qos disc sched algorithm used (the related sched .ko module must be present and loaded): fq_codel is the recommended for most usage (Default: **fq_codel**).
 
-**qos_llam** - Link layer adjustment method. Values are: htb_private / tc_stab (default is tc_stab). (Def. **default**).
+**qos_llam** - link layer adjustment method. Values are: htb_private / tc_stab (default is tc_stab). (Def. **default**).
 
 **qos_llayer** - adsl link layer (Def. **none**).
 
@@ -109,37 +109,37 @@ Consider that ingress=download, egress=upload.
 
 **qos_stab_tsize** - as it is (Def. **512**).
 
-**qos_autoflow** - 1: Limit the number of flows / 0: The default of 1024 will be used for all Xfq_codel qdiscs (Def. **0**).
+**qos_autoflow** - 1: limit the number of flows / 0: the default of 1024 will be used for all Xfq_codel qdiscs (Def. **0**).
 
 **qos_limit** - as it is (Def. **1001**).
 
-**qos_ilimit** - Ingress limit (Def. **void**).
+**qos_ilimit** - ingress limit (Def. **void**).
 
-**qos_elimit** - Egress limit (Def. **void**).
+**qos_elimit** - egress limit (Def. **void**).
 
-**qos_itarget** - Ingress target (Def. **void**).
+**qos_itarget** - ingress target (Def. **void**).
 
-**qos_etarget** - Egress target (Def. **void**).
+**qos_etarget** - egress target (Def. **void**).
 
-**qos_iecn** - Ingress Explicit Congestion Notification (Def. **ECN**).
+**qos_iecn** - ingress Explicit Congestion Notification (Def. **ECN**).
 
-**qos_eecn** - Egress Explicit Congestion Notification (Def. **NOECN**).
+**qos_eecn** - egress Explicit Congestion Notification (Def. **NOECN**).
 
-**qos_zero_dscp_ingress** - 1: Squashing differentiated services code points (DSCP) from ingress / 0: Keeping differentiated services code points (DSCP) from ingress. (Def. **1**).
+**qos_zero_dscp_ingress** - 1: squashing differentiated services code points (DSCP) from ingress / 0: keeping differentiated services code points (DSCP) from ingress. (Def. **1**).
 
-**qos_ignore_dscp_ingress** - 1: Do not perform DSCP based filtering on ingress. (1-tier classification) / 0: Perform DSCP based filtering on ingress. (3-tier classification) (Def. **1**).
+**qos_ignore_dscp_ingress** - 1: do not perform DSCP based filtering on ingress. (1-tier classification) / 0: perform DSCP based filtering on ingress. (3-tier classification) (Def. **1**).
 
-**qos_idisc_opts** - Other ingress qdisc options (Def. **void**).
+**qos_idisc_opts** - other ingress qdisc options (Def. **void**).
 
-**qos_edisc_opts** - Other egress qdisc options (Def. **void**).
+**qos_edisc_opts** - other egress qdisc options (Def. **void**).
 
-**qos_codel_target** - Target of 5ms is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated (Def. **5ms**).
+**qos_codel_target** - target of 5ms is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated (Def. **5ms**).
 
-**qos_ipt_mask** - Iptables mask (Def. **0xff**).
+**qos_ipt_mask** - iptables mask (Def. **0xff**).
 
-**qos_shaper_burst** - 1: set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded / 0: Default Burst, HTB will use MTU plus shipping and handling. (Def. **1**).
+**qos_shaper_burst** - 1: set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded / 0: default Burst, HTB will use MTU plus shipping and handling. (Def. **1**).
 
-**qos_htb_quantum_function** - Scale quantum with bandwidth to lower computation cost. Values are: linear / step / other-unknown (Def. **linear**).
+**qos_htb_quantum_function** - scale quantum with bandwidth to lower computation cost. Values are: linear / step / other-unknown (Def. **linear**).
 
 ## Setup
 
