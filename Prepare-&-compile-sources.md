@@ -37,7 +37,7 @@ Type: `make help` to see the make options.
 
 In particular: `make prepare_host`
 
-could help installing the packets needed to compile successfully
+could help installing the packets needed to compile sources successfully.
 
 
 
