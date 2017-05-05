@@ -2,7 +2,11 @@
 
 This repository has been developed with an Intel I5 Ivy Bridge Pc Machine with Intel Virtualizazion support enabled.
 
-OS used for developing & compiling: **unix** based **ubuntu yakkety x64** (all **Debian** based **unix** OS should work as well) over VMware running on W10.
+OS used for developing & compiling: 
+
+**unix** based **ubuntu yakkety x64** 
+
+(all **Debian** based **unix** OS should work as well) over **VMware** running on **W10**.
 
 Some links:
 
