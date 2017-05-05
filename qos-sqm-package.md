@@ -10,7 +10,7 @@ Installation of **iproute2** is automatic when installing **qos-sqm** because it
 
 **It completely substitute the builtin qos stuff** and supports both **ingress** and **egress** modes.
 
-It includes also  **sch_fq_codel** kernel module, **act_ipt** & **cls_flow** (see the repository code).
+It includes also  **sch_fq_codel**, **act_ipt** & **cls_flow** kernel modules (see the repository code).
 
 
 Some Docs:
