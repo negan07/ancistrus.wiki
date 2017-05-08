@@ -1,10 +1,10 @@
 * ### Create more space available for apps.
 
-* ### Web GUI
+* ### Web GUI.
 
-* ### Reduce rootfs overhead compiling NG Source apps without debug infos (change -g -O2 with -Os).
+* ### Reduce rootfs overhead: optimize for size NG Source apps.
 
-* ### Enable FPU neon hard float abi support on gcc (patch toolchain again).
+* ### Enable FPU neon hard float abi support.
 
 * ### Add some more different qos packages.
 
