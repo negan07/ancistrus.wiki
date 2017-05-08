@@ -13,3 +13,5 @@
 * ### Upgrade busybox.
 
 * ### Transmission torrent.
+
+* ### SmartMonTools & HdParm, Hd-Idle, upgrade tools.
