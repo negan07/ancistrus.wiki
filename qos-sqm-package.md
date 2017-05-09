@@ -21,7 +21,7 @@ Some Docs:
 
 [https://wiki.linuxfoundation.org/networking/iproute2](https://wiki.linuxfoundation.org/networking/iproute2)
 
-
+[https://lede-project.org/docs/howto/sqm?s[]=qos](https://lede-project.org/docs/howto/sqm?s[]=qos)
 
 _############################################################################_
 
