@@ -12,6 +12,7 @@ Installation of **iproute2** is automatic when installing **qos-sqm** because it
 
 It includes also  **sch_fq_codel**, **act_ipt** & **cls_flow** kernel modules (see the repository code).
 
+It supports also **IPV6** if enabled on router.
 
 Some Docs:
 
