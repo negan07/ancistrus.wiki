@@ -1,6 +1,6 @@
 After creating an app, `make ipk` will compile all work apps and create .ipk packages ready to install.
 
-_It is assumed that all the original Source apps from netgear own firmware sources have been already compiled before_
+_It is assumed that all the original Source apps from netgear own firmware sources have been already compiled before. _
 
 Some work apps may require shared libraries present on the firmware, like openssl and curl and they must be present to be linked.
 
