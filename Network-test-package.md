@@ -10,7 +10,7 @@ dependencies: `netperf`
 
 ## Enhanced network stress and network speed test scripts
 
-This package is compound of 2 scripts belonging to CeroWrt project:
+This package is compound of 2 scripts belonging to CeroWrtScripts project:
 
 **Netperfrunner.sh**
 
