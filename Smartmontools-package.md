@@ -7,7 +7,8 @@
 ## Hdd storage reliability & health test
 
 With this package you can test the hdd storage devices connected through the 2 router's usb 3.0 ports.
-The devices can be named `/dev/sda` or `/dev/sdb` as well.
+
+As default the devices are named `/dev/sda` or `/dev/sdb` as well.
 
 ### Smartctl
 
