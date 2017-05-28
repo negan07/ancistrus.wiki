@@ -4,9 +4,9 @@
 
 dependencies: `netperf`
 
-[https://www.smartmontools.org/](https://www.smartmontools.org/)
-
 [http://www.netperf.org/](http://www.netperf.org/)
+
+[https://github.com/richb-hanover/CeroWrtScripts](https://github.com/richb-hanover/CeroWrtScripts)
 
 ## Enhanced network stress and network speed test scripts
 
