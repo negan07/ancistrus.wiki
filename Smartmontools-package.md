@@ -19,20 +19,25 @@ List of some common commands.
 `smartctl -?` - help usage.
 
 `smartctl -a /dev/sda`
+
 `smartctl -a /dev/sdb` - show S.M.A.R.T. data.
 
 
 `smartctl -H /dev/sda`
+
 `smartctl -H /dev/sdb` - quick test.
 
 `smartctl --test=short /dev/sda`
+
 `smartctl --test=short /dev/sdb` - short data test.
 
 
 `smartctl --test=long /dev/sda`
+
 `smartctl --test=long /dev/sdb` - long data test.
 
 `smartctl -l selftest /dev/sda`
+
 `smartctl -l selftest /dev/sdb` - show test progresses and results.
 
 `smartctl -X` - abort current test.
