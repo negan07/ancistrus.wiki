@@ -8,7 +8,7 @@ dependencies: `netperf`
 
 [http://www.netperf.org/](http://www.netperf.org/)
 
-## Hdd storage reliability & health test
+## Enhanced network stress and network speed test scripts
 
 This package is compound of 2 scripts belonging to CeroWrt project:
 
