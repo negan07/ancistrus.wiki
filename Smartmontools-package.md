@@ -13,7 +13,8 @@ As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
 ### Smartctl
 
 Show health infos about your hdd like exercise temperature, hour of usage, damaged blocks, and more.
-Some commands as follows.
+
+List of some common commands.
 
 `smartctl -?` - help usage.
 
