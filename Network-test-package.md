@@ -36,19 +36,40 @@ a) total bandwidth available;
 
 _b) the distribution of ping latency;_
  
-Usage: netperfrunner.sh [ -4 -6 ] [ -H netperf-server ] [ -t duration ] [ -t host-to-ping ] [ -n simultaneous-streams ]
+Usage: `netperfrunner.sh [ -4 -6 ] [ -H netperf-server ] [ -t duration ] [ -t host-to-ping ] [ -n simultaneous-streams ]`
 
 Options (if present):
 
--H | --host:   DNS or Address of a netperf server (default - netperf.bufferbloat.net)
+`-H | --host:   DNS or Address of a netperf server (default - netperf.bufferbloat.net)`
 
--4 | -6:       IPv4 or IPv6 
+`-4 | -6:       IPv4 or IPv6 `
 
--t | --time:   Duration for how long each direction's test should run - (default - 60 seconds)
+`-t | --time:   Duration for how long each direction's test should run - (default - 60 seconds)`
 
--p | --ping:   Host to ping to measure latency (default - gstatic.com)
+`-p | --ping:   Host to ping to measure latency (default - gstatic.com)`
 
--n | --number: Number of simultaneous sessions (default - 5 sessions)
+`-n | --number: Number of simultaneous sessions (default - 5 sessions)`
 
+### betterspeedtest.sh
 
+Script to simulate _http://speedtest.net_.
 
+Start pinging, then initiate a download, let it finish, then start an upload. 
+
+Output the measured transfer rates and the resulting ping latency.
+
+It's better than _speedtest.net_ because it measures latency *while* measuring the speed.
+
+Usage: `betterspeedtest.sh [-4 -6] [ -H netperf-server ] [ -t duration ] [ -p host-to-ping ] [ -n simultaneous-streams ]`
+
+Options: (if present):
+
+`-H | --host:   DNS or Address of a netperf server (default - netperf.bufferbloat.net)`
+
+`-4 | -6:       enable ipv4 or ipv6 testing (ipv4 is the default)`
+
+`-t | --time:   Duration for how long each direction's test should run - (default - 60 seconds)`
+
+`-p | --ping:   Host to ping to measure latency (default - gstatic.com)`
+
+`-n | --number: Number of simultaneous sessions (default - 5 sessions)`
