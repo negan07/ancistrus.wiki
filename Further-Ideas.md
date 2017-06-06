@@ -15,3 +15,5 @@
 * ### Transmission torrent.
 
 * ### SmartMonTools & HdParm, Hd-Idle, upgrade tools.
+
+* ### SSH Daemon
