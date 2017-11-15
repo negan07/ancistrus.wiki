@@ -14,7 +14,9 @@ As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
 
 Show health infos about your hdd like exercise temperature, hour of usage, damaged blocks, and more.
 
-List of some common commands. Note: commands used for `sda` device can be used for `sdb` too.
+List of some common commands. 
+
+Note: commands used for `sda` device can be used for `sdb` too.
 
 `smartctl -?` - help usage.
 
