@@ -4,13 +4,13 @@ This repository has been developed with an Intel I5 Ivy Bridge Pc Machine with I
 
 OS used for developing & compiling: 
 
-**ubuntu yakkety x64** 
+**Ubuntu Artful** 
 
 (all **Debian** based **unix** OS should work as well) over **VMware** running on **W10**.
 
 Some links:
 
-[http://www.osboxes.org/ubuntu/#ubuntu-16-10-vmware](http://www.osboxes.org/ubuntu/#ubuntu-16-10-vmware)
+[http://www.osboxes.org/ubuntu/#ubuntu-1710-vmware](http://www.osboxes.org/ubuntu/#ubuntu-1710-vmware)
 
 
 ## Build Sources
