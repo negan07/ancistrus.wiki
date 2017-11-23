@@ -31,14 +31,14 @@ Clone the git project with:
 
 
 
-Type: `make help` to see the make options.
+In particular, typing: `cd ancistrus/scripts`
 
-
-
-In particular: `make prepare_host`
+`./hostprepare.sh`
 
 could help installing the packets needed to compile sources successfully.
 
+
+Type: `make help` to see the make options.
 
 
 Typing: `make` will begin all the building stage.
