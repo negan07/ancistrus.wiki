@@ -1,16 +1,15 @@
 ## Prepare the host system
 
-This repository has been developed with an Intel I5 Ivy Bridge Pc Machine with Intel Virtualizazion support enabled.
+Repository developed on I5-3570K with Intel Virtualizazion support enabled.
 
 OS used for developing & compiling: 
 
-**Ubuntu Artful** 
-
-(all **Debian** based **unix** OS should work as well) over **VMware** running on **W10**.
+**Debian Stretch 64-bit** with **VMware** running on **W10**.
 
 Some links:
 
-[http://www.osboxes.org/ubuntu/#ubuntu-1710-vmware](http://www.osboxes.org/ubuntu/#ubuntu-1710-vmware)
+[http://www.osboxes.org/debian/#debian-9-vmware](http://www.osboxes.org/debian/#debian-9-vmware)
+[https://www.debian.org](https://www.debian.org)
 
 
 ## Build Sources
