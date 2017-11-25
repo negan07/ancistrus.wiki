@@ -33,7 +33,7 @@ Follow the instructions on terminal.
 
 ## Behaviour
 
-The script act in this way:
+The script acts in this way:
 
 * Download a file called **opkg.zip** from this repository and extract it on router ram: 
 the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
