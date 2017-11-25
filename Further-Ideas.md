@@ -1,9 +1,1 @@
-* ### Web GUI.
-
-* ### SSH Daemon.
-
-* ### Openvpn update & config fixes.
-
-* ### Upgrade busybox.
-
-* ### Transmission torrent.
+Read the **[Project Notes](https://github.com/negan07/ancistrus/projects/1)**
