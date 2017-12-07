@@ -10,13 +10,7 @@ Add the related variables in this way:
 
 `NEWAPP		:= $(APP_NAME)-$(VER_$(NEWAPP_NAME))`
 
-`NAME_$(NEWAPP)	:= $(NEWAPP_NAME)`
-
-`ifdef DEBUG`
-
-`NAME_$(NEWAPP)	:= $(NEWAPP_NAME)-debug`
-
-`endif`
+`NAME_$(NEWAPP)	:= $(NEWAPP_NAME)$(DBG)`
 
 `VER_$(NEWAPP)		:= $(VER_$(NEWAPP_NAME))`
 
