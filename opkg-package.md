@@ -2,7 +2,7 @@ The **opkg** package utility is a lightweight package manager used to download a
 
 It also includes **openssl** and **curl** (router builtin) support to work also with encrypted https repositories.
 
-With **opkg** people has the opportunity to choose what's needed for their purposes only.
+With **opkg** people have the opportunity to choose what's needed for their purposes only.
 
 Some **opkg** Docs:
 
