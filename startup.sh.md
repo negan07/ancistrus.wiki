@@ -42,15 +42,15 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 
 3. Mount and free one of the unused local language flash partition: it will be used to contain the **opkg package infos & status** dir.
 
-4. Enable console auth login.
+4. Enable console **auth login**.
 
-5. Update the repository packages index list.
+5. Update the repository packages **index list**.
 
 6. Install **opkg** itself to flash.
 
-7. Delete the temporary files from router ram.
+7. Delete the **temporary files** from router ram.
 
-8. Download an auxiliary boot script called **rcS.anc**.
+8. Download an auxiliary boot script called **rcS.anc** from this repository.
 
 9. **rcS.anc** will be run at the end of every router boot/reboot: it appends additional commands to router boot sequence.
 
