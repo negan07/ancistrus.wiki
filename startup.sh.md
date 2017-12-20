@@ -52,7 +52,7 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 
 8. Download an auxiliary boot script called **rcS.anc** from this repository.
 
-9. **rcS.anc** will be run at the end of every router **boot/reboot**: it appends the commands of the point **3**, **4** and some additional commands to the **router boot sequence**.
+9. **rcS.anc** will be run at the end of every router **boot/reboot**: it appends the commands of the point **3**, **4** and some additional commands to the router **boot sequence**.
 
 10. Update the router main boot script **/usr/etc/rcS** simply appending the **rcS.anc** command invocation at the end.
 
