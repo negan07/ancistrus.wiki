@@ -35,7 +35,7 @@ Follow the instructions on terminal.
 
 The script acts in this way:
 
-1. Remove some orphan files present into the router filesystem to obtain more free space available.
+1. Remove some **orphan files** present into the **router filesystem** to obtain more **free space** available.
 
 2. Download a file called **opkg.zip** from this repository and extract it on router ram: 
 the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
