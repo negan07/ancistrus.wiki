@@ -35,14 +35,25 @@ Follow the instructions on terminal.
 
 The script acts in this way:
 
-* Download a file called **opkg.zip** from this repository and extract it on router ram: 
+1. Remove some orphan files present into the router filesystem to obtain more free space available.
+
+2. Download a file called **opkg.zip** from this repository and extract it on router ram: 
 the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
 
-* Update the repository packages index list.
+3. Mount and free one of the unused local language flash partition: it will be used to contain the **opkg package infos & status** dir.
 
-* Install **opkg** itself to flash.
+4. Enable console auth login.
 
-* Deletes the temporary files from router ram.
+5. Update the repository packages index list.
 
-* The **startup.sh** script can be deleted after finishing.
+6. Install **opkg** itself to flash.
 
+7. Delete the temporary files from router ram.
+
+8. Download an auxiliary boot script called **rcS.anc**.
+
+9. **rcS.anc** will be run at the end of every router boot/reboot: it appends additional commands to router boot sequence.
+
+10. Update the router main boot script **/usr/etc/rcS** simply appending the **rcS.anc** command invocation at the end.
+
+11. The **startup.sh** script can be deleted after finishing.
