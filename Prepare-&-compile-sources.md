@@ -1,6 +1,6 @@
 ## Prepare the host system
 
-Repository developed on I5-3570K with Intel Virtualizazion support enabled.
+Repository developed on **I5-3570K** with **Intel Virtualizazion** support enabled.
 
 OS used for developing & compiling: 
 
