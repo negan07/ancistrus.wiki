@@ -35,7 +35,7 @@ A quick way to start installing packages on running router is through the **[ini
 
 * **Flashing a monolithic firmware .img**
 
-The [monolithic firmware](https://github.com/negan07/ancistrus/releases) contains **all the above stuffs** together.
+The **[monolithic firmware](https://github.com/negan07/ancistrus/releases)** contains **all the above stuffs** together.
 Moreover, it includes also **kernel/uclibc, builtin libs/apps** enhancement tunings & patch modifications.
 
 ## Backport
