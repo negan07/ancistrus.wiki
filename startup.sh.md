@@ -52,8 +52,7 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 
 8. Download an auxiliary boot script called **rcS.anc** from this repository adding some features at boot stage.
 
-9. **rcS.anc** will be run at the end of every router **boot/reboot** adding some features at boot stage. The most important are:
-* **opkg info/status** dedicated partition mount.
+9. **rcS.anc** will be run at the end of every router **boot/reboot** adding some features at boot stage. The most important are: * **opkg info/status** dedicated partition mount.
 * update of the **/etc/passwd** root password in place of no password login of the web gui debug mode.
 * deactivation of the **non root user login** making the router console access more sure.
 * activation of the **telnet** access directly without passing through the web gui debug mode.
