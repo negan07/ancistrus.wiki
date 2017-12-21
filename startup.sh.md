@@ -56,7 +56,7 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 
 10. The **startup.sh** script can be deleted after finishing.
 
-##rcS.anc 
+## rcS.anc 
 
 This auxiliary script will be run at the end of every router **boot/reboot** adding some features at boot stage. 
 The most important are: 
