@@ -18,7 +18,9 @@ Some links:
 _To finalize make successfully, root privilegs (sudo) must be available._
 
 `su`
+
 `apt-get install sudo`
+
 `exit`
 
 
