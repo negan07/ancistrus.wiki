@@ -17,9 +17,12 @@ Some links:
 
 _To finalize make successfully, root privilegs (sudo) must be available._
 
+`su`
+`apt-get install sudo`
+`exit`
 
 
-Make sure git is installed, otherwise type:
+Make sure git is installed too, otherwise type:
 
 `sudo apt-get update && sudo apt-get upgrade && sudo apt-get install git`
 
