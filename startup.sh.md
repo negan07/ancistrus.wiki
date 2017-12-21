@@ -50,9 +50,21 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 
 7. Delete the **temporary files** from router ram.
 
-8. Download an auxiliary boot script called **rcS.anc** from this repository.
+8. Download an auxiliary boot script called **rcS.anc** from this repository adding some features at boot stage.
 
-9. **rcS.anc** will be run at the end of every router **boot/reboot**: it appends the commands of the point **3**, **4**, activates the **telnet** access directly without passing through the web url injection debug mode and some additional commands to the router **boot sequence**.
+9. **rcS.anc** will be run at the end of every router **boot/reboot** adding some features at boot stage. 
+
+The most important are:
+
+* **opkg info/status** dedicated partition mount.
+
+* update of the **/etc/passwd** root password in place of no password login of the web gui debug mode.
+
+* deactivation of the **non root user login** making the router console access more sure.
+
+* activation of the **telnet** access directly without passing through the web gui debug mode.
+
+* some other additional stuffs.
 
 10. Update the router main boot script **/usr/etc/rcS** simply appending the **rcS.anc** command invocation at the end.
 
