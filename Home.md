@@ -20,7 +20,7 @@ This project consist in a series of **patch modifications of existing firmware**
 
 **Compiling** the repository sources, the system will automatically **download** all the necessary archive sources from their mirrors (including Netgear GPL opensource code download mirror), **extract** them, **patch** them and then **compile & install/create** related packages or monolithic images.
 
-For a bettere acknowledge of source compilation read the related **[how to prepare & compile sources](https://github.com/negan07/ancistrus/wiki/Prepare-&-compile-sources)** wiki doc.
+For a better acknowledgement of source compilation read the related **[how to prepare & compile sources](https://github.com/negan07/ancistrus/wiki/Prepare-&-compile-sources)** wiki doc.
 
 ## Behaviour
 
