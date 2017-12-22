@@ -1,4 +1,4 @@
-`opkg install opkg`
+`opkg update && opkg install opkg`
 
 The **opkg** package utility is a lightweight package manager used to download and install the packages from one or more package repository, local or remote.
 
