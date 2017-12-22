@@ -1,5 +1,6 @@
 `opkg update && opkg install ancistrus-core`
-Dependencies: `nvram`
+
+dependencies: `nvram`
 
 ## General
 **Core** (**ancistrus-core**) `anc` can be considered a bridge between original firmware and work modifications.
