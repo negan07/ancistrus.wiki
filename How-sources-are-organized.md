@@ -61,7 +61,11 @@ Each script has its own built documentation inside.
 
 **opkg-utils-x.x.x** - Dir containing packet building scripts & tools.
 
+**rcS.anc** - Auxiliary startup boot script.
+
 **receive** - Prepare debug environment on running router.
+
+**renamediff.sh** - Rename diffs from old firmware version to new one.
 
 **startup.sh** - Initialize router for package installations.
 
