@@ -1,5 +1,3 @@
-# Network-test
-
 `opkg update && opkg install network-test`
 
 dependencies: `netperf`
