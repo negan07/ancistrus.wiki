@@ -1,4 +1,5 @@
-_Doc related to package version: **0.1.0** ._
+`opkg update && opkg install ancistrus-core`
+Dependencies: `nvram`
 
 ## General
 **Core** (**ancistrus-core**) `anc` can be considered a bridge between original firmware and work modifications.
