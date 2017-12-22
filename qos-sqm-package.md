@@ -2,7 +2,7 @@
 
 dependencies: `nvram, ancistrus-core, iproute2`
 
-This package is a part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
+This package is part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
 It has been adapted for this router to minimize its **buffer-bloat** issue.
 
