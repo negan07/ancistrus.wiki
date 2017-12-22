@@ -1,3 +1,5 @@
+`opkg install opkg`
+
 The **opkg** package utility is a lightweight package manager used to download and install the packages from one or more package repository, local or remote.
 
 It also includes **openssl** and **curl** (router builtin) support to work also with encrypted https repositories.
