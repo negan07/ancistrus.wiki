@@ -1,4 +1,6 @@
-_Doc related to package version: **0.1.0** ._
+`opkg update && opkg install qos-sqm`
+
+dependencies: `nvram, ancistrus-core, iproute2`
 
 This package is a part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
