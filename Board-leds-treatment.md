@@ -90,8 +90,3 @@ From left (power) to right (wps)
 **40** wifi radio button white
 
 **45** wps radio button white
-
-
-|70/71____20/30____50____41____42____61____60____10/11____12/13____14/15____16/17____40____45|
-
-|pwr______link_____adsl__wifi__wifi5_usbl__usbr___eth1____eth2_____eth3_____eth4_____wifi__wps|
