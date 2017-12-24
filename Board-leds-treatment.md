@@ -27,7 +27,7 @@ Here's the typical **led_app** command usage:
 
 ### Legend:
 
-**\<led id\>** = led id number each led corresponds to a number 
+**\<led id\>** = led id number: each led corresponds to a number 
 (some leds are white/amber and the colour has a different number)
 
 **\<blink count\>** = stands for number of blinks
