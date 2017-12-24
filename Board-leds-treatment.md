@@ -93,7 +93,9 @@ From left (power) to right (wps)
 
 ## led.sh
 
-`Usage: ./led.sh <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|help>`
+### Usage
+
+`./led.sh <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|help>`
 
 This script contains some led treatment example methods.
 
