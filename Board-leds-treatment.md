@@ -1,18 +1,28 @@
 Leds are treated with sercomm command:
+
 `/usr/sbin/led_app`
 
 and the cumulative rc command:
+
 `/usr/sbin/rc_app/rc_led_ctrl <start|stop|restart>`
 
 ## led_app usage
 Here's the typical led_app usage:
+
 `led_app on <led id>`
+
 `led_app off <led id>`
+
 `led_app blink <led id> <blink count> <on time> <off time>`
+
 `led_app blink_always <led id> <blink count> <on time> <off time> <blink interval>`
+
 `led_app blink_alt <led id> <led id2> <blink count> <on time> <off time>`
+
 `led_app blink_tm <led id> <led id2> <blink count> <on time> <off time> <blink interval>`
+
 `led_app reboot <secs>`
+
 `led_app ctrl <blink_data|no_blink_data|off>`
 
 ## Legend:
