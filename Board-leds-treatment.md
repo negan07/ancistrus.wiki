@@ -90,3 +90,27 @@ From left (power) to right (wps)
 **40** wifi radio button white
 
 **45** wps radio button white
+
+## led.sh
+
+`Usage: \$0 <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|help>`
+
+This script contains some led treatment example methods.
+
+Methods are:
+
+**kitt)** "supercar" K.I.T.T. mode - leds run from left to right & back;
+
+**halfkitt)** left and right led sides run from opposite and meet in the middle then back;
+
+**kittwake)** same as kitt with wake effect - one led on, the next on before the previous off;
+
+**halfkittwake)** halfkitt+kittwake together;
+
+**bright)** all on white + amber;
+
+**dark)** all off white + amber;
+
+**reset)** return to leds normal working conditions;
+
+**help)** brief led board guide;
