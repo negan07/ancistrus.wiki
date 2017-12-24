@@ -27,33 +27,33 @@ Here's the typical led_app usage:
 
 ### Legend:
 
-** <led id> ** = led id number each led corresponds to a number (some leds are white/amber and the colour has a different number)
+**\<led id\>** = led id number each led corresponds to a number (some leds are white/amber and the colour has a different number)
 
-** <blink count> ** = stands for number of blinks
+**\<blink count\>** = stands for number of blinks
 
-** <on time> **= duty cycle led on for blinking (in ms)
+**\<on time\>**= duty cycle led on for blinking (in ms)
 
-** <off time> ** = duty cycle led off from blinking (in ms)
+**\<off time\>** = duty cycle led off from blinking (in ms)
 
-** <blink interval> ** = interval between blinking (in ms)
+**\<blink interval\>** = interval between blinking (in ms)
 
-** <secs> ** = seconds
+**\<secs\>** = seconds
 
 ### Functions:
 
-** on ** = turn led on
+**on** = turn led on
 
-** off ** = turn led off
+**off** = turn led off
 
-** blink ** = one led blinking for a specified time
+**blink** = one led blinking for a specified time
 
-** blink_always ** = one led blinking for unspecified time
+**blink_always** = one led blinking for unspecified time
 
-** blink_alt ** = blink two leds alternatively for unspecified time
+**blink_alt** = blink two leds alternatively for unspecified time
 
-** blink_tm ** = blink two leds alternatively for a specified time
+**blink_tm** = blink two leds alternatively for a specified time
 
-** reboot ** = reboot led (and machine) in X seconds
+**reboot** = reboot led (and machine) in X seconds
 
 e.g.
 
