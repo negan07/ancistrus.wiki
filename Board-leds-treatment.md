@@ -93,7 +93,7 @@ From left (power) to right (wps)
 
 ## led.sh
 
-`Usage: \$0 <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|help>`
+`Usage: ./led.sh <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|help>`
 
 This script contains some led treatment example methods.
 
@@ -114,3 +114,5 @@ Methods are:
 **reset)** return to leds normal working conditions;
 
 **help)** brief led board guide;
+
+[DOWNLOAD led.sh SCRIPT](https://negan07.github.io/ancistrus/scripts/ancistrus-arm-D7000/led.sh)
