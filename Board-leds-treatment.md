@@ -25,21 +25,34 @@ Here's the typical led_app usage:
 
 `led_app ctrl <blink_data|no_blink_data|off>`
 
-## Legend:
+### Legend:
+
 **<led id>** = led id number each led corresponds to a number (some leds are white/amber and the colour has a different number)
+
 **<blink count>** = stands for number of blinks
+
 **<on time> **= duty cycle led on for blinking (in ms)
+
 **<off time>** = duty cycle led off from blinking (in ms)
+
 **<blink interval>** = interval between blinking (in ms)
+
 **<secs>** = seconds
 
-## Functions:
+### Functions:
+
 **on** = turn led on
+
 **off** = turn led off
+
 **blink** = one led blinking for a specified time
+
 **blink_always** = one led blinking for unspecified time
+
 **blink_alt** = blink two leds alternatively for unspecified time
+
 **blink_tm** = blink two leds alternatively for a specified time
+
 **reboot** = reboot led (and machine) in X seconds
 
 e.g.
@@ -47,22 +60,35 @@ e.g.
 
 Many combinations may be done varying: commands, duty cycles, intervals and delays.
 
-## <led id> specs
+### <led id> specs
 From left (power) to right (wps)
 
 **70** power white - 71 power amber
+
 **20** internet link white - 30 internet link amber
+
 **50** adsl link white
+
 **41** wifi 2.4ghz white
+
 **42** wifi 5ghz white
+
 **61** storage #1 left white
+
 **60** storage #2 right white
+
 **10** lan #1 amber - 11 lan #1 white
+
 **12** lan #2 amber - 13 lan #2 white
+
 **14** lan #3 amber - 15 lan #3 white
+
 **16** lan #4 amber - 17 lan #4 white
+
 **40** wifi radio button white
+
 **45** wps radio button white
+
 
 `/`
 `| 70/71    20/30    50    41    42    61    60    10/11    12/13    14/15    16/17    40    45  |`
