@@ -7,7 +7,7 @@ and the cumulative rc command:
 `/usr/sbin/rc_app/rc_led_ctrl <start|stop|restart>`
 
 ## led_app Usage
-Here's the typical led_app usage:
+Here's the typical **led_app** command usage:
 
 `led_app on <led id>`
 
@@ -27,7 +27,8 @@ Here's the typical led_app usage:
 
 ### Legend:
 
-**\<led id\>** = led id number each led corresponds to a number (some leds are white/amber and the colour has a different number)
+**\<led id\>** = led id number each led corresponds to a number 
+(some leds are white/amber and the colour has a different number)
 
 **\<blink count\>** = stands for number of blinks
 
@@ -91,7 +92,6 @@ From left (power) to right (wps)
 **45** wps radio button white
 
 
-`/
 | 70/71    20/30    50    41    42    61    60    10/11    12/13    14/15    16/17    40    45  |
 | pwr      link     adsl  wifi  wifi5 usbl  usbr  eth1     eth2     eth3     eth4     wifi  wps |
-|_______________________________________________________________________________________________|`
+|_______________________________________________________________________________________________|
