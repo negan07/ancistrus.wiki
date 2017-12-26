@@ -90,6 +90,8 @@ There are many settings, but the **main** are the most important to know and to 
 
 **qos_dwlink_rate** - real download bandwith in kbps: as before (Default: **0** - download qos disabled).
 
+**qos_llayer** - Adsl link layer - ethernet: VDSL / atm: ADSL / none: cables or other connections (Def. **none**).
+
 **qos_script** - one of the qos script present in the package: there are some scripts available, see the related description (Default: **simple.qos**).
 
 
@@ -101,8 +103,6 @@ Consider that ingress=download, egress=upload.
 **qos_disc** - the qos disc sched algorithm used (the related sched .ko module must be present and loaded): fq_codel is the recommended for most usage (Default: **fq_codel**).
 
 **qos_llam** - link layer adjustment method. Values are: htb_private / tc_stab (default is tc_stab). (Def. **default**).
-
-**qos_llayer** - adsl link layer (Def. **none**).
 
 **qos_overhead** - as it is (Def. **0**).
 
