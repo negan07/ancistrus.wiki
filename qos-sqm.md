@@ -104,11 +104,11 @@ There are many settings, but the main are generally the most important to know a
 
 **qos_enable**
 
-'0': disable qos
+' _0_ ': disable qos
 
-'1': enable qos
+' _1_ ': enable qos
 
-(_Default_: 0).
+(_Default_: **0**).
 
 **qos_uplink_rate**
 
@@ -127,13 +127,13 @@ Real download bandwith in kbps: as before.
 
 Adsl link layer.
 
-Options
+_Options_
 
-'ethernet': VDSL connections.
+' _ethernet_ ': _VDSL_ connections.
 
-'atm': ADSL connections.
+' _atm_ ': _ADSL_ connections.
 
-'none': cables or other connections.
+' _none_ ': cables or other connections.
 
 (_Default_: **none**).
 
@@ -143,9 +143,9 @@ The qos disc sched algorithm used: note that the related sched disc algorithm mu
 
 _Options available_
 
-'fq_codel': is the recommended for most usage.
+' _fq_codel_ ': is the recommended for most usage.
 
-'sfq': the old algorithm used by 36_42n firmware.
+' _sfq_ ': the old algorithm used by _36_42n_ firmware.
 
 (_Default_: **fq_codel**).
 
@@ -155,11 +155,11 @@ The qos shaper sched algorithm used: note that the related shaper sched algorith
 
 _Options available_
 
-'htb': is the recommended for most usage.
+' _htb_ ': is the recommended for most usage.
 
-'hfsc': best combined with 'sfq' qdisc.
+' _hfsc_ ': best combined with ' _sfq_ ' qdisc.
 
-'tbf': one of the simplest algos.
+' _tbf_ ': one of the simplest algos.
 
 (_Default_: **htb**).
 
@@ -171,7 +171,7 @@ Consider that ingress=download, egress=upload.
 
 **qos_script**
 
-Use a custom qos script instead of builtin: note that old .qos scripts: 'simple', 'simplest', 'simplest_tbf' are embedded now.
+Use a custom qos script instead of builtin: note that old .qos scripts: ' _simple_ ', ' _simplest_ ', ' _simplest_tbf_ ' are embedded now.
 
 (**Default**: **void**).
 
@@ -181,9 +181,9 @@ Link layer adjustment method.
 
 _Options available_
 
-'htb_private': htb fixed table size of 256.
+' _htb_private_' : htb fixed table size of 256.
 
-'tc_stab': generic size table manipulations.
+' _tc_stab_ ': generic size table manipulations.
 
 (_Default_: _default=_**tc_stab**).
 
@@ -191,9 +191,9 @@ _Options available_
 
 _Options available_
 
-'1': squashing differentiated services code points (DSCP) on egress.
+' _1_ ': squashing differentiated services code points (DSCP) on egress.
 
-'0': keeping differentiated services code points (DSCP) on egress. 
+' _0_ ': keeping differentiated services code points (DSCP) on egress. 
 
 (_Default_: **1**).
 
@@ -201,9 +201,9 @@ _Options available_
 
 _Options available_
 
-'1': squashing differentiated services code points (DSCP) from ingress
+' _1_ ': squashing differentiated services code points (DSCP) from ingress
 
-'0': keeping differentiated services code points (DSCP) from ingress.
+' _0_ ': keeping differentiated services code points (DSCP) from ingress.
 
 (_Default_: **1**).
 
@@ -211,9 +211,9 @@ _Options available_
 
 _Options available_
 
-'1': do not perform DSCP based filtering on egress (1-tier classification).
+' _1_ ': do not perform DSCP based filtering on egress (1-tier classification).
 
-'0': perform DSCP based filtering on egress (n-tier classification).
+' _0_ ': perform DSCP based filtering on egress (n-tier classification).
 
 (_Default_: **1**).
 
@@ -221,12 +221,11 @@ _Options available_
 
 _Options available_
 
-'1': do not perform DSCP based filtering on ingress (1-tier classification).
+' _1_ ': do not perform DSCP based filtering on ingress (1-tier classification).
 
-'0': perform DSCP based filtering on ingress (n-tier classification).
+' _0_ ': perform DSCP based filtering on ingress (n-tier classification).
 
 (_Default_: **0**).
-
 
 **qos_dserv_ingress**
 
@@ -234,15 +233,15 @@ Ingress prioritization scheme.
 
 _Options available_
 
-For htb, hfsc shapers:
+For _htb_, _hfsc_ shapers:
 
-'shaper': acting as a shaper (only).
+' _shaper_ ': acting as a shaper (only).
 
-'classful': use of priority tiers.
+' _classful_ ': use of priority tiers.
 
-'diffserv3': priority scheme is supported.
+' _diffserv3_ ': priority scheme is supported.
 
-For tbf shaper value is only: 'shaper' (setting will be adjusted automatically at runtime).
+For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
 
 (_Default_: **diffserv3**).
 
@@ -252,21 +251,21 @@ Egress prioritization scheme.
 
 _Options available_
 
-For htb, hfsc shapers:
+For _htb_, _hfsc_ shapers:
 
-'shaper': acting as a shaper (only).
+' _shaper_ ': acting as a shaper (only).
 
-'classful': use of priority tiers.
+' _classful_ ': use of priority tiers.
 
-'diffserv3': priority scheme is supported.
+' _diffserv3_ ': priority scheme is supported.
 
-For tbf shaper value is only: 'shaper' (setting will be adjusted automatically at runtime).
+For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
 
 (_Default_: **diffserv3**).
 
 **qos_ipt_mask**
 
-Iptables mask. To disable: set mask to '0xffffffff'.
+Iptables mask. To disable: set mask to ' _0xffffffff_ '.
 
 (_Default_: **0xff**).
 
@@ -298,9 +297,9 @@ Table size.
 
 _Options available_
 
-'1': limit the number of flows.
+' _1_ ': limit the number of flows.
 
-'0': the default of 1024 will be used for all Xfq_codel qdiscs.
+' _0_ ': the default of 1024 will be used for all Xfq_codel qdiscs.
 
 (_Default_: **0**).
 
@@ -340,9 +339,9 @@ Ingress Explicit Congestion Notification.
 
 _Options available_
 
-'ECN': ingress ECN on.
+' _ECN_ ': ingress ECN on.
 
-'NOECN': ingress ECN off.
+' _NOECN_ ': ingress ECN off.
 
 (_Default_: **ECN**).
 
@@ -352,9 +351,9 @@ Egress Explicit Congestion Notification.
 
 _Options available_
 
-'ECN': egress ECN on.
+' _ECN_ ': egress ECN on.
 
-'NOECN': egress ECN off.
+' _NOECN_ ': egress ECN off.
 
 (_Default_: **ECN**).
 
@@ -372,7 +371,7 @@ Other defined egress qdisc options.
 
 **qos_codel_target**
 
-Used in conjunction with fq_codel disc only: target of 5ms is good for fast links, in the worst cases it depends from
+Used in conjunction with _fq_codel_ disc only: target of 5ms is good for fast links, in the worst cases it depends from
 dw bandwidth and it is recalculated.
 
 (_Default_: **5ms**).
@@ -381,23 +380,23 @@ dw bandwidth and it is recalculated.
 
 _Options available_
 
-'1': set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded.
+' _1_ ': set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded.
 
-'0': default burst, shaper will use MTU plus shipping and handling.
+' _0_ ': default burst, shaper will use MTU plus shipping and handling.
 
 (_Default_: **1**).
 
 **qos_htb_quantum_function**
 
-Used only in conjunction with htb shaper: scale quantum with bandwidth to lower computation cost.
+Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
 
 _Options available_
 
-'linear': function is a continuous straight line.
+' _linear_ ': function is a continuous straight line.
 
-'step': function is linear step by step only.
+' _step_ ': function is linear step by step only.
 
-In case of other option a value of 1500 will be used as fallback.
+In case of other option a value of _1500_ will be used as fallback.
 
 (_Default_: **linear**).
 
