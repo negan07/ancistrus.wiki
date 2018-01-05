@@ -57,7 +57,7 @@ Type: `make help` to see the make options.
 Typing: `make` will begin all the building stage.
 
 
-### During make processes, automake do the following:
+### During make processes, automake does the following:
 
 * Download Netgear firmware sources including toolchain;
 * Patch & compile the toolchain;
