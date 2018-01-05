@@ -173,7 +173,7 @@ Consider that ingress=download, egress=upload.
 
 Use a custom qos script instead of builtin: note that old .qos scripts: ' _simple_ ', ' _simplest_ ', ' _simplest_tbf_ ' are embedded now.
 
-(**Default**: **void**).
+(_Default_: **void**).
 
 **qos_llam**
 
@@ -181,11 +181,11 @@ Link layer adjustment method.
 
 _Options available_
 
-' _htb_private_' : htb fixed table size of 256.
+' _htb_private_ ' : htb fixed table size of 256.
 
 ' _tc_stab_ ': generic size table manipulations.
 
-(_Default_: _default=_**tc_stab**).
+(_Default_: **default**=' _tc_stab_ ').
 
 **qos_zero_dscp_egress**
 
