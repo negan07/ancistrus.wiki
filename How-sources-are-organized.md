@@ -79,8 +79,9 @@ The workjob dir contaning the apps.
 
 
 ## work/dirs.mak
-Includes app vars information and apps subdirs var list: a sort of rudimental Config.in for make menuconfig.
+Includes app vars information and apps subdirs var list: a sort of rudimental `Config.in` for `make menuconfig` .
 Here apps can be included or excluded from compiling.
+See the related document: [include a new app to make work recipe](https://github.com/negan07/ancistrus/wiki/Include-a-new-app-to-make-work-recipe) for more informations. 
 
 
 ## work/env.mak
