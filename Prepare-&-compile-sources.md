@@ -52,10 +52,7 @@ The in-use shell must be switched from default dash to bash with:
 
 `sudo dpkg-reconfigure -p critical dash`
 
-
-
 Type: `make help` to see the make options.
-
 
 Typing: `make` will begin all the building stage.
 
