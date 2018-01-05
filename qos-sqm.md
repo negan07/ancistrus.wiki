@@ -141,7 +141,7 @@ Options
 
 The qos disc sched algorithm used: note that the related sched disc algorithm must be available on router.
 
-Options available
+_Options available_
 
 'fq_codel': is the recommended for most usage.
 
@@ -153,7 +153,7 @@ Options available
 
 The qos shaper sched algorithm used: note that the related shaper sched algorithm must be available on router. 
 
-Options available
+_Options available_
 
 'htb': is the recommended for most usage.
 
@@ -179,7 +179,7 @@ Use a custom qos script instead of builtin: note that old .qos scripts: 'simple'
 
 Link layer adjustment method.
 
-Options available
+_Options available_
 
 'htb_private': htb fixed table size of 256.
 
@@ -189,7 +189,7 @@ Options available
 
 **qos_zero_dscp_egress**
 
-Options available
+_Options available_
 
 '1': squashing differentiated services code points (DSCP) on egress.
 
@@ -199,7 +199,7 @@ Options available
 
 **qos_zero_dscp_ingress**
 
-Options available
+_Options available_
 
 '1': squashing differentiated services code points (DSCP) from ingress
 
@@ -209,7 +209,7 @@ Options available
 
 **qos_ignore_dscp_egress**
 
-Options available
+_Options available_
 
 '1': do not perform DSCP based filtering on egress (1-tier classification).
 
@@ -219,7 +219,7 @@ Options available
 
 **qos_ignore_dscp_ingress**
 
-Options available
+_Options available_
 
 '1': do not perform DSCP based filtering on ingress (1-tier classification).
 
@@ -232,7 +232,7 @@ Options available
 
 Ingress prioritization scheme. 
 
-Options available
+_Options available_
 
 For htb, hfsc shapers:
 
@@ -250,7 +250,7 @@ For tbf shaper value is only: 'shaper' (setting will be adjusted automatically a
 
 Egress prioritization scheme. 
 
-Options available
+_Options available_
 
 For htb, hfsc shapers:
 
@@ -296,7 +296,7 @@ Table size.
 
 **qos_autoflow**
 
-Options available
+_Options available_
 
 '1': limit the number of flows.
 
@@ -338,7 +338,7 @@ Egress minimum queue delay target.
 
 Ingress Explicit Congestion Notification.
 
-Options available
+_Options available_
 
 'ECN': ingress ECN on.
 
@@ -350,7 +350,7 @@ Options available
 
 Egress Explicit Congestion Notification.
 
-Options available
+_Options available_
 
 'ECN': egress ECN on.
 
@@ -379,7 +379,7 @@ dw bandwidth and it is recalculated.
 
 **qos_shaper_burst**
 
-Options available
+_Options available_
 
 '1': set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded.
 
@@ -391,7 +391,7 @@ Options available
 
 Used only in conjunction with htb shaper: scale quantum with bandwidth to lower computation cost.
 
-Options available
+_Options available_
 
 'linear': function is a continuous straight line.
 
@@ -402,19 +402,17 @@ In case of other option a value of 1500 will be used as fallback.
 (_Default_: **linear**).
 
 
-## Setup
+## How to setup
 
 All settings can be setup at once with:
 
-`anc nvram set qos_enable 1 qos_uplink_rate 400 qos_dwlink_rate 15000 ... VARN VALN`
+`anc nvram set qos_enable 1 qos_uplink_rate 400 qos_dwlink_rate 15000 ... VARN VALN` .
 
 Finally, settings must be stored permanently with: 
 
 `anc nvram commit` or `nvram commit` .
 
-
 They can also be setup singularly with:
-
 
 `anc nvram set qos_enable 1`
 
@@ -432,14 +430,11 @@ Reload then **qos-sqm** by typing:
 
 `rc qos restart`
 
-
 If you wanna look for previously stored value, type: 
 
 `anc nvram get qos_enable qos_uplink_rate qos_dwlink_rate ... VARN`
 
-
-or singularly with 
-
+or singularly with:
 
 `anc nvram get qos_enable`
 
@@ -454,8 +449,8 @@ or singularly with
 
 ### Setup with web-gui
 
-You can only setup `qos_uplink_rate` Kbps value and `enable/disable` **qos-sqm** with the related **gui web interface page** (tick/untick **enable qos**). 
+You can only setup `qos_uplink_rate` **Kbps** value and `enable/disable` **qos-sqm** with the related **gui web interface page** (tick/untick **enable qos**). 
 
-At this stage, other settings ( `qos_dwlink_rate`, `qos_script`, ... ) seen before must be setup by **terminal console** only. 
+At this stage, other settings ( `qos_dwlink_rate`, `qos_disc`, ... ) seen before must be setup by **terminal console** only. 
 
 **N.B.**: the other class settings and services present in the gui web page won't affect **qos-sqm**: it doesn't need to use the NG original classification method.
