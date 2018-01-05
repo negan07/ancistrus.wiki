@@ -15,7 +15,7 @@ With the default lan ip setting:
 
 [http://192.168.0.1/setup.cgi?todo=debug](http://192.168.0.1/setup.cgi?todo=debug)
 
-**telnet** the router ( login: **root** ):
+**telnet** the router ( login: **admin** or **root** on older firmwares, password, if required, is the same set on the web gui interface):
 
 Execute the following console commands:
 
