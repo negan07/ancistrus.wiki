@@ -65,6 +65,8 @@ Each script has its own built documentation inside.
 
 **receive** - Prepare debug environment on running router.
 
+**leds.sh** - Led board treatment script & guideline.
+
 **renamediff.sh** - Rename diffs from old firmware version to new one.
 
 **startup.sh** - Initialize router for package installations.
