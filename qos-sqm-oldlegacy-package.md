@@ -1,6 +1,6 @@
-_This page refers to an outdated version of qos-sqm_
+_This page refers to an outdated version of qos-sqm. An updated one is available_
 
-`opkg update && opkg install qos-sqm`
+`opkg update && opkg install qos-sqm-oldlegacy`
 
 dependencies: `nvram, ancistrus-core, iproute2`
 
@@ -10,7 +10,7 @@ It has been adapted for this router to minimize its **buffer-bloat** issue.
 
 It requires the installation of one of the latest version of **iproute2** ( with necessary patches) supporting **fq_codel** algorithm and other needed features.
 
-Installation of **iproute2** is automatic when installing **qos-sqm** because it is included into the package dependencies.
+Installation of **iproute2** is automatic when installing **qos-sqm-oldlegacy** because it is included into the package dependencies.
 
 **It completely substitutes the builtin qos stuff** and supports both **ingress** and **egress** modes.
 
