@@ -76,7 +76,7 @@ This file is loaded from a dedicated flash partition (mounted in `/config/nvram`
 
 At the end of the nvram file there's another **NULL** (so last 2 chars are **NULLNULL**).
 
-`var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_script=simple.qosNULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL`
+`var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL`
 
 
 ### Nvram subvalues
