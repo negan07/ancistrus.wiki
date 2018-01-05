@@ -18,7 +18,7 @@ Source compiling produces:
 
 This project consists in a series of **patch modifications of existing firmware** _(kernel, uclibc) libs, scripts, binaries, .conf files, flash partition usages_ and in the **installation/configuration of new stuffs**.
 
-**Compiling** the repository sources, the system will automatically **download** all the necessary archive sources from their mirrors (including Netgear GPL opensource code download mirror), **extract** them, **patch** them and then **compile & install/create** related packages or monolithic images.
+**Compiling** the repository sources, the system will automatically **download** all the necessary archive sources from their mirrors (including Netgear GPL opensource code download mirror), **extract** them, **patch** them and then **compile & install/create** related **.ipk packages** or **monolithic images**.
 
 For a better acknowledgement of source compilation read the related **[how to prepare & compile sources](https://github.com/negan07/ancistrus/wiki/Prepare-&-compile-sources)** wiki doc.
 
