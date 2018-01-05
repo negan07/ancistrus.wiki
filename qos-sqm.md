@@ -108,20 +108,20 @@ There are many settings, but the main are generally the most important to know a
 
 '1': enable qos
 
-(Default: 0).
+(_Default_: 0).
 
 **qos_uplink_rate**
 
 Real upload bandwith in kbps (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
 It is the most important parameter, bad setting may bring to qos failure.
 
-(Default: 512).
+(_Default_: **512**).
 
 **qos_dwlink_rate**
 
 Real download bandwith in kbps: as before. 
 
-(Default: 0 = download qos disabled).
+(_Default_: **0** = _download qos disabled_).
 
 **qos_llayer**
 
@@ -135,7 +135,7 @@ Options
 
 'none': cables or other connections.
 
-(Default: none).
+(_Default_: **none**).
 
 **qos_disc**
 
@@ -147,7 +147,7 @@ Options available
 
 'sfq': the old algorithm used by 36_42n firmware.
 
-(Default: fq_codel).
+(_Default_: **fq_codel**).
 
 **qos_shaper**
 
@@ -161,68 +161,246 @@ Options available
 
 'tbf': one of the simplest algos.
 
-(Default: htb).
+(_Default_: **htb**).
 
 
-**qos_enable** - 0: disable qos / 1: enable qos. (Default: **0**).
-
-**qos_uplink_rate** - real upload bandwith in kbps (no bearer no max): it can be discovered with `speedtest` or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package `betterspeedtest.sh` script. It is the most important parameter, bad setting may bring to qos failure. (Default: **512**).
-
-**qos_dwlink_rate** - real download bandwith in kbps: as before (Default: **0** - download qos disabled).
-
-**qos_llayer** - Adsl link layer - ethernet: VDSL / atm: ADSL / none: cables or other connections (Def. **none**).
-
-**qos_script** - one of the qos script present in the package: there are some scripts available, see the related description (Default: **simple.qos**).
-
-
-### Others
+### Other settings
 
 Default values should commonly satisfy: change them only if you know what to do. 
 Consider that ingress=download, egress=upload. 
 
-**qos_disc** - the qos disc sched algorithm used (the related sched .ko module must be present and loaded): fq_codel is the recommended for most usage (Default: **fq_codel**).
+**qos_script**
 
-**qos_llam** - link layer adjustment method. Values are: htb_private / tc_stab (default is tc_stab). (Def. **default**).
+Use a custom qos script instead of builtin: note that old .qos scripts: 'simple', 'simplest', 'simplest_tbf' are embedded now.
 
-**qos_overhead** - as it is (Def. **0**).
+(**Default**: **void**).
 
-**qos_stab_mtu** - as it is (Def. **2047**).
+**qos_llam**
 
-**qos_stab_mpu** - as it is (Def. **0**).
+Link layer adjustment method.
 
-**qos_stab_tsize** - as it is (Def. **512**).
+Options available
 
-**qos_autoflow** - 1: limit the number of flows / 0: the default of 1024 will be used for all Xfq_codel qdiscs (Def. **0**).
+'htb_private': htb fixed table size of 256.
 
-**qos_limit** - as it is (Def. **1001**).
+'tc_stab': generic size table manipulations.
 
-**qos_ilimit** - ingress limit (Def. **void**).
+(_Default_: _default=_**tc_stab**).
 
-**qos_elimit** - egress limit (Def. **void**).
+**qos_zero_dscp_egress**
 
-**qos_itarget** - ingress target (Def. **void**).
+Options available
 
-**qos_etarget** - egress target (Def. **void**).
+'1': squashing differentiated services code points (DSCP) on egress.
 
-**qos_iecn** - ingress Explicit Congestion Notification (Def. **ECN**).
+'0': keeping differentiated services code points (DSCP) on egress. 
 
-**qos_eecn** - egress Explicit Congestion Notification (Def. **NOECN**).
+(_Default_: **1**).
 
-**qos_zero_dscp_ingress** - 1: squashing differentiated services code points (DSCP) from ingress / 0: keeping differentiated services code points (DSCP) from ingress. (Def. **1**).
+**qos_zero_dscp_ingress**
 
-**qos_ignore_dscp_ingress** - 1: do not perform DSCP based filtering on ingress. (1-tier classification) / 0: perform DSCP based filtering on ingress. (3-tier classification) (Def. **1**).
+Options available
 
-**qos_idisc_opts** - other ingress qdisc options (Def. **void**).
+'1': squashing differentiated services code points (DSCP) from ingress
 
-**qos_edisc_opts** - other egress qdisc options (Def. **void**).
+'0': keeping differentiated services code points (DSCP) from ingress.
 
-**qos_codel_target** - target of 5ms is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated (Def. **5ms**).
+(_Default_: **1**).
 
-**qos_ipt_mask** - iptables mask (Def. **0xff**).
+**qos_ignore_dscp_egress**
 
-**qos_shaper_burst** - 1: set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded / 0: default Burst, HTB will use MTU plus shipping and handling. (Def. **1**).
+Options available
 
-**qos_htb_quantum_function** - scale quantum with bandwidth to lower computation cost. Values are: linear / step / other-unknown (Def. **linear**).
+'1': do not perform DSCP based filtering on egress (1-tier classification).
+
+'0': perform DSCP based filtering on egress (n-tier classification).
+
+(_Default_: **1**).
+
+**qos_ignore_dscp_ingress**
+
+Options available
+
+'1': do not perform DSCP based filtering on ingress (1-tier classification).
+
+'0': perform DSCP based filtering on ingress (n-tier classification).
+
+(_Default_: **0**).
+
+
+**qos_dserv_ingress**
+
+Ingress prioritization scheme. 
+
+Options available
+
+For htb, hfsc shapers:
+
+'shaper': acting as a shaper (only).
+
+'classful': use of priority tiers.
+
+'diffserv3': priority scheme is supported.
+
+For tbf shaper value is only: 'shaper' (setting will be adjusted automatically at runtime).
+
+(_Default_: **diffserv3**).
+
+**qos_dserv_egress**
+
+Egress prioritization scheme. 
+
+Options available
+
+For htb, hfsc shapers:
+
+'shaper': acting as a shaper (only).
+
+'classful': use of priority tiers.
+
+'diffserv3': priority scheme is supported.
+
+For tbf shaper value is only: 'shaper' (setting will be adjusted automatically at runtime).
+
+(_Default_: **diffserv3**).
+
+**qos_ipt_mask**
+
+Iptables mask. To disable: set mask to '0xffffffff'.
+
+(_Default_: **0xff**).
+
+**qos_overhead**
+
+Per-packet size overhead: can be negative.
+
+(_Default_: **0**).
+
+**qos_stab_mtu**
+
+Max packet size creating size table for.
+
+(_Default_: **2047**).
+
+**qos_stab_mpu**
+
+Min packet size used.
+
+(_Default_: **0**).
+
+**qos_stab_tsize**
+
+Table size.
+
+(_Default_: **512**).
+
+**qos_autoflow**
+
+Options available
+
+'1': limit the number of flows.
+
+'0': the default of 1024 will be used for all Xfq_codel qdiscs.
+
+(_Default_: **0**).
+
+**qos_limit**
+
+Global queue size hard limit.
+
+(_Default_: **1001**).
+
+**qos_ilimit**
+
+Ingress queue size limit.
+
+(_Default_: **void**).
+
+**qos_elimit**
+
+Egress queue size limit.
+
+(_Default_: **void**).
+
+**qos_itarget**
+
+Ingress minimum queue delay target.
+
+(_Default_: **void**).
+
+**qos_etarget**
+
+Egress minimum queue delay target.
+
+(_Default_: **void**).
+
+**qos_iecn**
+
+Ingress Explicit Congestion Notification.
+
+Options available
+
+'ECN': ingress ECN on.
+
+'NOECN': ingress ECN off.
+
+(_Default_: **ECN**).
+
+**qos_eecn**
+
+Egress Explicit Congestion Notification.
+
+Options available
+
+'ECN': egress ECN on.
+
+'NOECN': egress ECN off.
+
+(_Default_: **ECN**).
+
+**qos_idisc_opts**
+
+Other defined ingress qdisc options.
+
+(_Default_: **void**).
+
+**qos_edisc_opts**
+
+Other defined egress qdisc options.
+
+(_Default_: **void**).
+
+**qos_codel_target**
+
+Used in conjunction with fq_codel disc only: target of 5ms is good for fast links, in the worst cases it depends from
+dw bandwidth and it is recalculated.
+
+(_Default_: **5ms**).
+
+**qos_shaper_burst**
+
+Options available
+
+'1': set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded.
+
+'0': default burst, shaper will use MTU plus shipping and handling.
+
+(_Default_: **1**).
+
+**qos_htb_quantum_function**
+
+Used only in conjunction with htb shaper: scale quantum with bandwidth to lower computation cost.
+
+Options available
+
+'linear': function is a continuous straight line.
+
+'step': function is linear step by step only.
+
+In case of other option a value of 1500 will be used as fallback.
+
+(_Default_: **linear**).
+
 
 ## Setup
 
