@@ -371,7 +371,7 @@ Other defined egress qdisc options.
 
 **qos_codel_target**
 
-Used in conjunction with _fq_codel_ disc only: target of 5ms is good for fast links, in the worst cases it depends from
+Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from
 dw bandwidth and it is recalculated.
 
 (_Default_: **5ms**).
