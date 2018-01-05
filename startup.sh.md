@@ -59,7 +59,8 @@ the **opkg.zip** archive contains **opkg** binary executable and the related con
 This auxiliary script will be run at the end of every router **boot/reboot** adding some features at boot stage. 
 The most important are: 
 * **opkg info/status** dedicated partition mount.
-* update of the **/etc/passwd** root password in place of no password login of the web gui debug mode.
-* deactivation of the **non root user login** making the router console access more sure.
 * activation of the **telnet** access directly without passing through the web gui debug mode.
+* killing of some unused debug purpose processes.
+* network parameters tuning like max conntracks number
 * some other additional stuffs.
+* some more stuff can be added appending them to this file script.
