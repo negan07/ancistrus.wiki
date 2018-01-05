@@ -1,3 +1,5 @@
+_This page refers to an outdated version of qos-sqm_
+
 `opkg update && opkg install qos-sqm`
 
 dependencies: `nvram, ancistrus-core, iproute2`
