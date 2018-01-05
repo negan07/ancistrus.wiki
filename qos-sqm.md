@@ -2,9 +2,13 @@
 
 dependencies: `nvram, ancistrus-core, iproute2`
 
-This package is part of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
+Qdiscs available: **fq_codel** (new), **sfq** (builtin)
 
-It has been adapted for this router to minimize its **buffer-bloat** issue.
+Shapers available: **htb** (builtin), **tbf** (builtin), **hfsc** (new)
+
+This package is a fork of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
+
+Adapted for this router to minimize its **buffer-bloat** issue.
 
 It requires the installation of one of the latest version of **iproute2** ( with necessary patches) supporting **fq_codel** algorithm and other needed features.
 
@@ -12,7 +16,7 @@ Installation of **iproute2** is automatic when installing **qos-sqm** because it
 
 **It completely substitutes the builtin qos stuff** and supports both **ingress** and **egress** modes.
 
-It includes also  **sch_fq_codel**, **act_ipt** & **cls_flow** kernel modules (see the repository code).
+It includes also:  **sch_fq_codel**, **sch_hfsc**, **act_ipt**, **cls_flow** kernel modules (see the repository code).
 
 It supports also **IPV6** if enabled on router.
 
@@ -20,11 +24,15 @@ Some Docs:
 
 [https://github.com/tohojo/sqm-scripts](https://github.com/tohojo/sqm-scripts)
 
+[https://github.com/guidosarducci/sqm-scripts/tree/93319ac15e0000b6ac9461b7ab9db05150b9a65d](https://github.com/guidosarducci/sqm-scripts/tree/93319ac15e0000b6ac9461b7ab9db05150b9a65d)
+
 [https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/](https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/)
 
 [https://wiki.linuxfoundation.org/networking/iproute2](https://wiki.linuxfoundation.org/networking/iproute2)
 
 [https://lede-project.org/docs/howto/sqm?s[]=qos](https://lede-project.org/docs/howto/sqm?s[]=qos)
+
+[https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/](https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/)
 
 _############################################################################_
 
@@ -35,6 +43,16 @@ _#   Copyright (C) 2012-6_
 _#       Michael D. Taht, Toke Høiland-Jørgensen, Sebastian Moeller`_
 
 _#       Eric Luehrsen_
+
+_#_
+
+_############################################################################_
+
+_#_
+
+_#   Copyright (C) 2017_
+
+_#       Tony Ambardar_
 
 _#_
 
@@ -63,9 +81,9 @@ Used in conjuntion with general netgear code builtin command `rc qos` including 
 
 **/usr/sbin/rc_app/rc_qos stats**: show class & filter in use with the related statistics.
 
-**/usr/sbin/rc_app/rc_qos version**: versioning and help usage.
+**/usr/sbin/rc_app/rc_qos version**: versioning.
 
-**/usr/sbin/rc_app/rc_qos help**: same as **version** .
+**/usr/sbin/rc_app/rc_qos help**: help usage instructions .
 
 
 ### Debug
@@ -79,10 +97,72 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 
 ## Settings
 
-There are many settings, but the **main** are the most important to know and to be modified for best usage.
+There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
 
-### Main
+### Main settings
+
+**qos_enable**
+
+'0': disable qos
+
+'1': enable qos
+
+(Default: 0).
+
+**qos_uplink_rate**
+
+Real upload bandwith in kbps (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
+It is the most important parameter, bad setting may bring to qos failure.
+
+(Default: 512).
+
+**qos_dwlink_rate**
+
+Real download bandwith in kbps: as before. 
+
+(Default: 0 = download qos disabled).
+
+**qos_llayer**
+
+Adsl link layer.
+
+Options
+
+'ethernet': VDSL connections.
+
+'atm': ADSL connections.
+
+'none': cables or other connections.
+
+(Default: none).
+
+**qos_disc**
+
+The qos disc sched algorithm used: note that the related sched disc algorithm must be available on router.
+
+Options available
+
+'fq_codel': is the recommended for most usage.
+
+'sfq': the old algorithm used by 36_42n firmware.
+
+(Default: fq_codel).
+
+**qos_shaper**
+
+The qos shaper sched algorithm used: note that the related shaper sched algorithm must be available on router. 
+
+Options available
+
+'htb': is the recommended for most usage.
+
+'hfsc': best combined with 'sfq' qdisc.
+
+'tbf': one of the simplest algos.
+
+(Default: htb).
+
 
 **qos_enable** - 0: disable qos / 1: enable qos. (Default: **0**).
 
