@@ -42,6 +42,17 @@ In particular, typing: `cd ancistrus/scripts`
 
 could help installing the packets needed to compile sources successfully.
 
+Expecially:
+
+`debian has dash posix compliant only default shell, faster than bash but with tiny command set`
+
+`e.g. += support is missing creating problem on making and many more.`
+
+The in-use shell must be switched from default dash to bash with:
+
+`sudo dpkg-reconfigure -p critical dash`
+
+
 
 Type: `make help` to see the make options.
 
