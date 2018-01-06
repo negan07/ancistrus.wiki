@@ -35,12 +35,11 @@ use the other work apps as examples to follow.
 - If the app has a `configure` file with Makefile.in and so on, the work Makefile will create a sub dir moving all files inside, so you have to create a main Makefile containing a configure recipe and all other recipe stuffs: 
 use the other `configure` work apps as examples to follow.
 
-If needed, create the opkg controls script inside the main Makefile (see opkg documentation).
+If needed, create the opkg controls script inside the main Makefile (see opkg documentation). Use the other Makefile work apps as examples to follow.
 
-Test the app and when ready diff your own modified app with the original source app (dev's latest version, not the netgear one): 
+Test the app and when ready `diff` your own modified app with the latest version of the original source app (the one selected for releasing).
 
-separate the patch .diff files in a logical way (see the other patches on diff dir as example to follow).
-
+Separate the patch .diff files in a logical way (see the other .diff patches on `diff` dir as examples to follow).
 
 ## 2) App/package not present on netgear's firmware source pack (thirdparty/thirdpartylib)
 Fetch, download and unpack the latest version of the app.
