@@ -27,7 +27,7 @@ Files must be named:
 
 `projectname_fwversion_dirname-patchordernum(3dgt)-patchcontent(title).diff` .
 
-Each patch file is assumed to be applied from git root with -p0 option.
+Each patch file is assumed to be applied from git root with `-p0` option.
 
 Patch dirs:
 
