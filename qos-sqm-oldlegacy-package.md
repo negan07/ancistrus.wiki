@@ -1,4 +1,4 @@
-_This page refers to an outdated version of qos-sqm. An updated one is available_
+_This page refers to an outdated version of qos-sqm. An updated one is available [here](https://github.com/negan07/ancistrus/wiki/qos-sqm-package)_
 
 `opkg update && opkg install qos-sqm-oldlegacy`
 
