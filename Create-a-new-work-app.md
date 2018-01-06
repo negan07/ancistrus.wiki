@@ -29,10 +29,10 @@ sometimes may result very annoying and hard to do because code may have been cha
 
 Then make you own modification to run the app correctly, if needed.
 
-If the app doesn't include a configure, adapt the Makefile including Rules.mak to use environmental variables (e.g. on root source dir `include ../Rules.mak`): 
+- If the app doesn't include a configure, adapt the Makefile including Rules.mak to use environmental variables (e.g. on root source dir `include ../Rules.mak`): 
 use the other work apps as examples to follow.
 
-If the app has a configure, the work Makefile will create a sub dir moving all files inside, so you have to create a main Makefile containing configure and all other stuffs: 
+- If the app has a configure, the work Makefile will create a sub dir moving all files inside, so you have to create a main Makefile containing configure and all other stuffs: 
 use the other work apps as examples to follow.
 
 If needed, create the opkg controls script inside the main Makefile (see opkg documentation).
