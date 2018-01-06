@@ -112,14 +112,14 @@ There are many settings, but the main are generally the most important to know a
 
 **qos_uplink_rate**
 
-Real upload bandwith in kbps (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
+Real upload bandwidth in _kbps_ (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
 It is the most important parameter, bad setting may bring to qos failure.
 
 (_Default_: **512**).
 
 **qos_dwlink_rate**
 
-Real download bandwith in kbps: as before. 
+Real download bandwidth in kbps: as before. 
 
 (_Default_: **0** = _download qos disabled_).
 
