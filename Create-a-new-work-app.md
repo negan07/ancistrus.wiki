@@ -24,7 +24,7 @@ Compare with `diff -urN origpack netgearpack > pack.diff` the sources coming fro
 
 Now fetch, download and unpack the latest version of the app.
 
-Apply the pack.diff patch obtained before into the latest version of the app: 
+Apply the `pack.diff` patch obtained before into the latest version of the app: 
 sometimes may result very annoying and hard to do because code may have been changed deeply from both side and may need some programming experience.
 
 Then make you own modification to run the app correctly, if needed.
