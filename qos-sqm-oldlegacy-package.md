@@ -88,9 +88,9 @@ There are many settings, but the **main** are the most important to know and to 
 
 **qos_enable** - 0: disable qos / 1: enable qos. (Default: **0**).
 
-**qos_uplink_rate** - real upload bandwith in kbps (no bearer no max): it can be discovered with `speedtest` or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package `betterspeedtest.sh` script. It is the most important parameter, bad setting may bring to qos failure. (Default: **512**).
+**qos_uplink_rate** - real upload bandwidth in kbps (no bearer no max): it can be discovered with `speedtest` or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package `betterspeedtest.sh` script. It is the most important parameter, bad setting may bring to qos failure. (Default: **512**).
 
-**qos_dwlink_rate** - real download bandwith in kbps: as before (Default: **0** - download qos disabled).
+**qos_dwlink_rate** - real download bandwidth in kbps: as before (Default: **0** - download qos disabled).
 
 **qos_llayer** - Adsl link layer - ethernet: VDSL / atm: ADSL / none: cables or other connections (Def. **none**).
 
