@@ -1,6 +1,6 @@
 # Welcome to the ancistrus wiki!
 
-## Hhow to understand and treat this repository.
+## How to understand and treat this repository.
 
 ### Look at the menu on the right for the wiki articles 
 ---------------------------------------------------------------------------------------->
