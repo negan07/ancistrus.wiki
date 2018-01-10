@@ -91,6 +91,26 @@ From left (power) to right (wps)
 
 **45** wps radio button white
 
+### Stored settings
+All the leds, except the power one on the left, can be treated globally in 3 ways with the nvram setting `led_ctrl_opt` followed by the shell command: `rc led_ctrl restart` .
+Values available for `led_ctrl_opt` are:
+
+' _blink_ ': leds can be turned on following their specific setting logic (enabled/disabled, 10mb/100mb/1gb and so on) and blink when related traffic is detected;
+
+' _noblink_ ': leds can be turned on/off following their specific setting logic (enabled/disabled, 10mb/100mb/1gb, link up/down and so on) but without blinking when related traffic is detected: so they will have always a fixed light;
+
+' _off_ ': all leds are off even if their specific setting logic turn them on.
+
+To turn on/off/white/amber the power led on the left, use the `led_app` shell command:
+
+`led_app off 70`: white power led off
+
+`led_app off 71`: amber power led off
+
+`led_app on 70`: white power led on
+
+`led_app on 71`: amber power led on
+
 ## led.sh
 
 ### Usage
