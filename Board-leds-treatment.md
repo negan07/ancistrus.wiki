@@ -93,6 +93,7 @@ From left (power) to right (wps)
 
 ### Stored settings
 All the leds, except the power one on the left, can be treated globally in 3 ways with the nvram setting `led_ctrl_opt` followed by the shell command: `rc led_ctrl restart` .
+
 Values available for `led_ctrl_opt` are:
 
 ' _blink_ ': leds can be turned on following their specific setting logic (enabled/disabled, 10mb/100mb/1gb and so on) and blink when related traffic is detected;
