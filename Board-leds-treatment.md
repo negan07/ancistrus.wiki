@@ -1,4 +1,4 @@
-Leds are treated with sercomm command:
+Leds are treated with shell command:
 
 `/usr/sbin/led_app`
 
