@@ -45,29 +45,33 @@ _############################################################################_
 
 ## Usage
 
-`/usr/sbin/rc_app/rc_qos < start restart stop show stats version help > (< debug >) (< verbose >)`
+`/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop show stats version help> (<debug>) (<verbose>)`
 
 
 ### Main recipes
 
 Used in conjuntion with general netgear code builtin command `rc qos` including startup .
 
-**rc qos start** - stop and start qos-sqm: remove qdisc class & netfilter rules then build them all.
+**rc qos start** - stop and start qos-sqm (if qos enable) : remove qdisc class filter & netfilter rules then build them all.
 
 **rc qos restart** - same as `rc qos start` .
 
-**rc qos stop** - stop qos-sqm: remove qdisc class & netfilter rules.
+**rc qos stop** - stop qos-sqm: remove qdisc class filter & netfilter rules.
 
 
 ### Other recipes
+
+**/usr/sbin/rc_app/rc_qos startforced** : stop and start qos-sqm anyway without checking `qos_enable` nvram setting.
+
+**/usr/sbin/rc_app/rc_qos restartforced** : same as `startforced` .
 
 **/usr/sbin/rc_app/rc_qos show** : show class & filter in use.
 
 **/usr/sbin/rc_app/rc_qos stats**: show class & filter in use with the related statistics.
 
-**/usr/sbin/rc_app/rc_qos version**: versioning and help usage.
+**/usr/sbin/rc_app/rc_qos version**: version in use.
 
-**/usr/sbin/rc_app/rc_qos help**: same as **version** .
+**/usr/sbin/rc_app/rc_qos help**: help usage instructions.
 
 
 ### Debug
