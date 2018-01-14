@@ -68,11 +68,11 @@ _############################################################################_
 
 Used in conjuntion with general netgear code builtin command `rc qos` including startup .
 
-**rc qos start** - stop and start qos-sqm (if qos enable) : remove qdisc class & netfilter rules then build them all.
+**rc qos start** - stop and start qos-sqm (if qos enable) : remove qdisc class filter & netfilter rules then build them all.
 
 **rc qos restart** - same as `rc qos start` .
 
-**rc qos stop** - stop qos-sqm: remove qdisc class & netfilter rules.
+**rc qos stop** - stop qos-sqm: remove qdisc class filter & netfilter rules.
 
 
 ### Other recipes
