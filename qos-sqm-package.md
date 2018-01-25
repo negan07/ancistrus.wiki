@@ -24,7 +24,7 @@ Some Docs:
 
 [https://github.com/tohojo/sqm-scripts](https://github.com/tohojo/sqm-scripts)
 
-[https://github.com/guidosarducci/sqm-scripts/tree/93319ac15e0000b6ac9461b7ab9db05150b9a65d](https://github.com/guidosarducci/sqm-scripts/tree/93319ac15e0000b6ac9461b7ab9db05150b9a65d)
+[https://github.com/guidosarducci/sqm-scripts](https://github.com/guidosarducci/sqm-scripts)
 
 [https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/](https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/)
 
@@ -175,7 +175,8 @@ Consider that ingress=download, egress=upload.
 
 **qos_script**
 
-Use a custom qos script instead of builtin: note that old .qos scripts: ' _simple_ ', ' _simplest_ ', ' _simplest_tbf_ ' are embedded now.
+Use a custom qos script instead of builtin. Scripts must have .sqm extension and must have compatible content.
+Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
 
 (_Default_: **void**).
 
@@ -426,6 +427,18 @@ They can also be setup singularly with:
 ...
 
 `anc nvram set VARN VALN`
+
+`anc nvram commit` .
+
+To empty a setting, reverting it to its default value, type:
+
+`anc nvram set VARN "" `
+
+`anc nvram commit` .
+
+Or as well, to remove a setting completely, reverting it to its default value, type:
+
+`anc nvram unset VARN`
 
 `anc nvram commit` .
 
