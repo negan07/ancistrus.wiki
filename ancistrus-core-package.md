@@ -44,6 +44,17 @@ They can also be setup singularly with:
 
 `anc nvram commit` .
 
+To empty a setting, reverting it to its default value, type:
+
+`anc nvram set VARN "" `
+
+`anc nvram commit` .
+
+Or as well, to remove a setting completely, reverting it to its default value, type:
+
+`anc nvram unset VARN`
+
+`anc nvram commit` .
 
 If you wanna look for previously stored value, type: 
 
