@@ -116,7 +116,7 @@ To turn on/off/white/amber the power led on the left, use the `led_app` shell co
 
 ### Usage
 
-`./led.sh <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|help>`
+`./led.sh <kitt|halfkitt|kittwake|halfkittwake|bright|dark|reset|start|restart|stop|help>`
 
 This script contains some led treatment example methods.
 
@@ -135,6 +135,10 @@ Methods are:
 **dark)** all off white + amber;
 
 **reset)** return to leds normal working conditions;
+
+**start|restart)** start leds in normal running mode;
+
+**stop)** stop all leds, power led included;
 
 **help)** brief led board guide;
 
