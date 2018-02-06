@@ -35,16 +35,16 @@ Follow the instructions on terminal.
 
 The script acts in this way:
 
-1. Remove some **orphan files** present into the **router filesystem** to obtain more **free space** available.
+1. Remove some **orphan files and dirs** present into the **router filesystem** to improve **free space** available for packages.
 
 2. Download a file called **opkg.zip** from this repository and extract it on router ram: 
 the **opkg.zip** archive contains **opkg** binary executable and the related config file **opkg.conf** .
 
-3. Mount and free one of the unused local language flash partition: it will be used to contain the **opkg package infos & status** dir.
+3. Mount and free one of the unused annex B local language flash partition ( *mtd20* ) : it will be used to contain the **opkg package infos & status** dir.
 
 4. Update the repository packages **index list**.
 
-5. Install **opkg** itself to flash.
+5. Install **opkg** itself and the essential packages to flash.
 
 6. Delete the **temporary files** from router ram.
 
