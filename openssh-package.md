@@ -26,8 +26,8 @@ IOS: `Termius`, `Iterminal` .
 
 ## Docs:
 
-[Sshd](https://man.openbsd.org/sshd)
+[**SSHD**](https://man.openbsd.org/sshd)
 
-[Ssh-keygen](https://man.openbsd.org/ssh-keygen)
+[**SSH-KEYGEN**](https://man.openbsd.org/ssh-keygen)
 
-[Scp](https://man.openbsd.org/scp)
+[**SCP**](https://man.openbsd.org/scp)
