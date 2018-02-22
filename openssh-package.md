@@ -1,5 +1,3 @@
-# Openssh package
-
 `opkg update && opkg install openssh`
 
 Dependencies: `ancistrus-core, zlib`
