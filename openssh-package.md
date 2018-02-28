@@ -35,7 +35,7 @@ IOS: `Termius`, `Iterminal` .
 ## **sshd**
 This is the ssh daemon needed to establish secure console connection to the router.
 
-According to the router login settings the ssh connection **username** is always: **root** **password** is the same o web intf.
+According to the router login settings the ssh connection **username** is always: **root** while **password** is the same o web intf.
 
 To activate it, first enable its setting typing:
 
