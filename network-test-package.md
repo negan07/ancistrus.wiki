@@ -1,7 +1,5 @@
 `opkg update && opkg install network-test`
 
-dependencies: `netperf`
-
 [http://www.netperf.org/](http://www.netperf.org/)
 
 [https://github.com/richb-hanover/CeroWrtScripts](https://github.com/richb-hanover/CeroWrtScripts)
@@ -14,7 +12,7 @@ This package is compound of 2 scripts belonging to CeroWrtScripts project:
 
 **betterspeedtest.sh**
 
-with the internal usage of **netperf**.
+with the internal usage of included **netperf** package.
 
 ### Netperfrunner.sh
 
