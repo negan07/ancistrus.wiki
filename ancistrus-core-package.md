@@ -1,20 +1,63 @@
 `opkg update && opkg install ancistrus-core`
 
-dependencies: `nvram`
+Packages included: `nvram`
+
+nvram variable settings: many (see next).
 
 ## General
-**Core** (**ancistrus-core**) `anc` can be considered a bridge between original firmware and work modifications.
+**Core** (**ancistrus-core**) `anc` multibinary can be considered a bridge between original firmware and work modifications.
 
-Actually it includes all the nvram settings treatments included into modified **libscnvram.so** : in the future can contain web gui code and other stuffs.
+It consists of:
+* all the **nvram** settings treatments included into modified **libscnvram.so** and some useful conversion tools;
+
+* **firewall** creation rules module integrating with internal firewall service to enable remote services or else;
+
+* **service** startup module to integrate the above fw module and all the router services with these firmware modifications;
+
+* **dsl** tweak module to integrate dsl driver configuration settings;
+
+* common gateway interface for **web GUI** interface;
 
 Type `anc` for general help.
 
-Type `anc nvram` for nvram detailed help.
-
 ## Usage
+
+### Runlevel startup
+
+### Services
+
+When starts running a services (firewall, wan, wlan, schedule setup ...) through `rc` cmd now the router can run commands _before_ and _after_ the service itself: this permits a deeper integration with original firmware purposes.
+
+### Firewall
+
+### Schedule
+
+### Dsl Tweaking
+
+### Web GUI
+To come...
+
+### Others
+
+* **Service inhibition** 
+
+Type: `rc_<servicename> disable` to disable a service. 
+
+Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
+
+Services available for disabling are: 
+
+`apple check_conn check_fw dnrd dnshj iserver led_ctrl ntp potcounter printk schedule show_mem_log syslogd xCloud`
+
+### Overrides
+
+### Nvram
+
 Use `anc nvram < option >` for generic setting manipulation and permanent storage. 
 
-See the related usage help.
+Type `anc nvram` for nvram detailed help.
+
+See the related usage help next.
 
 ## Examples
 
