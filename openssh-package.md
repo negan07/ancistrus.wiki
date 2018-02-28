@@ -8,6 +8,8 @@ Config files: `/etc/sshd_config` (sshd)
 
 Usage: 
 
+`rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli > (<debug>)`
+
 ## Nvram variables: 
 
 `ssh_enable = 0|1 (0)`
@@ -31,10 +33,6 @@ IOS: `Termius`, `Iterminal` .
 [**SSH-KEYGEN**](https://man.openbsd.org/ssh-keygen)
 
 [**SCP**](https://man.openbsd.org/scp)
-
-# **Usage**
-
-`rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli > (<debug>)`
 
 ## **sshd**
 This is the ssh daemon needed to establish secure console connection to the router.
@@ -121,3 +119,11 @@ disable remote ssh with:
 `nvram set ssh_remote_enable=0`
 
 `rc_ssh remotedown`
+
+### sshd_config
+
+Config file is stored in `/usr/etc/sshd_config` and located in `/etc/sshd_config`
+
+To make modifications, `vi /usr/etc/sshd_config` then save it and reload ssh.
+
+The config file includes many settings: for a further knowledge read the [**bsd tutorial**](http://netbsd.gw.com/cgi-bin/man-cgi?sshd_config+5+NetBSD-5.0)
