@@ -6,9 +6,7 @@ Binaries included: `sshd, ssh-keygen, scp`
 
 Config files: `/etc/sshd_config` (sshd)
 
-Usage: 
-
-`rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli > (<debug>)`
+Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli > (<debug>)`
 
 ## Nvram variables: 
 
