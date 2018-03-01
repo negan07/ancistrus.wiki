@@ -8,15 +8,15 @@ nvram variable settings: many (see next).
 **Core** (**ancistrus-core**) `anc` multibinary can be considered a bridge between original firmware and work modifications.
 
 It consists of:
-* all the **nvram** settings treatments included into modified **libscnvram.so** and some useful conversion tools;
+* **service** runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
 
 * **firewall** creation rules module integrating with internal firewall service to enable remote services or else;
 
-* **service** runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
-
-* **dsl** tweak module to integrate dsl driver configuration settings;
+* **dsl** tweaking module to integrate dsl driver configuration settings;
 
 * common gateway interface for **web GUI** interface;
+
+* all the **nvram** settings treatments included into modified **libscnvram.so** and some useful conversion tools;
 
 ## Usage
 
@@ -93,10 +93,6 @@ See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweakin
 
 ### Web GUI
 To come...
-
-### Others
-
-### Overrides
 
 ## Nvram
 
