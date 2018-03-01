@@ -21,10 +21,33 @@ It consists of:
 ## Usage
 
 ### Runlevel startup
+Similar to classic Debian machines boot startup sequence, after running `/usr/etc/rcS` init script, the router executes `/etc/init.d/rcS/K[0-9][0-9]*` then `/etc/init.d/rcS/S[0-9][0-9]*` scripts present as symlinks in alphabetical order. 
+
+Commands are numbered from `[K/S]00` to `[K/S]99` . 
+
+While classic Debian has many runlevel typically named `rc.[0-6]` ... in this router there is only one common runlevel named `S` .
+
+Runlevel boot can be disabled at all typing: `nvram set anc_boot_disable=1`
+
+Runlevel boot can be enabled at all typing: `nvram unset anc_boot_disable`
+
+* `/etc/init.d/rcS.d/K*` commands are run with 'stop' parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
+
+Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=1`
+
+Runlevel `K` stage boot can be enabled typing: `nvram unset anc_kscripts_disable`
+
+* `/etc/init.d/rcS.d/S*` commands are run with 'start' parameter and they are historically used to run services at the current runlevel.
+
+A common example of `S` runlevel usage is openssh `sshd` daemon startup at boot.
+
+Runlevel `S` stage boot can be disabled typing: `nvram set anc_sscripts_disable=1`
+
+Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable`
 
 ### Services
 
-When starts running a services (firewall, wan, wlan, schedule setup ...) through `rc` cmd now the router can run commands _before_ and _after_ the service itself: this permits a deeper integration with original firmware purposes.
+Running a service (firewall, wan, wlan, schedule setup ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this permits a deeper integration with original firmware purposes, like preconfigurations or service inhibitions.
 
 ### Firewall
 
