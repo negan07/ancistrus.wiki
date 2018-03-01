@@ -15,7 +15,7 @@ or
 
 to modify dsl settings.
 
-Then restart dsl driver with: 
+At the end of the configuration, restart dsl driver with: 
 
 `dslreconfig.sh`
 
@@ -26,38 +26,151 @@ The effects of the hidden page are applied rebooting only: to apply settings imm
 
 The hidden page shows also two more settings `vectoring` related but they don't seem to have any effect on dsl connection.
 
-The `wan_dsl_mode` setting can be setup on `Internet setup` page too.
+The `wan_dsl_mode` setting can be setup on `Internet setup` web GUI page too.
 
 ### **Dsl transmission mode**
-nvram set wan_dsl_mode=
+Select the transmission mode: it depends from the connection type: adsl/vdsl
 
-### ****
-nvram set snr=
+`nvram set wan_dsl_mode=<MMODE A2PMOD A2MOD GDMT VDSL> (MMODE)`
 
-### ****
-nvram set bitswap=
+MMODE=multimode
 
-### ****
-nvram set sra=
+A2PMOD=vdsl2/adsl2/2+
 
-### ****
-nvram set trellis=
+A2MOD=vdsl2/adsl2
 
-### ****
-nvram set sesdrop=
+GDMT=adsl(g.dmt)
 
-### ****
-nvram set cominmgn=
+VDSL2=vdsl2 only (try to negotiate link faster forcing 'v' configure flag only)
 
-### ****
-nvram set sos=
+### **Signal Noise Ratio**
+Drivers allowd positive numbers only so this workaround:
 
-### ****
-nvram set dynamicd=
+`[ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]`
 
-### ****
-nvram set dynamicf=
+`nvram set snr=<-136 - 32767> (100)`
 
-## **Tweak settings**
+### **Bitswap**
+SNR frequency equalizer.
+
+`nvram set bitswap=<on|off> (on)`
+
+### **Seamless Rate Adaptation**
+Negotiate speed dynamically.
+
+Default is `on` but in addition with snr tweak the `off` setting could be recommended.
+
+`nvram set sra=<on|off> (on)`
+
+### **Trellis Mode**
+Increase link performance.
+
+`nvram set trellis=<on|off> (on)`
+
+### **Sesdrop**
+Try to reduce latency removing errorchecks.
+
+`nvram set sesdrop=<on|off> (off)`
+
+### **CoMinMgn**
+Check and limit minimal snr.
+
+`nvram set cominmgn=<on|off> (off)`
+
+### **SOS**
+Emergency Rate Adjustment.
+
+Rapid recovery from temporarily degraded line conditions.
+
+`nvram set sos=<on|off> (on)`
+
+### **DynamicD**
+`nvram set dynamicd=<on|off> (on)`
+
+### **DynamicF**
+`nvram set dynamicf=<on|off> (off)`
+
+## **Additional tweak settings**
+Enable additional tweaks typing:
+
+`nvram set anc_dsltweak_enable=1`
+
+Disable with:
+
+`nvram unset anc_dsltweak_enable`
+
+### **I24k Interleave Buffer**
+Raise the malloc() buffer for interleaving from 16k to 24k.
+
+`nvram set i24k=<on|off> (on)`
+
+### **Monitor Tone**
+`nvram set monitortone=<on|off> (on)`
+
+### **PhyReXmt**
+Low pass NB/ALN filter. Setting made by the sum of 2 bits: Upstream & Downstream.
+
+`nvram set dynamicf=<0|1|2|3> (1)`
+
+0=US off, DS off
+
+1=US off, DS on
+
+2=US on, DS off
+
+3=US on, DS on
+
+### **GinP**
+Another kind of low pass noise filter. Setting made by the sum of 2 bits: Upstream & Downstream.
+
+`nvram set ginp=<0|1|2|3> (3)`
+
+0=US off, DS off
+
+1=US off, DS on
+
+2=US on, DS off
+
+3=US on, DS on
+
+### **TpsTc**
+Setting made by the sum of 4 bits: Av Pv Aa Pa.
+
+`nvram set tpstc=<0-15> (14=AvPvAa)`
+
+0=void
+
+1=Pa
+
+2=Aa
+
+3=AaPa
+
+4=Pv
+
+...
+
+8=Av
+
+14=AvPvAa
+
+15=AvPvAaPa
 
 ### **Profile settings**
+These settings are related to VDSL connection type only.
+
+Enable profile settings with:
+
+`nvram set anc_dslprofile_enable=1`
+
+Disable with:
+
+`nvram unset anc_dslprofile_enable`
+
+Set the vdsl profile with:
+
+`nvram set profile=<8a|8b|8c|8d|12a|12b|17a|30a> (17a)`
+
+Enable/disable us0 profile with:
+
+`nvram set us0=<on|off> (on)`
