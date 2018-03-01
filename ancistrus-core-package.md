@@ -89,6 +89,8 @@ Example: to disable `show_mem_log` service that writes every hour the status of 
 
 ### Dsl Tweaking
 
+See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) page.
+
 ### Web GUI
 To come...
 
