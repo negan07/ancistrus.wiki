@@ -12,7 +12,7 @@ It consists of:
 
 * **firewall** creation rules module integrating with internal firewall service to enable remote services or else;
 
-* **service** startup module to integrate the above fw module and all the router services with these firmware modifications;
+* **service** runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
 
 * **dsl** tweak module to integrate dsl driver configuration settings;
 
