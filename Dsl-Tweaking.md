@@ -44,11 +44,11 @@ Select the transmission mode: it depends from the connection type: adsl/vdsl
 `VDSL2=vdsl2 only (try to negotiate link faster forcing 'v' configure flag only)`
 
 ### **Signal Noise Ratio**
-Drivers allows positive numbers only so this workaround:
+Drivers allows positive numbers only so this workaround for negatives:
 
 `[ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]`
 
-`nvram set snr=<-136 - 32767> (100)`
+`nvram set snr=< -136 - 32767> (100)`
 
 ### **Bitswap**
 SNR frequency equalizer.
