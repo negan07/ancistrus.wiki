@@ -33,6 +33,26 @@ Runlevel boot can be enabled at all typing: `nvram unset anc_boot_disable`
 
 * `/etc/init.d/rcS.d/K*` commands are run with 'stop' parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
 
+A common example of `K` runlevel usage is the usb **printserver/airprint**: this stuff is not present as rc service but it's run directly at the end of common boot stage. For this reason service inhibition script cannot be used and `K` runlevel comes in help.
+
+Type:
+
+`nvram set printserver_disable=1` 
+
+`/etc/init.d/printserverkill.sh`
+
+to disable printserver/airprint .
+
+Type:
+
+`nvram unset printserver_disable` 
+
+`KC_BONJOUR &`
+
+`KC_PRINT &`
+
+to enable printserver/airprint again.
+
 Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=1`
 
 Runlevel `K` stage boot can be enabled typing: `nvram unset anc_kscripts_disable`
@@ -47,7 +67,21 @@ Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable
 
 ### Services
 
-Running a service (firewall, wan, wlan, schedule setup ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this permits a deeper integration with original firmware purposes, like preconfigurations or service inhibitions.
+Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations or service inhibitions.
+
+* **Service inhibition** 
+
+Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
+
+Services available for disabling are: 
+
+`apple check_conn check_fw dnrd dnshj iserver led_ctrl ntp potcounter printk schedule show_mem_log syslogd xCloud`
+
+Type: `rc_<service> disable` to disable a service. 
+
+Type: `rc_<service> enable` to enable a service. 
+
+Example: to disable `show_mem_log` service that writes every hour the status of ram memory on router logging events, type: `rc_show_mem_log disable` .
 
 ### Firewall
 
@@ -59,16 +93,6 @@ Running a service (firewall, wan, wlan, schedule setup ...) through `rc` cmd now
 To come...
 
 ### Others
-
-* **Service inhibition** 
-
-Type: `rc_<servicename> disable` to disable a service. 
-
-Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
-
-Services available for disabling are: 
-
-`apple check_conn check_fw dnrd dnshj iserver led_ctrl ntp potcounter printk schedule show_mem_log syslogd xCloud`
 
 ### Overrides
 
