@@ -49,7 +49,7 @@ Services available for disabling are:
 
 ### Overrides
 
-### Nvram
+## Nvram
 
 Use `anc nvram < option >` for generic setting manipulation and permanent storage. 
 
@@ -57,7 +57,7 @@ Type `anc nvram` for nvram detailed help.
 
 See the related usage help next.
 
-## Examples
+### Examples
 
 Typical example is setting up **qos-sqm** package var settings.
 
@@ -115,10 +115,7 @@ or singularly with
 
 `anc nvram get VARN` .
 
-
-## Other settings usage
-
-### Nvram structure explanation
+## Nvram structure explanation
 
 **libscnvram** has been updated with more internal options making setting treatment easier & more flexible.
 
