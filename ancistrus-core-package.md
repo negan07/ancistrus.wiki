@@ -18,8 +18,6 @@ It consists of:
 
 * common gateway interface for **web GUI** interface;
 
-Type `anc` for general help.
-
 ## Usage
 
 ### Runlevel startup
