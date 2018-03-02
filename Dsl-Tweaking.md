@@ -20,7 +20,7 @@ At the end of the configuration, restart dsl driver with:
 `dslreconfig.sh`
 
 ## **Main settings**
-These following settings, except `snr` are already present in the original nvram router and can be enabled/disabled also in the web gui at [**this**](http://192.168.0.1/DSL_PRO_Config.html) hidden page.
+These following settings, except `snr` are already present in the original nvram router and can be enabled/disabled also in the web gui at [**this**](http://192.168.0.1/DSL_PRO_config.html) hidden page.
 
 The effects of the hidden page are applied rebooting only: to apply settings immediately `dslreconfig.sh` must be run next.
 
