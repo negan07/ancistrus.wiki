@@ -1,6 +1,8 @@
 Dsl driver configuration level is made by `/usr/sbin/xdslctl.bin` (originally `/usr/sbin/xdslctl` )
 
-Dsl tweak is made by `/usr/sbin/anc` multibinary pointed by `/usr/sbin/xdslctl` symlink: when called with parameter `configure` it parses settings with those stored forking `xdslctl.bin configure .......` .
+Dsl tweak is made by `/usr/sbin/anc` multibinary pointed by `/usr/sbin/xdslctl` symlink.
+
+When called with parameter `configure` it parses settings with those stored forking `xdslctl.bin configure .......` .
 
 This tweak help saving stuff configuration settings and configuration profile settings in persistent mode at every reboot/reflash.
 
