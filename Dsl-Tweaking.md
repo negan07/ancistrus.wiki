@@ -71,15 +71,15 @@ They are:
 
 `--mod, --bitswap, --sra, --trellis, --sesdrop, --CoMinMgn, --SOS, --dynamicD, --dynamicF`
 
-These above are already present in the original `nvram` router and can be `nvram` saved (only) also in the web GUI at [**this**](http://192.168.0.1/DSL_PRO_config.html) hidden page.
+These above except `--mod` are already present in the original `nvram` router and can be `nvram` saved (only) also in the web GUI at [**this**](http://192.168.0.1/DSL_PRO_config.html) hidden page.
+
+The `wan_dsl_mode` setting can be setup on `Internet setup` web GUI page.
 
 The effects of the hidden page are applied only in addition with nvram setting: `anc_dslconfprofile=own` . 
 
 To apply settings immediately make the modifications in the web GUI [**hidden page**](http://192.168.0.1/DSL_PRO_config.html), type: `nvram set anc_dslconfprofile=own` and finally run `xdslctl configure` .
 
 The hidden page shows also two more settings `vectoring` related but they don't seem to have any effect on dsl connection.
-
-The `wan_dsl_mode` setting can be setup on `Internet setup` web GUI page too.
 
 ## **Settings Usage**
 
