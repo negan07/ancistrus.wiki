@@ -1,10 +1,43 @@
 Dsl driver configuration level is made by `/usr/sbin/xdslctl.bin` (originally `/usr/sbin/xdslctl` )
 
-Dsl tweak is made by `/usr/sbin/anc` multibinary pointed by `/usr/sbin/xdslctl` symlink.
+Dsl tweak is made by `/usr/sbin/anc` multibinary pointed by `/usr/sbin/xdslctl` symlink: when called with parameter `configure` it parses settings with those stored.
 
-This tweak help saving stuff configuration settings in persistent mode at every reboot/reflash.
+This tweak help saving stuff configuration settings and configuration profile settings in persistent mode at every reboot/reflash.
 
 # **Usage**
+
+## **Profile Configure Settings**
+There are 3 kind of `profile configure settings` (distinguish from: `VDSL profile setting` that's different, see next)
+
+The profile recap can be shown at any time with:
+
+`xdslctl profile --show`
+
+Profile settings can be setup with:
+
+`nvram set anc_dslconfprofile=<own|broadcom|netgear> (netgear)`
+
+* `netgear` : same as typing: `xdslctl.bin configure --lpair i --mod <dlt2pemv|vp|2v|dmv|v> --bitswap on --sra on --trellis on --sesdrop off --CoMinMgn off --SOS on --dynamicD on`
+
+This is the original **netgear** setting configuration mode.
+
+The only setting adjustable is modulation mode `wan_dsl_mode` setting (see next).
+
+With this conf profile setting all the other modifications are ignored except `wan_dsl_mode` .
+
+* `broadcom` : same as typing: `xdslctl.bin configure` (unparsed)
+
+This is the **broadcom** driver default profile: same as **netgear**'s profile with the exception of `dlt2pev` fixed modulation mode and sra `off` in place of `on` .
+
+With this conf profile setting all the other modifications are ignored.
+
+* `own` : user's own profile settings.
+
+All tweaks configuration available: see next.
+
+## **Own Profile Settings**
+These settings have effect only in conjunction with `anc_dslconfprofile=own` nvram setting.
+
 Type: 
 
 `anc nvram set <setting> <value> ... <setting> <value> && nvram commit` 
@@ -15,18 +48,28 @@ or
 
 to modify dsl settings.
 
-At the end of the configuration, restart dsl driver with: 
+At the end of the configuration, apply modifications with: 
 
-`dslreconfig.sh`
+`xdslctl configure`
 
-## **Main settings**
-These following settings, except `snr` are already present in the original nvram router and can be enabled/disabled also in the web gui at [**this**](http://192.168.0.1/DSL_PRO_config.html) hidden page.
+## **Web gui DSL_PRO hidden page**
+**Netgear** configures only a selection of all availables configure settings.
 
-The effects of the hidden page are applied rebooting only: to apply settings immediately `dslreconfig.sh` must be run next.
+They are:
+
+`--mod, --bitswap, --sra, --trellis, --sesdrop, --CoMinMgn, --SOS, --dynamicD, --dynamicF`
+
+These above are already present in the original `nvram` router and can be `nvram` saved (only) also in the web gui at [**this**](http://192.168.0.1/DSL_PRO_config.html) hidden page.
+
+The effects of the hidden page are applied only in addition with nvram setting: `anc_dslconfprofile` set to `own` . 
+
+To apply settings immediately make the modifications in the web gui [**hidden page**](http://192.168.0.1/DSL_PRO_config.html), make sure to setup `anc_dslconfprofile` to `own` and finally run `xdslctl configure` .
 
 The hidden page shows also two more settings `vectoring` related but they don't seem to have any effect on dsl connection.
 
 The `wan_dsl_mode` setting can be setup on `Internet setup` web GUI page too.
+
+## **Settings Usage**
 
 ### **Dsl transmission mode**
 Select the transmission mode: it depends from the connection type: adsl/vdsl
@@ -44,11 +87,24 @@ Select the transmission mode: it depends from the connection type: adsl/vdsl
 `VDSL2=vdsl2 only (try to negotiate link faster forcing 'v' configure flag only)`
 
 ### **Signal Noise Ratio**
-Drivers allows positive numbers only so this workaround for negatives:
+Enable this tweak with:
+
+`nvram set anc_snrtweak_enable=1`
+
+Disable with:
+
+`nvram unset anc_snrtweak_enable`
+
+Then setup the snr target value with:
+`nvram set snr=< -136 - 32767> (100)`
+
+Value > 100 increase snr.
+
+Value < 100 decrease snr.
+
+Note that DSL driver allows positive numbers only so this workaround conversion for negatives:
 
 `[ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]`
-
-`nvram set snr=< -136 - 32767> (100)`
 
 ### **Bitswap**
 SNR frequency equalizer.
@@ -58,7 +114,7 @@ SNR frequency equalizer.
 ### **Seamless Rate Adaptation**
 Negotiate speed dynamically.
 
-Default is `on` but in addition with snr tweak the `off` setting could be recommended.
+Default is `on` but in addition with snr tweak above the `off` setting could be recommended.
 
 `nvram set sra=<on|off> (on)`
 
@@ -68,7 +124,7 @@ Increase link performance.
 `nvram set trellis=<on|off> (on)`
 
 ### **Sesdrop**
-Try to reduce latency removing errorchecks.
+Try to reduce latency removing error checks.
 
 `nvram set sesdrop=<on|off> (off)`
 
@@ -93,15 +149,6 @@ Dynamic SRA for direction ?
 Dynamic SRA for filtering ?
 
 `nvram set dynamicf=<on|off> (off)`
-
-## **Additional tweak settings**
-Enable additional tweaks typing:
-
-`nvram set anc_dsltweak_enable=1`
-
-Disable with:
-
-`nvram unset anc_dsltweak_enable`
 
 ### **I24k Interleave Buffer**
 Raise the malloc() buffer for interleaving from 16k to 24k.
@@ -162,8 +209,10 @@ Transport Protocol Specific Transmission Convergence sublayer. Setting made by t
 
 `15=AvPvAaPa`
 
-### **Profile settings**
-These settings are related to VDSL connection type only.
+### **VDSL Profile**
+These settings are related to VDSL connection type only. 
+
+This tweak can be applied only if the router is connected in `ptm` mode (VDSL) otherwise these settings won't take effects.
 
 Enable profile settings with:
 
