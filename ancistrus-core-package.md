@@ -199,28 +199,28 @@ Some other nvram temporary files are located in `/tmp/nv/` and they are referred
 
 ### Options
 
-**anc nvram show**:  nvram name=value list & status.
+**anc nvram show**: nvram name=value list & status.
 
-**anc nvram get var1 var2 ... varn**: get a var series: output is `var1=val1 var2=val2 ... varn=valn` .
+**anc nvram get var1 var2 ... varn**: get a var series: output is `var1=val1 var2=val2 ... varn=valn`
 
-**anc nvram rget var**:  get the value of a single var: output is `val1` only: useful to extract the value only.
+**anc nvram rget var1**: get the value of a single var: output is `val1` only: useful to obtain the value only.
 
-**anc nvram set var1 val1 var2 val2 ... varn valn**:  set vars.
+**anc nvram set var1 val1 var2 val2 ... varn valn**: set vars.
 
-**anc nvram unset var1 var2 ... varn**:  unset vars.
+**anc nvram unset var1 var2 ... varn**: unset vars.
 
-**anc nvram add varlist subval1 subval2 .. subvaln**:  append subvars at the end of the queue: if var not existing, create it, if val already existing shift at last.
+**anc nvram add varlist subval1 subval2 .. subvaln**: append subvars at the end of the queue: if var not existing, create it, if val already existing shift at last.
 
 **anc nvram append varlist subval1 subval2 .. subvaln**: same as `anc nvram add` .
 	
-**anc nvram delete varlist subval1 subval2 .. subvaln**:  delete a subvar: if not existing, do nothing.
+**anc nvram delete varlist subval1 subval2 .. subvaln**: delete a subvar: if not existing, do nothing.
 
-**anc nvram insert varlist subval1 subval2 .. subvaln**:  insert a subvar at the beginning of the queue: if varlist not existing, create it, if subval already existing, shift as first.
+**anc nvram insert varlist subval1 subval2 .. subvaln**: insert a subvar at the beginning of the queue: if varlist not existing, create it, if subval already existing, shift as first.
 
-**anc nvram change varlist subval1 subval2 ... subvalm subvaln**:  make a substitution of a subval1 with a new one subval2: if varlist or subval1 not existing or subval1==subval2, do nothing.
+**anc nvram change varlist subval1 subval2 ... subvalm subvaln**: make a substitution of a subval1 with a new one subval2: if varlist or subval1 not existing or subval1==subval2, do nothing.
 		
-**anc nvram reset**:  reset to default settings.
+**anc nvram reset**: reset to default settings.
 
-**anc nvram init**:  load nvram from flash: use with caution, will delete all settings not already committed.
+**anc nvram init**: load nvram from flash: use with caution, will delete all settings not already committed.
 
-**anc nvram commit**:  save settings permanently to flash (equivalent of `nvram commit`).
+**anc nvram commit**: save settings permanently to flash (equivalent of `nvram commit`).
