@@ -14,7 +14,7 @@ Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdo
 
 `ssh_remote_enable = 0|1 (0)`
 
-`ssh_remote_port=1-65534 (?)`
+`ssh_remote_port = 1-65534 (?)`
 
 ## Tested clients
 
