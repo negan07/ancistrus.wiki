@@ -194,13 +194,16 @@ The volatile settings `/tmp/nvram` are saved permanently into its flash partitio
 
 There is also another nvram file, volatile only, called `/tmp/nvram.bcm` dedicated to broadcom settings: generally not needed for this usage.
 
+Some other nvram temporary files are located in `/tmp/nv/` and they are referred to internal system usage (firewall, wan connection, web interface ... ).
+
 
 ### Options
 
-
 **anc nvram show**:  nvram name=value list & status.
 
-**anc nvram get var1 var2 ... varn**:  get a var series: output is ready for `eval` cmd (var1=val1 var2=val2 ... varn=valn).
+**anc nvram get var1 var2 ... varn**:  get a var series: output is `var1=val1 var2=val2 ... varn=valn` ).
+
+**anc nvram rget var**:  get the value of a single var: output is `val1` only: useful to extract the value only.
 
 **anc nvram set var1 val1 var2 val2 ... varn valn**:  set vars.
 
