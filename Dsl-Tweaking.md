@@ -65,7 +65,7 @@ Activate with:
 All tweaks configuration available: see next.
 
 ## **Setup "own profile" settings**
-These settings have effect only in conjunction with `anc_dslconfprofile=own` nvram setting.
+These following settings have effect **only in conjunction with** `anc_dslconfprofile=own` nvram setting.
 
 Type: 
 
@@ -245,9 +245,13 @@ Transport Protocol Specific Transmission Convergence sublayer. Setting made by t
 ### **VDSL Profile**
 These settings are related to VDSL connection type only. 
 
+This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only.
+
 This tweak can be applied only if the router is connected in `ptm` mode (VDSL) otherwise these settings won't take effects.
 
 Enable profile settings with:
+
+`nvram set anc_dslconfprofile=own`
 
 `nvram set anc_dslprofile_enable=1`
 
