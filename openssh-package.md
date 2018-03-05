@@ -54,7 +54,7 @@ Stop the service with:
 The first time running **rc_ssh start** : 
 * script will call included binary **ssh-keygen** creating the needed **private & public** encryption **keys** through router's builtin **openssl** tool;
 
-* create the **authorized keys** file and then store all them into nvram persistent partition settings dir (`/config/nvram/ssh`);
+* create the **authorized keys** file and then store all them into nvram persistent partition settings dir (`/config/nvram/ssh`): in this way keys will not be removed after rebooting or upgrading the firmware.
 
 * in addition, [**moduli**](http://man7.org/linux/man-pages/man5/moduli.5.html) keyfiles can be generated for enhanced better security.
 
