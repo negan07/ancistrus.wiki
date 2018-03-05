@@ -19,35 +19,52 @@ Profile settings can be setup with:
 
 `nvram set anc_dslconfprofile=<own|broadcom|netgear> (netgear)`
 
-* `netgear`
+### **netgear profile settings**
+This is the original **netgear** setting configuration mode, **choosen as default**.
+
+Activate with: 
+
+`nvram set anc_dslconfprofile=netgear`
+
+`xdslctl configure`
 
 Same as typing: 
 
 `xdslctl.bin configure --lpair i --mod <dlt2pemv|vp|2v|dmv|v> --bitswap on --sra on --trellis on --sesdrop off --CoMinMgn off --SOS on --dynamicD on`
 
-This is the original **netgear** setting configuration mode.
+With this conf profile the only adjustable setting is modulation mode `wan_dsl_mode` setting (see next).
 
-The only setting adjustable is modulation mode `wan_dsl_mode` setting (see next).
+With this conf profile all the other modifications are ignored included **snr** tweak.
 
-With this conf profile setting all the other modifications are ignored except `wan_dsl_mode` .
+### **broadcom profile settings**
+This is the **broadcom** driver default profile: same as **netgear**'s profile with the exception of `dlt2pev` fixed modulation mode and sra `off` in place of `on` .
 
-* `broadcom`
+Activate with: 
+
+`nvram set anc_dslconfprofile=broadcom`
+
+`xdslctl configure`
 
 Same as typing: 
 
 `xdslctl.bin configure` (unparsed)
 
-This is the **broadcom** driver default profile: same as **netgear**'s profile with the exception of `dlt2pev` fixed modulation mode and sra `off` in place of `on` .
+With this conf profile setting all the other modifications are ignored, included **snr tweak**.
 
-With this conf profile setting all the other modifications are ignored.
-
-* `own`
-
+### **own profile settings**
 User's own profile settings.
+
+Setup the settings manually: [**see next**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking/_edit#setup-own-profile-settings).
+
+Activate with: 
+
+`nvram set anc_dslconfprofile=own`
+
+`xdslctl configure`
 
 All tweaks configuration available: see next.
 
-## **Own Profile Settings**
+## **Setup "own profile" settings**
 These settings have effect only in conjunction with `anc_dslconfprofile=own` nvram setting.
 
 Type: 
@@ -99,7 +116,11 @@ Select the transmission mode: it depends from the connection type: adsl/vdsl .
 `VDSL2=vdsl2 only` (try to negotiate link faster forcing 'v' configure flag only)
 
 ### **Signal Noise Ratio**
-Enable this tweak with:
+This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only
+
+According, enable this tweak with:
+
+( `nvram set anc_dslconfprofile=own` )
 
 `nvram set anc_snrtweak_enable=1`
 
