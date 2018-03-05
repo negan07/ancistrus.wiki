@@ -6,11 +6,11 @@ Binaries included: `utelnetd`
 
 Usage: `rc_debug_mode < start restart startforced restartforced stop >`
 
-## Nvram variables: 
+## **Nvram variables:**
 
 `telnet_enable = 0|1 (0)`
 
-## Tested clients
+## **Tested clients**
 
 Unix: `telnet` (all)
 
