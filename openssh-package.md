@@ -18,7 +18,7 @@ Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdo
 
 ## Tested clients
 
-Unix: `openssh-client` (ssh 7.4p1@Debian)
+Unix: `openssh-client (ssh 7.4p1@Debian)`
 
 Windows: `putty` 0.70 .
 
