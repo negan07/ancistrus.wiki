@@ -116,11 +116,11 @@ Select the transmission mode: it depends from the connection type: adsl/vdsl .
 `VDSL2=vdsl2 only` (try to negotiate link faster forcing 'v' configure flag only)
 
 ### **Signal Noise Ratio**
-This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only
+This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only.
 
 According, enable this tweak with:
 
-( `nvram set anc_dslconfprofile=own` )
+`nvram set anc_dslconfprofile=own`
 
 `nvram set anc_snrtweak_enable=1`
 
