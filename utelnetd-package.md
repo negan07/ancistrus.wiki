@@ -14,7 +14,7 @@ Usage: `rc_debug_mode < start restart startforced restartforced stop >`
 
 Unix: `telnet` (all)
 
-Windows: `putty` 0.70, microsoft telnet, ...
+Windows: `putty 0.70`, `microsoft telnet`, ...
 
 IOS: `Termius`, `Iterminal` .
 
