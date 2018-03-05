@@ -201,7 +201,7 @@ Some other nvram temporary files are located in `/tmp/nv/` and they are referred
 
 **anc nvram show**:  nvram name=value list & status.
 
-**anc nvram get var1 var2 ... varn**:  get a var series: output is `var1=val1 var2=val2 ... varn=valn` ).
+**anc nvram get var1 var2 ... varn**: get a var series: output is `var1=val1 var2=val2 ... varn=valn` .
 
 **anc nvram rget var**:  get the value of a single var: output is `val1` only: useful to extract the value only.
 
