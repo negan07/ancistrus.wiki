@@ -1,6 +1,6 @@
 `opkg update && opkg install qos-sqm`
 
-Dependencies: `nvram, ancistrus-core, iproute2`
+Dependencies: `ancistrus-core, iproute2`
 
 Qdiscs available: **fq_codel** (new), **sfq** (builtin)
 
