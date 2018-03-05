@@ -2,6 +2,10 @@
 
 Dependencies: `ancistrus-core, iproute2`
 
+Nvram variables: many (see next).
+
+## **General**
+
 Qdiscs available: **fq_codel** (new), **sfq** (builtin)
 
 Shapers available: **htb** (builtin), **tbf** (builtin), **hfsc** (new)
