@@ -20,7 +20,7 @@ Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdo
 
 Unix: `openssh-client (ssh 7.4p1@Debian)`
 
-Windows: `putty` 0.70 .
+Windows: `putty 0.70` .
 
 IOS: `Termius`, `Iterminal` .
 
