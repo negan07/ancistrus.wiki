@@ -20,7 +20,7 @@ Profile settings can be setup with:
 `nvram set anc_dslconfprofile=<own|broadcom|netgear> (netgear)`
 
 ### **netgear profile settings**
-This is the original **netgear** setting configuration mode, **choosen as default**.
+This is the original **netgear** setting configuration mode, **chosen as default**.
 
 Activate with: 
 
