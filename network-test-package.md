@@ -12,7 +12,7 @@ This package is compound of 2 scripts belonging to CeroWrtScripts project:
 
 **betterspeedtest.sh**
 
-with the internal usage of included **netperf** package.
+with the internal usage of included [**Netperf**](https://hewlettpackard.github.io/netperf/) package.
 
 ### Netperfrunner.sh
 
