@@ -1,6 +1,6 @@
 The **startup.sh** script must be downloaded into running router at the `/etc` dir.
 
-See also the [documentation](https://raw.githubusercontent.com/negan07/ancistrus/master/scripts/startup.sh) inside the script itself.
+See also the [**documentation**](https://raw.githubusercontent.com/negan07/ancistrus/master/scripts/startup.sh) inside the script itself.
 
 The script can be executed once and only once and it should be deleted after being run successfully.
 
