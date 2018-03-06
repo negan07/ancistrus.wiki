@@ -24,7 +24,7 @@ Some **libarchive** Docs
 
 ## Zlib
 
-**Libarchive** in turn contains statically inside the **zlib** lib needed to let the utility work with **.gz** compression format. 
+This shared lib is needed to let the utility work with **.gz** compression format. 
 
 Some Zlib Docs
 
