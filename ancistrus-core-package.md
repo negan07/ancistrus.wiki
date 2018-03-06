@@ -31,7 +31,8 @@ Runlevel boot can be disabled at all typing: `nvram set anc_boot_disable=1`
 
 Runlevel boot can be enabled at all typing: `nvram unset anc_boot_disable`
 
-* `/etc/init.d/rcS.d/K*` commands are run with 'stop' parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
+### **K runlevel**
+`/etc/init.d/rcS.d/K*` commands are run with `stop` parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
 
 A common example of `K` runlevel usage is the usb **printserver/airprint**: this stuff is not present as rc service but it's run directly at the end of common boot stage. For this reason service inhibition script cannot be used and `K` runlevel comes in help.
 
@@ -57,7 +58,8 @@ Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=
 
 Runlevel `K` stage boot can be enabled typing: `nvram unset anc_kscripts_disable`
 
-* `/etc/init.d/rcS.d/S*` commands are run with 'start' parameter and they are historically used to run services at the current runlevel.
+### **S runlevel**
+`/etc/init.d/rcS.d/S*` commands are run with 'start' parameter and they are historically used to run services at the current runlevel.
 
 A common example of `S` runlevel usage is openssh `sshd` daemon startup at boot.
 
@@ -65,12 +67,10 @@ Runlevel `S` stage boot can be disabled typing: `nvram set anc_sscripts_disable=
 
 Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable`
 
-### Services
-
+## Services
 Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations or service inhibitions.
 
-* **Service inhibition** 
-
+### **Service inhibition** 
 Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
 
 Services available for disabling are: 
@@ -88,7 +88,6 @@ Example: to disable `show_mem_log` service that writes every hour the status of 
 ### Schedule
 
 ### Dsl Tweaking
-
 See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) page.
 
 ### Web GUI
