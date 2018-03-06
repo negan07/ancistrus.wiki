@@ -49,7 +49,7 @@ Same as typing:
 
 `xdslctl.bin configure` (unparsed)
 
-With this conf profile setting all the other modifications are ignored, included **snr tweak**.
+With this conf profile setting all the other modifications are ignored, included **snr** tweak.
 
 ### **own profile settings**
 User's own profile settings.
