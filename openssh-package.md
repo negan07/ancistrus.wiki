@@ -6,6 +6,10 @@ Binaries included: `sshd, ssh-keygen, scp`
 
 Config files: `/etc/sshd_config` (sshd)
 
+Encryption key files: stored permanently on `/config/nvram/ssh`
+
+Moduli file: stored permanently on: `/config/nvram/ssh` , working on: `/etc/moduli`
+
 Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli > (<debug>)`
 
 ## **Nvram variables:**
