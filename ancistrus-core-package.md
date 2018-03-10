@@ -83,7 +83,7 @@ To add a command, edit with the internal editor `vi` the related pre script:
 
 Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
 
-Restart the <service> itself with: 
+Restart the service itself with: 
 
 `rc <service> restart`
 
