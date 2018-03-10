@@ -223,10 +223,10 @@ To reactivate `check_fw` service only:
 
 `rc schedule start`
 
-### **Add an user cronjob event**
-Create a new cronjob event (usually a script or command to be run at a certain time).
+### **Add an user cronjob trigger event**
+Create here a new cronjob trigger event (usually a script or command to be run at a certain time).
 
-To create a new cronjob event type:
+To create a new cronjob event add the entire **cronjob string** ready to be added to **crontab** typing:
 
 `anc nvram add anc_sch_opt "<min> <hour> * * <weekday(s)> root <fullcommand>"`
 
@@ -242,8 +242,19 @@ To remove it type:
 
 `rc schedule start`
 
-For more explanations on **crontab**:
+For more explanations about **crontab**:
 
+**https://www.unix.com/man-page/linux/5/crontab/**
+
+**Example:**
+
+Create 2 trigger cronjob events for router leds management (turn off in the night, turn on on daylight).
+
+`anc nvram add anc_sch_opt "0 23 * * * root /usr/sbin/scripts/led.sh stop" "0 8 * * * root /usr/sbin/scripts/led.sh start"`
+
+`nvram commit`
+
+`rc schedule start`
 
 ## **Dsl Tweaking**
 See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) page.
