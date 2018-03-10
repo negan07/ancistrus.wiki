@@ -70,7 +70,7 @@ Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable
 ## **Services**
 Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd the router is able to execute commands or scripts _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations, service inhibitions or post-modifications on running services.
 
-**<service>** can be one of these common: `wan` (connection), `wlan` (wifi), `firewall` (ruleset), `schedule` (cronjob events) but also the others can be treated.
+**service** can be one of these common: `wan` (connection), `wlan` (wifi), `firewall` (ruleset), `schedule` (cronjob events) but also the others can be treated.
 
 ### **PRE service scripts**
 Located in: `/etc/init.d/rc.pre`
