@@ -67,8 +67,78 @@ Runlevel `S` stage boot can be disabled typing: `nvram set anc_sscripts_disable=
 
 Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable`
 
-## Services
-Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations or service inhibitions.
+## **Services**
+Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations, service inhibitions or post-modifications on running service.
+
+
+### **PRE service scripts**
+Located in: `/etc/init.d/rc.pre`
+
+Stored in: `/usr/etc/init.d/rc.pre`
+
+
+To add a command, edit with the internal editor `vi` the related post script: 
+
+`vi /etc/init.d/rc.post/<service>_post` 
+
+Make modifications then save then restart the <service> itself with: 
+
+`rc <service> restart`
+
+Store modifications permanently with: 
+
+`cp -f /etc/init.d/rc.post/<service>_post /usr/etc/init.d/rc.post/`
+
+**Examples:**
+
+Add some command after **wifi restart** event:
+
+`vi /etc/init.d/rc.post/wlan_post`
+
+make additions before `exit 0` save it
+
+restart service with: 
+
+`rc wlan restart`
+
+Store modifications permanently with: 
+
+`cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
+
+### **POST service scripts**
+Located in: `/etc/init.d/rc.post`
+
+Stored in: `/usr/etc/init.d/rc.post`
+
+Common usage services are: `wan` (connection), `wlan` (wifi), `firewall` (ruleset), `schedule` (cronjob events).
+
+To add a command, edit with the internal editor `vi` the related post script: 
+
+`vi /etc/init.d/rc.post/<service>_post` 
+
+Make modifications then save then restart the <service> itself with: 
+
+`rc <service> restart`
+
+Store modifications permanently with: 
+
+`cp -f /etc/init.d/rc.post/<service>_post /usr/etc/init.d/rc.post/`
+
+**Examples:**
+
+Add some command after **wifi restart** event:
+
+`vi /etc/init.d/rc.post/wlan_post`
+
+make additions before `exit 0` save it
+
+restart service with: 
+
+`rc wlan restart`
+
+Store modifications permanently with: 
+
+`cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
 
 ### **Service inhibition** 
 Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
