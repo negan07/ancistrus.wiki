@@ -155,17 +155,103 @@ Type: `rc_<service> enable` to enable a service.
 
 Example: to disable `show_mem_log` service that writes every hour the status of ram memory on router logging events, type: `rc_show_mem_log disable` .
 
-### Firewall
+## **Firewall**
+Virtual server rules & port translation for host machines can already be done with the original web GUI so no need for this.
 
-### Schedule
+### **Inbound rules for router**
+Add/delete an inbound firewall ruleset redirected to the router itself with the command:
 
-### Dsl Tweaking
+`anc fw <router|remote> <add|del> <ls|pf> <chainname> <udp|tcp|tcp/udp> <remport> <locport>` .
+
+**Explanation:**
+
+`<router|remote>` : **router** for no inbound restriction, **remote** to follow the **Remote Management** web GUI page restrictions: in this case, go to the web interface **Remote Management** page and choose one of the **Allow Remote Access By** selection modes: **single ip range ip list ip** (fill the empty fields) or choose **Everyone** (default). Then **Apply**.
+
+`<add|del>` : **add** or **remove** the ruleset.
+
+`<ls|pf>` : **local service** or **port forwarding** (generally only the first is used).
+
+`<chainname>` : **name** of the iptables **chains** you want to give (max 32 chars): typically the name of the service to be created.
+
+`<udp|tcp|tcp/udp>` : the connection protocol: **tcp**, **udp** or both **tcp/udp**
+
+`<remport>` : the **remote port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport.
+
+`<locport>` : the internal **local port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport. This portrange can be equal to remport range if no port translation is needed or same port is required.
+
+**Example:**
+
+Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
+
+`anc fw add ls tcp SSH 8222-8222 22-22` .
+
+## **Schedule**
+### **Remove a service cronjob event**
+To remove an unwanted scheduled cronjob created by the original firmware, locate the exact name of one or more unwanted services present on `/etc/crontab` .
+
+To **remove** a service from cronjob type:
+
+`anc nvram add anc_sch_rem <servicename>`
+
+`nvram commit`
+
+`rc schedule start`
+
+To **reactivate** the service cronjob event type:
+
+`anc nvram delete anc_sch_rem <servicename>`
+
+`nvram commit`
+
+`rc schedule start`
+
+**Example:**
+
+Remove both the hourly cronjob event related to service: `show_mem_log` (showing ram state on log event every hour) and `check_fw` service (checking fw every monday at a random hour in the night):
+
+`anc nvram add anc_sch_rem show_mem_log check_fw`
+
+`nvram commit`
+
+`rc schedule start`
+
+To reactivate `check_fw` service only:
+
+`anc nvram delete check_fw`
+
+`nvram commit`
+
+`rc schedule start`
+
+### **Add an user cronjob event**
+Create a new cronjob event (usually a script or command to be run at a certain time).
+
+To create a new cronjob event type:
+
+`anc nvram add anc_sch_opt "<min> <hour> * * <weekday(s)> root <fullcommand>"`
+
+`nvram commit`
+
+`rc schedule start`
+
+To remove it type:
+
+`anc nvram delete anc_sch_opt "<min> <hour> * * <weekday(s)> root <fullcommand>"`
+
+`nvram commit`
+
+`rc schedule start`
+
+For more explanations on **crontab**:
+
+
+## **Dsl Tweaking**
 See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) page.
 
-### Web GUI
+## **Web GUI**
 To come...
 
-## Nvram
+## **Nvram**
 
 Use `anc nvram < option >` for generic setting manipulation and permanent storage. 
 
@@ -173,7 +259,7 @@ Type `anc nvram` for nvram detailed help.
 
 See the related usage help next.
 
-### Examples
+### **Examples**
 
 Typical example is setting up **qos-sqm** package var settings.
 
@@ -231,7 +317,7 @@ or singularly with
 
 `anc nvram get VARN` .
 
-## Nvram structure explanation
+## **Nvram structure explanation**
 
 **libscnvram** has been updated with more internal options making setting treatment easier & more flexible.
 
@@ -244,7 +330,7 @@ At the end of the nvram file there's another **NULL** (so last 2 chars are **NUL
 `var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL`
 
 
-### Nvram subvalues
+### **Nvram subvalues**
 
 Each nvram var can also be compound of **subvars**.
 
@@ -256,19 +342,19 @@ So a var with a single subvar is equivalent to a simple var.
 `varlist=var1\1var2\1var3\1...varn`
 
 
-### Nvram commit changes
+### **Nvram commit changes**
 
 The volatile settings `/tmp/nvram` are saved permanently into its flash partition by `nvram commit` .
 
 
-### Other nvram files
+### **Other nvram files**
 
 There is also another nvram file, volatile only, called `/tmp/nvram.bcm` dedicated to broadcom settings: generally not needed for this usage.
 
 Some other nvram temporary files are located in `/tmp/nv/` and they are referred to internal system usage (firewall, wan connection, web interface ... ).
 
 
-### Options
+### **Options**
 
 **anc nvram show**: nvram name=value list & status.
 
