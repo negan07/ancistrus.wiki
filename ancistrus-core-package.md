@@ -70,16 +70,16 @@ Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable
 ## **Services**
 Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd now the router is able to execute commands _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations, service inhibitions or post-modifications on running service.
 
+**<service>** can be one of these common: `wan` (connection), `wlan` (wifi), `firewall` (ruleset), `schedule` (cronjob events) but also the others can be treated.
 
 ### **PRE service scripts**
 Located in: `/etc/init.d/rc.pre`
 
 Stored in: `/usr/etc/init.d/rc.pre`
 
+To add a command, edit with the internal editor `vi` the related pre script: 
 
-To add a command, edit with the internal editor `vi` the related post script: 
-
-`vi /etc/init.d/rc.post/<service>_post` 
+`vi /etc/init.d/rc.pre/<service>_pre` 
 
 Make modifications then save then restart the <service> itself with: 
 
@@ -87,13 +87,13 @@ Make modifications then save then restart the <service> itself with:
 
 Store modifications permanently with: 
 
-`cp -f /etc/init.d/rc.post/<service>_post /usr/etc/init.d/rc.post/`
+`cp -f /etc/init.d/rc.pre/<service>_pre /usr/etc/init.d/rc.pre/`
 
 **Examples:**
 
-Add some command after **wifi restart** event:
+Add some command before **wifi restart** event:
 
-`vi /etc/init.d/rc.post/wlan_post`
+`vi /etc/init.d/rc.post/wlan_pre`
 
 make additions before `exit 0` save it
 
@@ -103,14 +103,12 @@ restart service with:
 
 Store modifications permanently with: 
 
-`cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
+`cp -f /etc/init.d/rc.pre/wlan_pre /usr/etc/init.d/rc.pre/`
 
 ### **POST service scripts**
 Located in: `/etc/init.d/rc.post`
 
 Stored in: `/usr/etc/init.d/rc.post`
-
-Common usage services are: `wan` (connection), `wlan` (wifi), `firewall` (ruleset), `schedule` (cronjob events).
 
 To add a command, edit with the internal editor `vi` the related post script: 
 
