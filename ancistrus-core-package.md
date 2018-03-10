@@ -207,7 +207,7 @@ To **reactivate** the service cronjob event type:
 
 **Example:**
 
-Remove both the hourly cronjob event related to service: `show_mem_log` (showing ram state on log event every hour) and `check_fw` service (checking fw every monday at a random hour in the night):
+Remove both the hourly cronjob event related to service: `show_mem_log` (showing ram state on log event every hour) and `check_fw` service (checking firewall rulesets every monday at a random hour in the night):
 
 `anc nvram add anc_sch_rem show_mem_log check_fw`
 
