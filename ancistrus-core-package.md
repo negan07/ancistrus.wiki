@@ -81,7 +81,9 @@ To add a command, edit with the internal editor `vi` the related pre script:
 
 `vi /etc/init.d/rc.pre/<service>_pre` 
 
-Make modifications then save then restart the <service> itself with: 
+Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
+
+Restart the <service> itself with: 
 
 `rc <service> restart`
 
@@ -89,15 +91,15 @@ Store modifications permanently with:
 
 `cp -f /etc/init.d/rc.pre/<service>_pre /usr/etc/init.d/rc.pre/`
 
-**Examples:**
+**Example:**
 
 Add some command before **wifi restart** event:
 
 `vi /etc/init.d/rc.post/wlan_pre`
 
-make additions before `exit 0` save it
+Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
 
-restart service with: 
+Restart service with: 
 
 `rc wlan restart`
 
@@ -114,7 +116,9 @@ To add a command, edit with the internal editor `vi` the related post script:
 
 `vi /etc/init.d/rc.post/<service>_post` 
 
-Make modifications then save then restart the <service> itself with: 
+Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
+
+Restart service with: 
 
 `rc <service> restart`
 
@@ -128,9 +132,9 @@ Add some command after **wifi restart** event:
 
 `vi /etc/init.d/rc.post/wlan_post`
 
-make additions before `exit 0` save it
+Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
 
-restart service with: 
+Restart service with: 
 
 `rc wlan restart`
 
