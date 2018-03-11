@@ -128,7 +128,7 @@ disable remote ssh with:
 `rc_ssh remotedown`
 
 ### sshd_config
-The config file includes many settings: for a further knowledge read the [**bsd tutorial**](http://netbsd.gw.com/cgi-bin/man-cgi?sshd_config+5+NetBSD-5.0)
+The config file includes many settings: for a further knowledge read the [**bsd tutorial**](http://netbsd.gw.com/cgi-bin/man-cgi?sshd_config+5+NetBSD-5.0) .
 
 Config file is stored in `/usr/etc/sshd_config` and located in `/etc/sshd_config`
 
