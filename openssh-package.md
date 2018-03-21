@@ -10,7 +10,9 @@ Encryption key files: stored permanently on `/config/nvram/ssh`
 
 Moduli file: stored permanently on: `/config/nvram/ssh` , working on: `/etc/moduli`
 
-Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli > (<debug>)`
+GUI section: `Management`
+
+Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli zipkeys > (<debug>)`
 
 ## **Nvram variables:**
 
@@ -55,6 +57,8 @@ Stop the service with:
 
 `rc ssh stop`
 
+(**GUI Tick/Untick: _Turn SSH Daemon On_ then Click: _Apply_**).
+
 The first time running **rc_ssh start** : 
 * script will call included binary **ssh-keygen** creating the needed **private & public** encryption **keys** through router's builtin **openssl** tool;
 
@@ -62,7 +66,9 @@ The first time running **rc_ssh start** :
 
 * in addition, [**moduli**](http://man7.org/linux/man-pages/man5/moduli.5.html) keyfiles can be generated for enhanced better security.
 
-Type: `rc_ssh regenkeys` to renew/regenerate the keys.
+Type: `rc_ssh regenkeys` to renew/regenerate the keys (**GUI Click: _Keys Regeneration_**).
+
+Type: `rc_ssh zipkeys` to create a zip file `/tmp/ssh.zip` containing keys ready to be downloaded locally with **scp** (**GUI Click: _Download Keys_**).
 
 Type: `rc_ssh regenauth` to renew/regenerate the auth file.
 
@@ -103,7 +109,7 @@ Other machines: follow [**this**](http://osxdaily.com/2012/05/25/how-to-set-up-a
 
 ## **Activate remote access**
 
-To remotely access the router through ssh, first go to the web interface **Remote Management** page and choose one of the **Allow Remote Access By** selection modes: **single** ip **range** ip **list** ip (fill the empty fields) or choose **Everyone** (default). Then **Apply**.
+To remotely access the router through ssh, first go to the web interface **Remote Management** page (**GUI _Click: Select Remote Access Type_**) and choose one of the **Allow Remote Access By** selection modes: **single** ip **range** ip **list** ip (fill the empty fields) or choose **Everyone** (default). Then **Apply**.
 
 There's **no need** to activate the https remote service too.
 
@@ -113,7 +119,9 @@ Then setup the remote access tcp connection port with:
 
 with xxxxx usually a non common port between **1025-65535** : avoid choosing an already used port for forwarding/triggering services or https remote service.
 
-then enable the remote setting typing:
+**GUI Type the remote port number on: _SSH remote port number_ box** .
+
+Then enable the remote setting typing:
 
 `nvram set ssh_remote_enable=1`
 
@@ -127,6 +135,8 @@ disable remote ssh with:
 
 `rc_ssh remotedown`
 
+**GUI Tick/Untick: _Turn SSH Access Remote On_ then Click: _Apply_** .
+
 ### sshd_config
 The config file includes many settings: for a further knowledge read the [**bsd tutorial**](http://netbsd.gw.com/cgi-bin/man-cgi?sshd_config+5+NetBSD-5.0) .
 
@@ -134,7 +144,9 @@ Config file is stored in `/usr/etc/sshd_config` and located in `/etc/sshd_config
 
 To make modifications, `vi /etc/sshd_config` then save it and reload ssh with: `rc_ssh start` .
 
-To store permanently config file modifications: `cp -f /etc/ssh_config /usr/etc/`
+To store permanently config file modifications: `cp -f /etc/ssh_config /usr/etc/` .
+
+**GUI Click: _Modify SSH Daemon Config_ , edit text then Click: _Save_ then Click: _Apply_** .
 
 The config file will be mantained unaltered also after package removal/upgrade.
 
