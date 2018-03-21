@@ -51,7 +51,7 @@ Same as typing:
 
 With this conf profile setting all the other modifications are ignored, included **snr** tweak.
 
-### **own profile settings**
+### **Personal profile settings**
 User's own profile settings.
 
 Setup the settings manually: [**see next**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking/_edit#setup-own-profile-settings).
