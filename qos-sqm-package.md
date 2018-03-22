@@ -4,8 +4,7 @@ Dependencies: `ancistrus-core, iproute2`
 
 Nvram variables: many (see next).
 
-## **General**
-
+# **General**
 Qdiscs available: **fq_codel** (new), **sfq** (builtin)
 
 Shapers available: **htb** (builtin), **tbf** (builtin), **hfsc** (new)
@@ -63,13 +62,10 @@ _#_
 _############################################################################_
 
 
-## Usage
-
+# **Usage**
 `/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop show stats version help> (<debug>) (<verbose>)`
 
-
-### Main recipes
-
+## **Main recipes**
 Used in conjuntion with general netgear code builtin command `rc qos` including startup .
 
 **rc qos start** - stop and start qos-sqm (if qos enable) : remove qdisc class filter & netfilter rules then build them all.
@@ -78,9 +74,7 @@ Used in conjuntion with general netgear code builtin command `rc qos` including 
 
 **rc qos stop** - stop qos-sqm: remove qdisc class filter & netfilter rules.
 
-
-### Other recipes
-
+### **Other recipes**
 **/usr/sbin/rc_app/rc_qos startforced** : stop and start qos-sqm anyway without checking `qos_enable` nvram setting.
 
 **/usr/sbin/rc_app/rc_qos restartforced** : same as `startforced` .
@@ -93,9 +87,7 @@ Used in conjuntion with general netgear code builtin command `rc qos` including 
 
 **/usr/sbin/rc_app/rc_qos help**: help usage instructions.
 
-
-### Debug
-
+### **Debug**
 To debug the scripts, in addition with previous there are this 2 last options ( _use as lasts in order_ ):
 
 **debug**: during scripts execution it creates a debug temporary file `/tmp/qosdebug.log` for debug purpose usage.
@@ -103,14 +95,11 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 **verbose**: _used only in addition with debug parameter_  it shows pedantic messages during scripts execution. 
 
 
-## Settings
-
+# **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
-
-### Main settings
-
-**qos_enable**
+## **Main settings**
+### **qos_enable**
 
 ' _0_ ': disable qos
 
@@ -118,21 +107,18 @@ There are many settings, but the main are generally the most important to know a
 
 (_Default_: **0**).
 
-**qos_uplink_rate**
-
+### **qos_uplink_rate**
 Real upload bandwidth in _kbps_ (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
 It is the most important parameter, bad setting may bring to qos failure.
 
 (_Default_: **512**).
 
-**qos_dwlink_rate**
-
+### **qos_dwlink_rate**
 Real download bandwidth in kbps: as before. 
 
 (_Default_: **0** = _download qos disabled_).
 
-**qos_llayer**
-
+### **qos_llayer**
 Adsl link layer.
 
 _Options_
@@ -145,8 +131,7 @@ _Options_
 
 (_Default_: **none**).
 
-**qos_disc**
-
+### **qos_disc**
 The qos disc sched algorithm used: note that the related sched disc algorithm must be available on router.
 
 _Options available_
@@ -157,8 +142,7 @@ _Options available_
 
 (_Default_: **fq_codel**).
 
-**qos_shaper**
-
+### **qos_shaper**
 The qos shaper sched algorithm used: note that the related shaper sched algorithm must be available on router. 
 
 _Options available_
@@ -171,21 +155,17 @@ _Options available_
 
 (_Default_: **htb**).
 
-
-### Other settings
-
+## **Other settings**
 Default values should commonly satisfy: change them only if you know what to do. 
 Consider that ingress=download, egress=upload. 
 
-**qos_script**
-
+### **qos_script**
 Use a custom qos script instead of builtin. Scripts must have .sqm extension and must have compatible content.
 Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
 
 (_Default_: **void**).
 
-**qos_llam**
-
+### **qos_llam**
 Link layer adjustment method.
 
 _Options available_
@@ -196,8 +176,7 @@ _Options available_
 
 (_Default_: **default**=' _tc_stab_ ').
 
-**qos_zero_dscp_egress**
-
+### **qos_zero_dscp_egress**
 _Options available_
 
 ' _1_ ': squashing differentiated services code points (DSCP) on egress.
@@ -206,8 +185,7 @@ _Options available_
 
 (_Default_: **1**).
 
-**qos_zero_dscp_ingress**
-
+### **qos_zero_dscp_ingress**
 _Options available_
 
 ' _1_ ': squashing differentiated services code points (DSCP) from ingress
@@ -216,8 +194,7 @@ _Options available_
 
 (_Default_: **1**).
 
-**qos_ignore_dscp_egress**
-
+### **qos_ignore_dscp_egress**
 _Options available_
 
 ' _1_ ': do not perform DSCP based filtering on egress (1-tier classification).
@@ -226,8 +203,7 @@ _Options available_
 
 (_Default_: **1**).
 
-**qos_ignore_dscp_ingress**
-
+### **qos_ignore_dscp_ingress**
 _Options available_
 
 ' _1_ ': do not perform DSCP based filtering on ingress (1-tier classification).
@@ -236,8 +212,7 @@ _Options available_
 
 (_Default_: **0**).
 
-**qos_dserv_ingress**
-
+### **qos_dserv_ingress**
 Ingress prioritization scheme. 
 
 _Options available_
@@ -254,8 +229,7 @@ For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatic
 
 (_Default_: **diffserv3**).
 
-**qos_dserv_egress**
-
+### **qos_dserv_egress**
 Egress prioritization scheme. 
 
 _Options available_
@@ -272,38 +246,32 @@ For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatic
 
 (_Default_: **diffserv3**).
 
-**qos_ipt_mask**
-
+### **qos_ipt_mask**
 Iptables mask. To disable: set mask to ' _0xffffffff_ '.
 
 (_Default_: **0xff**).
 
-**qos_overhead**
-
+### **qos_overhead**
 Per-packet size overhead: can be negative.
 
 (_Default_: **0**).
 
-**qos_stab_mtu**
-
+### **qos_stab_mtu**
 Max packet size creating size table for.
 
 (_Default_: **2047**).
 
-**qos_stab_mpu**
-
+### **qos_stab_mpu**
 Min packet size used.
 
 (_Default_: **0**).
 
-**qos_stab_tsize**
-
+### **qos_stab_tsize**
 Table size.
 
 (_Default_: **512**).
 
-**qos_autoflow**
-
+### **qos_autoflow**
 _Options available_
 
 ' _1_ ': limit the number of flows.
@@ -312,38 +280,32 @@ _Options available_
 
 (_Default_: **0**).
 
-**qos_limit**
-
+### **qos_limit**
 Global queue size hard limit.
 
 (_Default_: **1001**).
 
-**qos_ilimit**
-
+### **qos_ilimit**
 Ingress queue size limit.
 
 (_Default_: **void**).
 
-**qos_elimit**
-
+### **qos_elimit**
 Egress queue size limit.
 
 (_Default_: **void**).
 
-**qos_itarget**
-
+### **qos_itarget**
 Ingress minimum queue delay target.
 
 (_Default_: **void**).
 
-**qos_etarget**
-
+### **qos_etarget**
 Egress minimum queue delay target.
 
 (_Default_: **void**).
 
-**qos_iecn**
-
+### **qos_iecn**
 Ingress Explicit Congestion Notification.
 
 _Options available_
@@ -354,8 +316,7 @@ _Options available_
 
 (_Default_: **ECN**).
 
-**qos_eecn**
-
+### **qos_eecn**
 Egress Explicit Congestion Notification.
 
 _Options available_
@@ -366,27 +327,23 @@ _Options available_
 
 (_Default_: **ECN**).
 
-**qos_idisc_opts**
-
+### **qos_idisc_opts**
 Other defined ingress qdisc options.
 
 (_Default_: **void**).
 
-**qos_edisc_opts**
-
+### **qos_edisc_opts**
 Other defined egress qdisc options.
 
 (_Default_: **void**).
 
-**qos_codel_target**
-
+### **qos_codel_target**
 Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from
 dw bandwidth and it is recalculated.
 
 (_Default_: **5ms**).
 
-**qos_shaper_burst**
-
+### **qos_shaper_burst**
 _Options available_
 
 ' _1_ ': set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded.
@@ -395,8 +352,7 @@ _Options available_
 
 (_Default_: **1**).
 
-**qos_htb_quantum_function**
-
+### **qos_htb_quantum_function**
 Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
 
 _Options available_
@@ -409,9 +365,7 @@ In case of other option a value of _1500_ will be used as fallback.
 
 (_Default_: **linear**).
 
-
-## How to setup
-
+## **How to setup**
 All settings can be setup at once with:
 
 `anc nvram set qos_enable 1 qos_uplink_rate 400 qos_dwlink_rate 15000 ... VARN VALN` .
@@ -466,9 +420,7 @@ or singularly with:
 
 `anc nvram get VARN` .
 
-
-### Setup with web-gui
-
+## **Setup with web GUI**
 You can only setup `qos_uplink_rate` **Kbps** value and `enable/disable` **qos-sqm** with the related **gui web interface page** (tick/untick **enable qos**). 
 
 At this stage, other settings ( `qos_dwlink_rate`, `qos_disc`, ... ) seen before must be setup by **terminal console** only. 
