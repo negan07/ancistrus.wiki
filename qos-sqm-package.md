@@ -473,4 +473,4 @@ You can only setup `qos_uplink_rate` **Kbps** value and `enable/disable` **qos-s
 
 At this stage, other settings ( `qos_dwlink_rate`, `qos_disc`, ... ) seen before must be setup by **terminal console** only. 
 
-**N.B.**: the other class settings and services present in the gui web page won't affect **qos-sqm**: it doesn't need to use the NG original classification method.
+**N.B.**: the other class settings and services present in the gui web page won't affect **qos-sqm**: it doesn't need to use the NG original classification method because it uses a more reliable DSCP filtering classification method.
