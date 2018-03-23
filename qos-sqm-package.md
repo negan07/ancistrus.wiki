@@ -187,8 +187,8 @@ _Options available_
 
 (_Default_: **0**).
 
-### **qos_dserv_ingress**
-Ingress prioritization scheme. 
+### **qos_dserv_egress**
+Egress prioritization scheme. 
 
 _Options available_
 
@@ -204,8 +204,8 @@ For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatic
 
 (_Default_: **diffserv3**).
 
-### **qos_dserv_egress**
-Egress prioritization scheme. 
+### **qos_dserv_ingress**
+Ingress prioritization scheme. 
 
 _Options available_
 
