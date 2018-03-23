@@ -37,31 +37,6 @@ Some Docs:
 
 [https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/](https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/)
 
-_############################################################################_
-
-_# (Cero3 Shaper)_
-
-_#   Copyright (C) 2012-6_
-
-_#       Michael D. Taht, Toke Høiland-Jørgensen, Sebastian Moeller`_
-
-_#       Eric Luehrsen_
-
-_#_
-
-_############################################################################_
-
-_#_
-
-_#   Copyright (C) 2017_
-
-_#       Tony Ambardar_
-
-_#_
-
-_############################################################################_
-
-
 # **Usage**
 `/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop show stats version help> (<debug>) (<verbose>)`
 
