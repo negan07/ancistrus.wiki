@@ -64,7 +64,7 @@ Activate with:
 
 All tweaks configuration available: see next.
 
-## **Setup "own profile" settings**
+## **Setup personal (own) profile settings**
 These following settings have effect **only in conjunction with** `anc_dslconfprofile=own` nvram setting.
 
 Type: 
