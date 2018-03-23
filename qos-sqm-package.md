@@ -94,7 +94,7 @@ Real download bandwidth in kbps: as before.
 (_Default_: **0** = _download qos disabled_).
 
 ### **qos_llayer**
-Adsl link layer.
+Dsl link layer.
 
 _Options_
 
