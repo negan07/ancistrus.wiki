@@ -260,18 +260,13 @@ Global queue size hard limit.
 
 (_Default_: **1001**).
 
-### **qos_ilimit**
-Ingress queue size limit.
-
-(_Default_: **void**).
-
 ### **qos_elimit**
 Egress queue size limit.
 
 (_Default_: **void**).
 
-### **qos_itarget**
-Ingress minimum queue delay target.
+### **qos_ilimit**
+Ingress queue size limit.
 
 (_Default_: **void**).
 
@@ -280,16 +275,10 @@ Egress minimum queue delay target.
 
 (_Default_: **void**).
 
-### **qos_iecn**
-Ingress Explicit Congestion Notification.
+### **qos_itarget**
+Ingress minimum queue delay target.
 
-_Options available_
-
-' _ECN_ ': ingress ECN on.
-
-' _NOECN_ ': ingress ECN off.
-
-(_Default_: **ECN**).
+(_Default_: **void**).
 
 ### **qos_eecn**
 Egress Explicit Congestion Notification.
@@ -302,13 +291,24 @@ _Options available_
 
 (_Default_: **ECN**).
 
-### **qos_idisc_opts**
-Other defined ingress qdisc options.
+### **qos_iecn**
+Ingress Explicit Congestion Notification.
 
-(_Default_: **void**).
+_Options available_
+
+' _ECN_ ': ingress ECN on.
+
+' _NOECN_ ': ingress ECN off.
+
+(_Default_: **ECN**).
 
 ### **qos_edisc_opts**
 Other defined egress qdisc options.
+
+(_Default_: **void**).
+
+### **qos_idisc_opts**
+Other defined ingress qdisc options.
 
 (_Default_: **void**).
 
