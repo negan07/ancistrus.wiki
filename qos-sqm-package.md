@@ -169,24 +169,6 @@ _Options available_
 
 (_Default_: **1**).
 
-### **qos_ignore_dscp_egress**
-_Options available_
-
-' _1_ ': do not perform DSCP based filtering on egress (1-tier classification).
-
-' _0_ ': perform DSCP based filtering on egress (n-tier classification).
-
-(_Default_: **1**).
-
-### **qos_ignore_dscp_ingress**
-_Options available_
-
-' _1_ ': do not perform DSCP based filtering on ingress (1-tier classification).
-
-' _0_ ': perform DSCP based filtering on ingress (n-tier classification).
-
-(_Default_: **0**).
-
 ### **qos_dserv_egress**
 Egress prioritization scheme. 
 
@@ -220,6 +202,24 @@ For _htb_, _hfsc_ shapers:
 For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
 
 (_Default_: **diffserv3**).
+
+### **qos_ignore_dscp_egress**
+_Options available_
+
+' _1_ ': do not perform DSCP based filtering on egress (1-tier classification).
+
+' _0_ ': perform DSCP based filtering on egress (n-tier classification).
+
+(_Default_: **1**).
+
+### **qos_ignore_dscp_ingress**
+_Options available_
+
+' _1_ ': do not perform DSCP based filtering on ingress (1-tier classification).
+
+' _0_ ': perform DSCP based filtering on ingress (n-tier classification).
+
+(_Default_: **0**).
 
 ### **qos_ipt_mask**
 Iptables mask. To disable: set mask to ' _0xffffffff_ '.
