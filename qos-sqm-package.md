@@ -135,7 +135,7 @@ Default values should commonly satisfy: change them only if you know what to do.
 Consider that ingress=download, egress=upload. 
 
 ### **qos_script**
-Use a custom qos script instead of builtin. Scripts must have .sqm extension and must have compatible content.
+Use a **personal qos script** instead of builtin. Scripts must have .sqm extension and must have compatible content. (see qos-sqm documentation). Scripts must be located at: `/usr/sbin/scripts` location.
 Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
 
 (_Default_: **void**).
