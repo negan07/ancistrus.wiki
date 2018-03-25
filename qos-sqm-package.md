@@ -204,18 +204,20 @@ For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatic
 (_Default_: **diffserv3**).
 
 ### **qos_ignore_dscp_egress**
+Choose the priority scheme strategy.
 _Options available_
 
-' _1_ ': do not perform DSCP based filtering on egress (1-tier classification).
+' _1_ ': undifferentiated, do not perform DSCP based filtering on egress (1-tier classification).
 
 ' _0_ ': perform DSCP based filtering on egress (n-tier classification).
 
 (_Default_: **1**).
 
 ### **qos_ignore_dscp_ingress**
+Choose the priority scheme strategy.
 _Options available_
 
-' _1_ ': do not perform DSCP based filtering on ingress (1-tier classification).
+' _1_ ': undifferentiated, do not perform DSCP based filtering on ingress (1-tier classification).
 
 ' _0_ ': perform DSCP based filtering on ingress (n-tier classification).
 
