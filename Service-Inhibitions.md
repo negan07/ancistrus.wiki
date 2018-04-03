@@ -1,4 +1,8 @@
-Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
+This section explains how to disable some router services if unwanted/unused/annoying.
+
+Some services can be already disabled from original web gui pages so no need to use this.
+
+Not all services can be disabled because essentials. 
 
 Services available for disabling are: 
 
