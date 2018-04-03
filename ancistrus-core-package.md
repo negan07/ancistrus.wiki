@@ -40,23 +40,21 @@ Type:
 
 `nvram set printserver_disable=1` 
 
-`/etc/init.d/printserverkill.sh`
+`/etc/init.d/printserverkill.sh enablekill`
 
-to disable printserver/airprint .
+to disable printserver/airprint.
 
 Type:
 
-`nvram unset printserver_disable` 
+`nvram set printserver_disable=0` 
 
-`KC_BONJOUR &`
-
-`KC_PRINT &`
+`/etc/init.d/printserverkill.sh disablekill`
 
 to enable printserver/airprint again.
 
 Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=1`
 
-Runlevel `K` stage boot can be enabled typing: `nvram unset anc_kscripts_disable`
+Runlevel `K` stage boot can be enabled typing: `nvram set anc_kscripts_disable=0`
 
 ### **S runlevel**
 `/etc/init.d/rcS.d/S*` commands are run with 'start' parameter and they are historically used to run services at the current runlevel.
@@ -65,7 +63,7 @@ A common example of `S` runlevel usage is openssh `sshd` daemon startup at boot.
 
 Runlevel `S` stage boot can be disabled typing: `nvram set anc_sscripts_disable=1`
 
-Runlevel `S` stage boot can be enabled typing: `nvram unset anc_sscripts_disable`
+Runlevel `S` stage boot can be enabled typing: `nvram set anc_sscripts_disable=0`
 
 ## **Services**
 Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd the router is able to execute commands or scripts _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations, service inhibitions or post-modifications on running services.
@@ -142,12 +140,52 @@ Store modifications permanently with:
 
 `cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
 
-### **Service inhibition** 
+## **Service Inhibitions** 
 Some services can be already disabled from web gui so no need to use this. Not all services can be disabled because essentials. 
 
 Services available for disabling are: 
 
-`apple check_conn check_fw dnrd dnshj iserver led_ctrl ntp potcounter printk schedule show_mem_log syslogd xCloud`
+`check_conn check_fw dnrd dnshj apple iserver led_ctrl ntp potcounter printk schedule show_mem_log syslogd xCloud`
+
+### **check_conn**
+Connection checking: ping randomly remote host and so on to check if router is connected properly.
+
+### **check_fw**
+Check the firewall rules every Monday night at a certain random time pinging some Netgear remote hosts and so on.
+
+### **dnrd**
+**Domain Name Relay Daemon** for caching, forwarding DNS proxy server. It can be disabled only if dhcp is disabled/unused and all the host machines connected to the router makes dns detection by themselves or in a different way.
+
+### **dnshj
+Dns hijacking: used by the router to fetch some overrides aliases for internal/external Netgear own services.
+
+### **apple**
+Apple time machine service for IOS. If no Apple/IOS devices are present this stuff can be disabled saving some resources.
+
+### **iserver**
+Apple Itunes service. If no Apple/IOS client devices running Itunes are present this stuff can be disabled saving some resources.
+
+### **led_ctrl
+Led control (blink/unblink/off): note that power led isn't under control of this service.
+
+For a complete led control use the [led.sh treatment script](https://github.com/negan07/ancistrus/wiki/Board-leds-treatment) script.
+
+### **ntp
+Netgear's own ntp client used to fetch & mantain/sync local time. Note that disabling this service the cron schedule functionalities like `wlan/led schedule` can't work properly.
+
+### **potcounter
+A traffic measurement counter. Note that this service is disabled as default.
+
+### **printk
+Kernel messages for debug or alert purposes.
+
+### **schedule
+Cron daemon service for schedule events. Note that disabling this service all the related periodically running services  like dynamic dns/noip or wlan/led schedule can't work properly.
+
+### **show_mem_log
+
+
+syslogd xCloud
 
 Type: `rc_<service> disable` to disable a service. 
 
