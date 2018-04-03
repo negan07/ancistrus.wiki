@@ -10,6 +10,10 @@ nvram variable settings: many (see next).
 It consists of:
 * **service** runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
 
+* **schedule events** to add/remove cronjobs;
+
+* **service inhibitions** to inhibit some services from running;
+
 * **firewall** creation rules module integrating with internal firewall service to enable remote services or else;
 
 * **dsl** tweaking module to integrate dsl driver configuration settings;
@@ -19,7 +23,6 @@ It consists of:
 * all the **nvram** settings treatments included into modified **libscnvram.so** and some useful conversion tools;
 
 ## Usage
-
 ### Runlevel startup
 Similar to classic Debian machines boot startup sequence, after running `/usr/etc/rcS` init script, the router executes `/etc/init.d/rcS/K[0-9][0-9]*` then `/etc/init.d/rcS/S[0-9][0-9]*` scripts present as symlinks in alphabetical order. 
 
