@@ -26,9 +26,6 @@ Apple time machine service for IOS. If no Apple/IOS devices are present this stu
 ### **iserver**
 Apple Itunes service. If no Apple/IOS client devices running Itunes are present this stuff can be disabled saving some resources.
 
-### **led_ctrl**
-Led control (blink/unblink/off): note that power led isn't under control of this service.
-
 For a complete led control use the [led.sh treatment script](https://github.com/negan07/ancistrus/wiki/Board-leds-treatment) script.
 
 ### **ntp**
@@ -52,6 +49,9 @@ This service fills proper messages onto the router logging events. Note that dis
 ### **xCloud**
 This service activates the Netgear XCloud agent. If unused can be disabled to save some resources.
 
+### **led_ctrl**
+Led control (blink/unblink/off): note that power led isn't under control of this service.
+
 ### **printserver**
 This service activates the usb **printserver/airprint** : this stuff is not present as rc service but it's run directly at the end of common boot stage. It can be disabled if no printers are connected to the usb ports saving a good amount of resources. Printers connected through lan/wlan are not affected by this running service.
 
@@ -71,7 +71,7 @@ Type:
 
 to enable printserver/airprint again.
 
-### **Usage**
+## **Usage**
 Type: `rc_<service> disable` to disable a service. 
 
 Type: `rc_<service> enable` to enable a service. 
