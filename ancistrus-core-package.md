@@ -34,7 +34,7 @@ Runlevel boot can be enabled at all typing: `nvram unset anc_boot_disable`
 ### **K runlevel**
 `/etc/init.d/rcS.d/K*` commands are run with `stop` parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
 
-A common example of `K` runlevel usage is the usb **printserver/airprint**: this stuff is not present as rc service but it's run directly at the end of common boot stage. For this reason service inhibition script cannot be used and `K` runlevel comes in help.
+A common example of `K` runlevel usage is the usb [**printserver/airprint**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions#printserver) service: this stuff is not present as rc service but it's run directly at the end of common boot stage. For this reason service inhibition script cannot be used and `K` runlevel comes in help.
 
 Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=1`
 
@@ -125,7 +125,7 @@ Store modifications permanently with:
 `cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
 
 ### **Service Inhibitions**
-Read [**This**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) document.
+See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) page.
 
 ## **Firewall**
 Virtual server rules & port translation for host machines can already be done with the original web GUI so no need for this.
@@ -232,7 +232,7 @@ Create 2 trigger cronjob events for router leds management (turn off in the nigh
 See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) page.
 
 ## **Web GUI**
-To come...
+See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Web-GUI) page.
 
 ## **Nvram**
 
