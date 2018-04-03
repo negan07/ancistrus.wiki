@@ -1,0 +1,1 @@
+Web-GUI is included into [**ancistrus-core**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package) package version >= **1.0.0** .
