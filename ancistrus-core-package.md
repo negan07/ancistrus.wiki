@@ -124,7 +124,7 @@ Store modifications permanently with:
 
 `cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
 
-### **Service Inhibitions**
+## **Service Inhibitions**
 See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) page.
 
 ## **Firewall**
