@@ -8,19 +8,19 @@ nvram variable settings: many (see next).
 **Core** (**ancistrus-core**) `anc` multibinary can be considered a bridge between original firmware and work modifications.
 
 It consists of:
-* **service** runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
+* [**service**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#runlevel-startup) runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
 
-* **service inhibitions** to inhibit some services from running;
+* [**service inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) to inhibit some services from running;
 
-* **firewall** creation rules module integrating with internal firewall service to enable remote services or else;
+* [**firewall**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
 
-* **schedule events** to add/remove cronjobs;
+* [**schedule events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events)**schedule events** to add/remove cronjobs;
 
-* **dsl** tweaking module to integrate dsl driver configuration settings;
+* [**dsl**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking)**dsl** tweaking module to integrate dsl driver configuration settings;
 
-* common gateway interface for **web GUI** interface;
+* common gateway interface for [**web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI)**web GUI** interface;
 
-* all the **nvram** settings treatments included into modified **libscnvram.so** and some useful conversion tools;
+* all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram)**nvram** settings treatments included into modified **libscnvram.so** and some useful conversion tools;
 
 ## Usage
 ### Runlevel startup
