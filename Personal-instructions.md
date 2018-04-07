@@ -101,4 +101,4 @@ Add/delete an inbound firewall ruleset redirected to the router itself with the 
 
 Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
 
-`anc fw add ls tcp SSH 8222-8222 22-22` .
+`anc fw add ls tcp SSH 8222 22` .
