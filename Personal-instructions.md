@@ -167,12 +167,6 @@ Add/delete an inbound firewall ruleset redirected to the router itself with the 
 
 `<locport>` : the internal **local port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport. This portrange can be equal to remport range if no port translation is needed or same port is required.
 
-**Example:**
-
-Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
-
-`anc fw add ls tcp SSH 8222 22` .
-
 Save rules permanently typing:
 
 `anc nvram add anc_fwup_opt "<rule>"`
@@ -184,3 +178,17 @@ Delete a previously inserted rule typing:
 Empty rules typing:
 
 `anc nvram unset anc_fwup_opt`
+
+**Example:**
+
+Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
+
+Create the ruleset typing:
+
+`anc fw add ls tcp SSH 8222 22` .
+
+Save rule with:
+
+`anc nvram add anc_fwup_opt "anc fw add ls tcp SSH 8222 22"`
+
+`nvram commit`
