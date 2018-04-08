@@ -16,7 +16,7 @@ It is compound by:
 
 * [**schedule events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events) to add/remove cronjobs;
 
-* [**Personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
+* [**personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
 
 * [**firewall**](https://github.com/negan07/ancistrus/wiki/Personal-instructions#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
 
