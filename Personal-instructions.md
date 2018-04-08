@@ -68,7 +68,7 @@ Restart service with:
 
 `rc wlan restart`
 
-## **Runlevel startup**
+## **Runlevel scripts**
 Similar to classic Debian machines boot startup sequence, after running `/usr/etc/rcS` init script, the router executes `/etc/init.d/rcS/K[0-9][0-9]*` then `/etc/init.d/rcS/S[0-9][0-9]*` scripts present as symlinks in alphabetical order. 
 
 Commands are numbered from `[K/S]00` to `[K/S]99` . 
