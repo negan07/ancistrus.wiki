@@ -57,7 +57,7 @@ Store modifications permanently with:
 
 `cp -f /etc/init.d/rc.post/<service>_post /usr/etc/init.d/rc.post/`
 
-# **Personal Post wifi command**
+## **Personal Post wifi command**
 To add a post wifi command, type:
 
 `anc nvram add anc_wlan_opt "postcmdtorun"`
