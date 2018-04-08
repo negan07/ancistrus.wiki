@@ -8,7 +8,7 @@ Each page internally contains **help links** redirecting to the related section 
 
 Left page side **Menu list** is dynamically updated when installing/removing optional packages.
 
-The left **Menu** is compound of many links & sub-sections:
+The left **Menu** is compound of many links & sub-sections: each sub-menu is populated when installing a package belonging to the relative section.
 
 **Home**
 
@@ -37,7 +37,5 @@ Contains packages involving the **usb storage devices** (disk monitor tools & do
 **General**
 
 Contains general purpose packages **not classified** into the other categories.
-
-Each sub-menu is populated when installing a package belonging to the relative section.
 
 **Footer** includes the project page links, Disclaimer and License.
