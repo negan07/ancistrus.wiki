@@ -7,167 +7,20 @@ nvram variable settings: many (see next).
 ## General
 **Core** (**ancistrus-core**) `anc` multibinary can be considered a bridge between original firmware and work modifications.
 
-It consists of:
-* [**service**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#runlevel-startup) runlevel startup module to integrate the above fw module and all the router services with these firmware modifications;
-
-* [**service inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) to inhibit some services from running;
-
-* [**firewall**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
-
-* [**schedule events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events) to add/remove cronjobs;
+It is compound by:
+* [**web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI) interface;
 
 * [**dsl**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) tweaking module to integrate dsl driver configuration settings;
 
-* common gateway interface for [**web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI) interface;
+* [**service inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) to inhibit some services from running;
+
+* [**schedule events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events) to add/remove cronjobs;
+
+* [**Personal Instructions**](hhttps://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
+
+* [**firewall**](https://github.com/negan07/ancistrus/wiki/Personal-instructions#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
 
 * all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram) settings treatments included into modified **libscnvram.so** and some useful conversion tools;
-
-## Usage
-### Runlevel startup
-Similar to classic Debian machines boot startup sequence, after running `/usr/etc/rcS` init script, the router executes `/etc/init.d/rcS/K[0-9][0-9]*` then `/etc/init.d/rcS/S[0-9][0-9]*` scripts present as symlinks in alphabetical order. 
-
-Commands are numbered from `[K/S]00` to `[K/S]99` . 
-
-While classic Debian has many runlevel typically named `rc.[0-6]` ... in this router there is only one common runlevel named `S` .
-
-Runlevel boot can be disabled at all typing: `nvram set anc_boot_disable=1`
-
-Runlevel boot can be enabled at all typing: `nvram unset anc_boot_disable`
-
-### **K runlevel**
-`/etc/init.d/rcS.d/K*` commands are run with `stop` parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
-
-A common example of `K` runlevel usage is the usb [**printserver/airprint**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions#printserver) service: this stuff is not present as rc service but it's run directly at the end of common boot stage. For this reason service inhibition script cannot be used and `K` runlevel comes in help.
-
-Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=1`
-
-Runlevel `K` stage boot can be enabled typing: `nvram set anc_kscripts_disable=0`
-
-### **S runlevel**
-`/etc/init.d/rcS.d/S*` commands are run with 'start' parameter and they are historically used to run services at the current runlevel.
-
-A common example of `S` runlevel usage is openssh `sshd` daemon startup at boot.
-
-Runlevel `S` stage boot can be disabled typing: `nvram set anc_sscripts_disable=1`
-
-Runlevel `S` stage boot can be enabled typing: `nvram set anc_sscripts_disable=0`
-
-## **Services**
-Running a router service (firewall, wan, wlan, schedule ...) through `rc` cmd the router is able to execute commands or scripts _before_ and _after_ the service itself: this allows a deeper integration with original firmware purposes, like service pre-configurations, service inhibitions or post-modifications on running services.
-
-**service** can be one of these common: `wan` (connection), `wlan` (wifi), `firewall` (ruleset), `schedule` (cronjob events) but also the others can be treated.
-
-### **PRE service scripts**
-Located in: `/etc/init.d/rc.pre`
-
-Stored in: `/usr/etc/init.d/rc.pre`
-
-To add a command, edit with the internal editor `vi` the related pre script: 
-
-`vi /etc/init.d/rc.pre/<service>_pre` 
-
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
-
-Restart the service itself with: 
-
-`rc <service> restart`
-
-Store modifications permanently with: 
-
-`cp -f /etc/init.d/rc.pre/<service>_pre /usr/etc/init.d/rc.pre/`
-
-**Example:**
-
-Add some command before **wifi restart** event:
-
-`vi /etc/init.d/rc.post/wlan_pre`
-
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
-
-Restart service with: 
-
-`rc wlan restart`
-
-Store modifications permanently with: 
-
-`cp -f /etc/init.d/rc.pre/wlan_pre /usr/etc/init.d/rc.pre/`
-
-### **POST service scripts**
-Located in: `/etc/init.d/rc.post`
-
-Stored in: `/usr/etc/init.d/rc.post`
-
-To add a command, edit with the internal editor `vi` the related post script: 
-
-`vi /etc/init.d/rc.post/<service>_post` 
-
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
-
-Restart service with: 
-
-`rc <service> restart`
-
-Store modifications permanently with: 
-
-`cp -f /etc/init.d/rc.post/<service>_post /usr/etc/init.d/rc.post/`
-
-**Examples:**
-
-Add some command after **wifi restart** event:
-
-`vi /etc/init.d/rc.post/wlan_post`
-
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
-
-Restart service with: 
-
-`rc wlan restart`
-
-Store modifications permanently with: 
-
-`cp -f /etc/init.d/rc.post/wlan_post /usr/etc/init.d/rc.post/`
-
-## **Service Inhibitions**
-See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) page.
-
-## **Firewall**
-Virtual server rules & port translation for host machines can already be done with the original web GUI so no need for this.
-
-### **Inbound rules for router**
-Add/delete an inbound firewall ruleset redirected to the router itself with the command:
-
-`anc fw <router|remote> <add|del> <ls|pf> <chainname> <udp|tcp|tcp/udp> <remport> <locport>` .
-
-**Explanation:**
-
-`<router|remote>` : **router** for no inbound restriction, **remote** to follow the **Remote Management** web GUI page restrictions: in this case, go to the web interface **Remote Management** page and choose one of the **Allow Remote Access By** selection modes: **single ip range ip list ip** (fill the empty fields) or choose **Everyone** (default). Then **Apply**.
-
-`<add|del>` : **add** or **remove** the ruleset.
-
-`<ls|pf>` : **local service** or **port forwarding** (generally only the first is used).
-
-`<chainname>` : **name** of the iptables **chains** you want to give (max 32 chars): typically the name of the service to be created.
-
-`<udp|tcp|tcp/udp>` : the connection protocol: **tcp**, **udp** or both **tcp/udp**
-
-`<remport>` : the **remote port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport.
-
-`<locport>` : the internal **local port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport. This portrange can be equal to remport range if no port translation is needed or same port is required.
-
-**Example:**
-
-Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
-
-`anc fw remote add ls SSH tcp 8222 22` .
-
-## **Schedule**
-See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Schedule-Events) page.
-
-## **Dsl Tweaking**
-See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) page.
-
-## **Web GUI**
-See the related [**wiki**](https://github.com/negan07/ancistrus/wiki/Web-GUI) page.
 
 ## **Nvram**
 Use `anc nvram < option >` for generic setting manipulation and permanent storage. 
