@@ -18,9 +18,9 @@ It is compound by:
 
 * [**personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
 
-* [**firewall**](https://github.com/negan07/ancistrus/wiki/Personal-instructions#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
-
 * all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram) settings treatments included into modified **libscnvram.so** and some useful conversion tools;
+
+* [**firewall**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
 
 ## **Nvram**
 Use `anc nvram < option >` for generic setting manipulation and permanent storage. 
@@ -151,3 +151,53 @@ Some other nvram temporary files are located in `/tmp/nv/` and they are referred
 **anc nvram init**: load nvram from flash: use with caution, will delete all settings not already committed.
 
 **anc nvram commit**: save settings permanently to flash (equivalent of `nvram commit`).
+
+## **Firewall**
+Virtual server rules & port translation for host machines can already be done with the original web GUI so no need for this.
+
+### **Inbound rules for router**
+Add/delete an inbound firewall ruleset redirected to the router itself with the command:
+
+`anc fw <router|remote> <add|del> <ls|pf> <chainname> <udp|tcp|tcp/udp> <remport> <locport>` .
+
+**Explanation:**
+
+`<router|remote>` : **router** for no inbound restriction, **remote** to follow the **Remote Management** web GUI page restrictions: in this case, go to the web interface **Remote Management** page and choose one of the **Allow Remote Access By** selection modes: **single ip range ip list ip** (fill the empty fields) or choose **Everyone** (default). Then **Apply**.
+
+`<add|del>` : **add** or **remove** the ruleset.
+
+`<ls|pf>` : **local service** or **port forwarding** (generally only the first is used).
+
+`<chainname>` : **name** of the iptables **chains** you want to give (max 32 chars): typically the name of the service to be created.
+
+`<udp|tcp|tcp/udp>` : the connection protocol: **tcp**, **udp** or both **tcp/udp**
+
+`<remport>` : the **remote port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport.
+
+`<locport>` : the internal **local port range connection** in the form: **startport-endport** . If the port is single startport is equal to endport. This portrange can be equal to remport range if no port translation is needed or same port is required.
+
+Save rules permanently typing:
+
+`anc nvram add anc_fwup_opt "<rule>"`
+
+Delete a previously inserted rule typing:
+
+`anc nvram del anc_fwup_opt "<rule>"`
+
+Empty rules typing:
+
+`anc nvram unset anc_fwup_opt`
+
+**Example:**
+
+Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
+
+Create the ruleset typing:
+
+`anc fw add ls tcp SSH 8222 22` .
+
+Save rule with:
+
+`anc nvram add anc_fwup_opt "anc fw add ls tcp SSH 8222 22"`
+
+`nvram commit`
