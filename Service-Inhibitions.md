@@ -77,3 +77,9 @@ Type: `rc_<service> disable` to disable a service.
 Type: `rc_<service> enable` to enable a service. 
 
 Example: to disable `show_mem_log` service that writes every hour the status of ram memory on router logging events, type: `rc_show_mem_log disable` .
+
+### **upgrade notifications**
+This flag disables the web GUI home page notification alerts for new packages & monolithic fw upgrades.
+
+### **telnet**
+If installed, enable/disable telnet daemon service.
