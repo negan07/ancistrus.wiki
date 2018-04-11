@@ -74,16 +74,16 @@ to enable printserver/airprint again.
 ### **upgrade notifications**
 This flag disables the web GUI home page **notification alerts** for new packages & monolithic fw upgrades.
 
-Type: `anc nvram set anc_upgr_disable 1` to disable upgrade notifications.
+Type: `nvram set anc_upgr_disable=1` to disable upgrade notifications.
 
-Type: `anc nvram set anc_upgr_disable 0` to enable upgrade notifications.
+Type: `nvram set anc_upgr_disable=0` to enable upgrade notifications.
 
 ### **telnet**
 If installed as a package, activate/deactivate **telnet** daemon service (Def: activated). If not installed, this flag has no effect.
 
-Type: `anc nvram set telnet_enable 1` to enable telnet daemon.
+Type: `nvram set telnet_enable=1` to enable telnet daemon.
 
-Type: `anc nvram set telnet_enable 0` to deactivate telnet daemon.
+Type: `nvram set telnet_enable=0` to deactivate telnet daemon.
 
 ## **Usage**
 Type: `rc_<service> disable` to disable a service. 
