@@ -1,6 +1,6 @@
 This section treats scheduled cronjob events.
 
-## **Add an user cronjob trigger event**
+## **Add a personal cronjob trigger event**
 Create a new cronjob trigger event (usually a script or command to be run at a certain time).
 
 To create a new cronjob event add the entire **cronjob string** ready to be added to **crontab** typing:
