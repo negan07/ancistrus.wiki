@@ -8,9 +8,7 @@ It can be reached at [**this link**](http://192.168.0.1/anc_index.htm) or throug
 
 Each page internally contains **help links** redirecting to the related section of this **wiki board**.
 
-Left page side **Menu list** is dynamically updated when installing/removing optional packages.
-
-The left **Menu** is compound of many links & sub-sections: each sub-menu is populated when installing a package belonging to the relative section.
+The left **Menu list** is compound of many links & sub-sections: each sub-menu is dynamically populated when installing/removing a package belonging to the relative section.
 
 **Home**
 
