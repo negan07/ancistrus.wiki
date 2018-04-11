@@ -1,8 +1,10 @@
 **Web-GUI** is included into [**ancistrus-core**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package) package since version **1.0.0** .
 
-**Web GUI** is written in English language even if some javascripts inside may mantain the language setting selected.
+Language: _English_ (some inside javascripts may mantain the selected language).
 
-Created to simplify all the router management like service settings, configurations, tunings, packagings, can be reached at [**this link**](http://192.168.0.1/anc_index.htm) or through the **ANCISTRUS** top menu link.
+Created to simplify all the router management like _service settings_, _configurations_, _tunings_, _packagings_. 
+
+It can be reached at [**this link**](http://192.168.0.1/anc_index.htm) or through the **ANCISTRUS** top menu link.
 
 Each page internally contains **help links** redirecting to the related section of this **wiki board**.
 
