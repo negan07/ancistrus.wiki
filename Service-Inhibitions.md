@@ -71,9 +71,7 @@ Type:
 
 to enable printserver/airprint again.
 
-### **anc_upgr**
-**Upgrade notifications**
-
+### **Upgrade notifications**
 This flag disables the web GUI home page **notification alerts** for new packages & monolithic fw upgrades.
 
 Type: `nvram set anc_upgr_disable=1` to disable upgrade notifications.
