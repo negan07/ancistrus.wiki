@@ -6,6 +6,18 @@ Created to simplify all the router management like _service settings_, _configur
 
 It can be reached at [**this link**](http://192.168.0.1/anc_index.htm) or through the **ANCISTRUS** top menu link.
 
+Browser **cache regeneration** may be recommended at first usage (press: **F5**).
+
+The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since version **0.3.6** .
+
+If [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) **0.3.6** already installed, force a reinstall typing:
+
+`opkg update`
+
+`opkg install --force-reinstall opkg`
+
+If needed, do the same for the other packages (**qos-sqm**, **openssh**, ...).
+
 Each page internally contains **help links** redirecting to the related section of this **wiki board**.
 
 The left **Menu list** is compound of many links & sub-sections: each sub-menu is dynamically populated when installing/removing a package belonging to the relative section.
