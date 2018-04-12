@@ -20,7 +20,7 @@ If needed, do the same for the other packages (**qos-sqm**, **openssh**, ...).
 
 Each page internally contains **help links** redirecting to the related section of this **wiki board**.
 
-The left **Menu list** is compound of many links & sub-sections: each sub-menu is dynamically populated when installing/removing a package belonging to the relative section.
+The left **Menu list** is compound of many links & sub-sections: each sub-menu is dynamically populated when installing/removing a package belonging to the relative section (press: **F5** to refresh the menu blocks).
 
 **Home**
 
