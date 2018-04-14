@@ -14,7 +14,7 @@ The left **Menu list** is compound of many links & sub-sections: each sub-menu i
 
 Includes general purpose informations & notification alerts like flash space used.
 
-## **Package Manager**
+## [**Package Manager**](https://github.com/negan07/ancistrus/wiki/opkg-package)
 Install/Remove/Update/Upgrade/View _.ipk_ packages.
 
 The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since opkg version **0.3.6** .
@@ -32,16 +32,16 @@ Every time a package is installed/upgraded/removed press `Refresh GUI` in place 
 ## **Core Setup**
 Includes **ancistrus-core** package features like _dsl tweaking_ & more.
 
-### **Dsl Tweak**
+### [**Dsl Tweak**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking)
 With dsl tweaking & settings.
 
-### **Service Inhibitions**
+### [**Service Inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions)
 To disable some unwanted/unneeded internal services.
 
-### **Schedule Events**
+### [**Schedule Events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events)
 To add/remove schedule events.
 
-### **Personal Instructions**
+### [**Personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions)
 To add some personal commands to runlevel boot or services.
 
 ## **Management**
