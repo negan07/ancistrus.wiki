@@ -19,7 +19,7 @@ Install/Remove/Update/Upgrade/View _.ipk_ packages.
 
 The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since opkg version **0.3.6** .
 
-If [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) **0.3.6** already installed, force a reinstall typing:
+If opkg **0.3.6** already installed, force a reinstall typing:
 
 `opkg update`
 
