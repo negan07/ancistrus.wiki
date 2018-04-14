@@ -1,4 +1,4 @@
-**Web-GUI** is included into [**ancistrus-core**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package) package since version **1.0.0** .
+Included into [**ancistrus-core**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package) package since version **1.0.0** .
 
 Language: _English_ (some inside javascripts may mantain the selected language).
 
@@ -6,9 +6,18 @@ Created to simplify all the router management like _service settings_, _configur
 
 It can be reached at [**this link**](http://192.168.0.1/anc_index.htm) or through the **ANCISTRUS** top menu link.
 
-Browser **cache regeneration** may be recommended at first usage (press: **F5**).
+Each page internally contains **help links** redirecting to the related section of this **wiki board**.
 
-The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since version **0.3.6** .
+The left **Menu list** is compound of many links & sub-sections: each sub-menu is dynamically populated when installing/removing a package belonging to the relative section.
+
+## **Home**
+
+Includes general purpose informations & notification alerts like flash space used.
+
+## **Package Manager**
+Install/Remove/Update/Upgrade/View _.ipk_ packages.
+
+The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since opkg version **0.3.6** .
 
 If [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) **0.3.6** already installed, force a reinstall typing:
 
@@ -18,36 +27,34 @@ If [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) **0.3.6** 
 
 If needed, do the same for the other packages (**qos-sqm**, **openssh**, ...).
 
-Each page internally contains **help links** redirecting to the related section of this **wiki board**.
+Every time a package is installed/upgraded/removed press `Refresh GUI` in place of `Back` button to refresh the menu frame & package lists.
 
-The left **Menu list** is compound of many links & sub-sections: each sub-menu is dynamically populated when installing/removing a package belonging to the relative section (press: **F5** to refresh the menu blocks).
+## **Core Setup**
+Includes **ancistrus-core** package features like _dsl tweaking_ & more.
 
-**Home**
+### **Dsl Tweak**
+With dsl tweaking & settings.
 
-With general purpose informations.
+### **Service Inhibitions**
+To disable some unwanted/unneeded internal services.
 
-**Package Manager**
+### **Schedule Events**
+To add/remove schedule events.
 
-Install/Remove/Update/Upgrade/View _.ipk_ packages.
+### **Personal Instructions**
+To add some personal commands to runlevel boot or services.
 
-**Core Setup**
+## **Management**
+Includes router **administration** management packages (_ssh_ & similar).
 
-With **ancistrus-core** package features like _dsl tweaking_ & more.
+## **Networking**
+Includes **network** manipulation packages (_qos_, bandwidth measurements & more).
 
-**Management**
+## **Storage**
+Includes packages involving the **usb storage devices** (disk monitor tools & download managers).
 
-Contains router **administration** management packages (_ssh_ & similar).
+## **General**
+Includes general purpose packages **not classified** into the other categories.
 
-**Networking**
-
-Contains **network** manipulation packages (_qos_, bandwidth measurements & more).
-
-**Storage**
-
-Contains packages involving the **usb storage devices** (disk monitor tools & download managers).
-
-**General**
-
-Contains general purpose packages **not classified** into the other categories.
-
-**Footer** includes the project page links, Disclaimer and License.
+### **Footer**
+Includes the project page links, Disclaimer and License.
