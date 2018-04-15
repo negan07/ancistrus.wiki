@@ -29,3 +29,5 @@ This shared lib is needed to let the utility work with **.gz** compression forma
 Some Zlib Docs
 
 [http://zlib.net/](http://zlib.net/)
+
+# **Usage**
