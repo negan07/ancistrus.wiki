@@ -15,7 +15,7 @@ The left **Menu list** is compound of many links & sub-sections: each sub-menu i
 Includes general purpose informations & notification alerts like flash space used.
 
 ## [**Package Manager**](https://github.com/negan07/ancistrus/wiki/opkg-package)
-Install/Remove/Update/Upgrade/View _.ipk_ packages.
+Install/Reinstall/Remove/Update/Upgrade/View _.ipk_ packages.
 
 The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since opkg version **0.3.6** .
 
@@ -27,7 +27,7 @@ If opkg **0.3.6** already installed, force a reinstall typing:
 
 If needed, do the same for the other packages (**qos-sqm**, **openssh**, ...).
 
-Every time a package is installed/upgraded/removed press `Refresh GUI` in place of `Back` button to refresh the menu frame & package lists.
+Every time a package is installed/reinstalled/upgraded/removed press `Refresh GUI` to refresh the menu frame & package lists.
 
 ## **Core Setup**
 Includes **ancistrus-core** package features like _dsl tweaking_ & more.
