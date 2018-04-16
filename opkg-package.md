@@ -27,7 +27,7 @@ Some Zlib Docs
 [http://zlib.net/](http://zlib.net/)
 
 ## **Usage Methods**
-### **Install or Upgrade a Package**
+### **Upgrade / Install a Package**
 Install a package.
 
 **GUI**: here's the list of the available packages. Select the package to install and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
