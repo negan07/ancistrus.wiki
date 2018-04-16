@@ -50,7 +50,7 @@ Install a new package or reinstall if already present: used to refresh a package
 `opkg install --force-reinstall <packagename>`
 
 ### **Remove a Package**
-Remove an installed package. Note that some packages like `iproute2` are essential for the router and can't be removed.
+Remove an installed package. Note that some packages like `iproute2` and `zlib` are essential for the router and can't be removed.
 
 **GUI**: here's the list of the installed packages. Select the package to remove and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
