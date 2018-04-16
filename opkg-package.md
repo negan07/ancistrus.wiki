@@ -38,7 +38,7 @@ Install a package.
 
 `opkg install <packagename>`
 
-### **install --force-reinstall**
+### **Force Reinstall a Package**
 Install a new package or reinstall if already present: used to refresh a package with some additional new features (GUI, setup...) while mantaining the same package version number.
 
 **GUI**: here's the list of all the available packages. Select the package to install/refresh and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
@@ -49,7 +49,7 @@ Install a new package or reinstall if already present: used to refresh a package
 
 `opkg install --force-reinstall <packagename>`
 
-### **remove**
+### **Remove a Package**
 Remove an installed package. Note that some packages are essential for the router and can't be removed.
 
 **GUI**: here's the list of the installed packages. Select the package to remove and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
@@ -60,7 +60,7 @@ Remove an installed package. Note that some packages are essential for the route
 
 `opkg remove <packagename>`
 
-### **show upgradable list**
+### **Show list of Upgradable Packages**
 Show the list of the upgradable packages. Note that some packages are locked for removal. In this case press [Force Reinstall a Package](https://github.com/negan07/ancistrus/wiki/opkg-package#) and select the related package.
 
 **GUI**: here's the list of the upgradable packages. Select the package to upgrade and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
@@ -71,7 +71,7 @@ Show the list of the upgradable packages. Note that some packages are locked for
 
 `opkg install <packagename>`
 
-### **upgrade**
+### **Upgrade All Installed Packages**
 Upgrade all the packages at once.
 
 **GUI**: press: `Refresh GUI` to refresh the GUI with the updated menu list.
@@ -82,7 +82,7 @@ Upgrade all the packages at once.
 
 `opkg upgrade`
 
-### **edit opkg config**
+### **Modify opkg config**
 Edit the opkg configuration file (for example to change or add a repository url, activate overlap paths, ...).
 
 **GUI**: edit the file content then press `save` to save the edited config file.
@@ -93,7 +93,7 @@ Edit the opkg configuration file (for example to change or add a repository url,
 
 press: `i` than make your own modifications then press `<ESC>` then `:wq` to save ( `:q!` to abort without saving ).
 
-### **clean opkg cache**
+### **Clean opkg Cache**
 Cleanup tmp opkg dirs & cache infos.
 
 **Console**: to cleanup opkg cache type:
