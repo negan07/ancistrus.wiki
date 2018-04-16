@@ -50,7 +50,7 @@ Install a new package or reinstall if already present: used to refresh a package
 `opkg install --force-reinstall <packagename>`
 
 ### **Remove a Package**
-Remove an installed package. Note that some packages are essential for the router and can't be removed.
+Remove an installed package. Note that some packages like `iproute2` are essential for the router and can't be removed.
 
 **GUI**: here's the list of the installed packages. Select the package to remove and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
@@ -61,7 +61,7 @@ Remove an installed package. Note that some packages are essential for the route
 `opkg remove <packagename>`
 
 ### **Show list of Upgradable Packages**
-Show the list of the upgradable packages. Note that some packages are locked for removal. In this case press [Force Reinstall a Package](https://github.com/negan07/ancistrus/wiki/opkg-package#) and select the related package.
+Show the list of the upgradable packages.
 
 **GUI**: here's the list of the upgradable packages. Select the package to upgrade and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
