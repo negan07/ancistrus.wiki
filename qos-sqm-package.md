@@ -88,13 +88,13 @@ There are many settings, but the main are generally the most important to know a
 (_Default_: **0**).
 
 ### **qos_uplink_rate**
-Real upload bandwidth in _kbps_ (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
+Real **Uplink Bandwidth** in _kbps_ (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
 It is the most important parameter, bad setting may bring to qos failure.
 
 (_Default_: **512**).
 
 ### **qos_dwlink_rate**
-Real download bandwidth in kbps: as before. 
+Real **Downlink Bandwidth** in kbps: as before. 
 
 (_Default_: **0** = _download qos disabled_).
 
@@ -105,11 +105,11 @@ Dsl link layer.
 
 _Options_
 
-' _ethernet_ ': _VDSL_ connections.
+' _ethernet_ ': **VDSL** connections.
 
-' _atm_ ': _ADSL_ connections.
+' _atm_ ': **ADSL** connections.
 
-' _none_ ': cables or other connections.
+' _none_ ': cables or **other** connections.
 
 (_Default_: **none**).
 
@@ -214,9 +214,9 @@ For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatic
 Choose the priority scheme strategy.
 _Options available_
 
-' _1_ ': undifferentiated, do not perform DSCP based filtering on egress (1-tier classification).
+' _1_ ': **Undifferentiated Priority**, do not perform DSCP based filtering on egress (1-tier classification).
 
-' _0_ ': perform DSCP based filtering on egress (n-tier classification).
+' _0_ ': **N-Tier Priority**, perform DSCP based filtering on egress (n-tier classification).
 
 (_Default_: **1**).
 
@@ -224,9 +224,9 @@ _Options available_
 Choose the priority scheme strategy.
 _Options available_
 
-' _1_ ': undifferentiated, do not perform DSCP based filtering on ingress (1-tier classification).
+' _1_ ': **Undifferentiated Priority**, do not perform DSCP based filtering on ingress (1-tier classification).
 
-' _0_ ': perform DSCP based filtering on ingress (n-tier classification).
+' _0_ ': **N-Tier Priority**, perform DSCP based filtering on ingress (n-tier classification).
 
 (_Default_: **0**).
 
