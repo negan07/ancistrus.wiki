@@ -4,7 +4,7 @@ Dependencies: `ancistrus-core, zlib`
 
 Binaries included: `sshd, ssh-keygen, scp`
 
-Config files: `/etc/sshd_config` (sshd)
+Config files: `/usr/etc/sshd_config` (sshd)
 
 Encryption key files: stored permanently on `/config/nvram/ssh`
 
@@ -140,11 +140,9 @@ disable remote ssh with:
 ### sshd_config
 The config file includes many settings: for a further knowledge read the [**bsd tutorial**](http://netbsd.gw.com/cgi-bin/man-cgi?sshd_config+5+NetBSD-5.0) .
 
-Config file is stored in `/usr/etc/sshd_config` and located in `/etc/sshd_config`
+Config file is located & stored in `/usr/etc/sshd_config` .
 
-To make modifications, `vi /etc/sshd_config` then save it and reload ssh with: `rc_ssh start` .
-
-To store permanently config file modifications: `cp -f /etc/ssh_config /usr/etc/` .
+To make modifications, `vi /usr/etc/sshd_config` then save it and reload ssh with: `rc_ssh start` .
 
 **GUI Click: _Modify SSH Daemon Config_ , edit text then Click: _Save_ then Click: _Apply_** .
 
