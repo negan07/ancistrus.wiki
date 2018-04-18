@@ -2,7 +2,13 @@
 
 Dependencies: `ancistrus-core, iproute2`
 
+Binaries included: `none`
+
+GUI section: `General`
+
 Nvram variables: many (see next).
+
+[**Usage**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#usage)
 
 # **General**
 Qdiscs available: **fq_codel** (new), **sfq** (builtin)
