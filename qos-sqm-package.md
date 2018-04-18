@@ -398,8 +398,8 @@ or singularly with:
 `anc nvram get VARN` .
 
 ## **Setup with web GUI**
-You can only setup `qos_uplink_rate` **Kbps** value and `enable/disable` **qos-sqm** with the related **gui web interface page** (tick/untick **enable qos**). 
+`Ancistrus -> Networking -> QOS-SQM`
 
-At this stage, other settings ( `qos_dwlink_rate`, `qos_disc`, ... ) seen before must be setup by **terminal console** only. 
+Each setting redirects here on the related paragraph.
 
-**N.B.**: the other class settings and services present in the gui web page won't affect **qos-sqm**: it doesn't need to use the NG original classification method because it uses a more reliable **DSCP** filtering classification method.
+**N.B.**: the class settings and services present in the original web gui page won't affect **qos-sqm**: it doesn't need to use the NG original classification method because it uses a more reliable **DSCP** filtering classification method.
