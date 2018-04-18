@@ -243,8 +243,10 @@ Disable with:
 
 Set the vdsl profile with:
 
-`nvram set profile=<8a|8b|8c|8d|12a|12b|17a|30a> (17a)`
+`nvram set profile=<8a|8b|8c|8d|12a|12b|17a|30a|BrcmPriv1> (17a)`
 
 Enable/disable us0 profile (upstream band) with:
 
 `nvram set us0=<on|off> (on)`
+
+The profile named `BrcmPriv1` is an alias for `35b` profile: this profile is available only in conjunction with `xdsl-driver-full-new` updated driver package.
