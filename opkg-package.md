@@ -2,7 +2,7 @@
 
 Binaries included: `opkg`
 
-Config files: /usr/etc/opkg.conf
+Config files: `/usr/etc/opkg.conf`
 
 GUI section: `Package Manager`
 
