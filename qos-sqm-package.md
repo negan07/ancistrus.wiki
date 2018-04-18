@@ -75,7 +75,6 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 
 **verbose**: _used only in addition with debug parameter_  it shows pedantic messages during scripts execution. 
 
-
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
@@ -102,6 +101,8 @@ Real download bandwidth in kbps: as before.
 ### **qos_llayer**
 Dsl link layer.
 
+**GUI**: the web gui should recognize and set this configuration properly.
+
 _Options_
 
 ' _ethernet_ ': _VDSL_ connections.
@@ -119,7 +120,7 @@ _Options available_
 
 ' _fq_codel_ ': is the recommended for most usage.
 
-' _sfq_ ': the old algorithm used by _36_42n_ firmware.
+' _sfq_ ': the old algorithm used by _36_42n_ firmware. Choosing this next ECN settings will be inhibited.
 
 (_Default_: **fq_codel**).
 
@@ -132,7 +133,7 @@ _Options available_
 
 ' _hfsc_ ': best combined with ' _sfq_ ' qdisc.
 
-' _tbf_ ': one of the simplest algos.
+' _tbf_ ': one of the simplest algos. This shaper is classless (no DSPC settings available).
 
 (_Default_: **htb**).
 
@@ -404,7 +405,7 @@ or singularly with:
 `anc nvram get VARN` .
 
 ## **Setup with web GUI**
-`Ancistrus -> Networking -> QOS-SQM`
+A selection of the principal settings is available in the web gui on: `Ancistrus -> Networking -> QOS-SQM`
 
 Each setting redirects here on the related paragraph.
 
