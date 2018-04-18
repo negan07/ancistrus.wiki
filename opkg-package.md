@@ -1,5 +1,13 @@
 `opkg update && opkg install opkg`
 
+Binaries included: `opkg`
+
+Config files: /usr/etc/opkg.conf
+
+GUI section: `Package Manager`
+
+Usage: `opkg help`
+
 The **opkg** package utility is a lightweight package manager used to download and install the packages from one or more package repository, local or remote.
 
 It also includes **openssl** and **curl** (router builtin) support to work also with encrypted https repositories.
