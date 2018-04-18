@@ -1,7 +1,5 @@
 `opkg update && opkg install mini-snmpd`
 
-`opkg update && opkg install openssh`
-
 Dependencies: `ancistrus-core`
 
 Binaries included: `mini_snmpd`
