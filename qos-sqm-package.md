@@ -6,15 +6,15 @@ Binaries included: `none`
 
 GUI section: `Networking`
 
-Nvram variables: many (see next).
+Nvram variables: `many` (see next)
+
+Qdiscs available: `fq_codel, sfq`
+
+Shapers available: `htb, hfsc, tbf`
 
 [**Usage**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#usage)
 
-# **General**
-Qdiscs available: **fq_codel** (new), **sfq** (builtin)
-
-Shapers available: **htb** (builtin), **tbf** (builtin), **hfsc** (new)
-
+# **General Infos**
 This package is a fork of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
 Adapted for this router to minimize its **buffer-bloat** issue.
