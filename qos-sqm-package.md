@@ -4,7 +4,7 @@ Dependencies: `ancistrus-core, iproute2`
 
 Binaries included: `none`
 
-GUI section: `General`
+GUI section: `Networking`
 
 Nvram variables: many (see next).
 
