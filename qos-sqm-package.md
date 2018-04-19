@@ -12,6 +12,8 @@ Qdiscs available: `fq_codel, sfq`
 
 Shapers available: `htb, hfsc, tbf`
 
+KO modules included: `sch_fq_codel, sch_hfsc, act_ipt, cls_flow`
+
 [**Usage**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#usage)
 
 # **General Infos**
