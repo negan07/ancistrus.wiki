@@ -118,9 +118,9 @@ The qos disc sched algorithm used: note that the related sched disc algorithm mu
 
 _Options available_
 
-' _fq_codel_ ': is the recommended for most usage.
+' _fq_codel_ ': is the recommended for most usage. Choosing this option, next _hfsc_ shaper will be unavailable.
 
-' _sfq_ ': the old algorithm used by _36_42n_ firmware. Choosing this next ECN settings will be inhibited.
+' _sfq_ ': the old algorithm used by _36_42n_ firmware. Choosing this option, next _ECN_ settings will be unavailable.
 
 (_Default_: **fq_codel**).
 
@@ -131,9 +131,9 @@ _Options available_
 
 ' _htb_ ': is the recommended for most usage.
 
-' _hfsc_ ': best combined with ' _sfq_ ' qdisc.
+' _hfsc_ ': best combined with ' _sfq_ ' qdisc, but unavailable with ' _fq_codel_ ' qdisc due to some possible hfsc module incompatibilities.
 
-' _tbf_ ': one of the simplest algos. This shaper is classless (no DSPC settings available).
+' _tbf_ ': one of the simplest algos. This shaper is classless (no _DSCP_ settings available).
 
 (_Default_: **htb**).
 
@@ -189,7 +189,9 @@ For _htb_, _hfsc_ shapers:
 
 ' _diffserv3_ ': priority scheme is supported.
 
-For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
+For _tbf_ shaper value can be only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
+
+To obtain _DSCP egress_ availability a classfull method ( _classfull_, _diffserv3_ ) must be selected.
 
 (_Default_: **diffserv3**).
 
@@ -208,10 +210,13 @@ For _htb_, _hfsc_ shapers:
 
 For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
 
+To obtain _DSCP ingress_ availability a classfull method ( _classfull_, _diffserv3_ ) must be selected.
+
 (_Default_: **diffserv3**).
 
 ### **qos_ignore_dscp_egress**
 Choose the priority scheme strategy.
+
 _Options available_
 
 ' _1_ ': **Undifferentiated Priority**, do not perform DSCP based filtering on egress (1-tier classification).
@@ -222,6 +227,7 @@ _Options available_
 
 ### **qos_ignore_dscp_ingress**
 Choose the priority scheme strategy.
+
 _Options available_
 
 ' _1_ ': **Undifferentiated Priority**, do not perform DSCP based filtering on ingress (1-tier classification).
