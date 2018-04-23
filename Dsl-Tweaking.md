@@ -4,7 +4,7 @@ Dsl tweak is made by `/usr/sbin/anc` multibinary pointed by `/usr/sbin/xdslctl` 
 
 When called with parameter `configure` it parses settings with those stored switching to `xdslctl.bin configure ... ... ...` .
 
-This tweak help saving stuff configuration settings and configuration profile settings in persistent mode at every reboot/reflash.
+This tweak helps saving stuff configuration settings and configuration profile settings in persistent mode at every reboot/reflash.
 
 # **Usage**
 
