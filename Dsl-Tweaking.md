@@ -224,6 +224,33 @@ Transport Protocol Specific Transmission Convergence sublayer. Setting made by t
 
 `15=AvPvAaPa`
 
+### **Max Data Rate Limiter**
+Limit **Downlink** and/or **Uplink** rate to a maximum value to improve line stability & reliability with the disadvantage of a lower line speed performance.
+
+These settings are related to VDSL connection type only. 
+
+This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only.
+
+This tweak can be applied only if the router is connected in `ptm` mode (VDSL) otherwise these settings won't take effects.
+
+Enable max data rate limiter settings with:
+
+`nvram set anc_dslconfprofile=own`
+
+`nvram set anc_maxdataratetweak_enable=1`
+
+Disable with:
+
+`nvram set anc_maxdataratetweak_enable=0`
+
+Setup Downlink band limiter (Kbps) with:
+
+`nvram set maxdataratedl=<------> (0=disable dl limiter)`
+
+Setup Uplink band limiter (Kbps) with:
+
+`nvram set maxdatarateul=<------> (0=disable ul limiter)`
+
 ### **VDSL Profile**
 These settings are related to VDSL connection type only. 
 
@@ -239,7 +266,7 @@ Enable profile settings with:
 
 Disable with:
 
-`nvram unset anc_dslprofile_enable`
+`nvram set anc_dslprofile_enable=0`
 
 Set the vdsl profile with:
 
