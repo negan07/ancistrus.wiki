@@ -17,15 +17,7 @@ Includes general purpose informations & notification alerts like flash space use
 ## [**Package Manager**](https://github.com/negan07/ancistrus/wiki/opkg-package)
 Install/Reinstall/Remove/Update/Upgrade/View _.ipk_ packages.
 
-The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since opkg version **0.3.6** .
-
-If opkg **0.3.6** already installed, force a reinstall typing:
-
-`opkg update`
-
-`opkg install --force-reinstall opkg`
-
-If needed, do the same for the other packages (**qos-sqm**, **openssh**, ...).
+The **Package Manager** ([**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package)) web-GUI section is included since opkg version **0.3.6-010** .
 
 Every time a package is installed/reinstalled/upgraded/removed press `Refresh GUI` to refresh the menu frame & package lists.
 
