@@ -12,15 +12,15 @@ Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwd
 
 `minisnmpd_enable = 0|1 (0)`
 
-`minisnmpd_port` (161)
+`minisnmpd_port (161)`
 
-`minisnmpd_prot = udp|tcp` (udp)
+`minisnmpd_prot = udp|tcp (udp)`
 
 `minisnmpd_remote_enable = 0|1 (0)`
 
 `minisnmpd_remote_port = 1-65534 (161)`
 
-`minisnmpd_remote_prot = udp|tcp` (udp)
+`minisnmpd_remote_prot = udp|tcp (udp)`
 
 `minisnmpd_description (router)`
 
