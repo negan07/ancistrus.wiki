@@ -4,7 +4,7 @@ Show some useful informations from the router.
 ### **File Editing**
 Edit a specific text file (script, config, ...). 
 
-File must have an absolute path. If file name not existing a new file will be created on given path. 
+File must have an absolute path. If file name not existing a new file will be created on given path with `0755` attributes. 
 
 Note that editing a binary file obtains a file failure. Moreover, a wrong editing may bring failure or unwanted results.
 
