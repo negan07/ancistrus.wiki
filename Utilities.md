@@ -16,4 +16,4 @@ Note that this form differs from Original [**Backup Settings**](http://192.168.0
 The obtained `nvram` file cannot be read/edited with a normal text viewer but only through an hex-editor or with router's `nvram show` command.
 
 ### **Restore Nvram Settings**
-Restore a previously saved `nvram` settings file.
+Restore a previously saved `nvram` settings file. File must be named `nvram` . Note that no file content check is made.
