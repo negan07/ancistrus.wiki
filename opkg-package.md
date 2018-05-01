@@ -129,7 +129,7 @@ After this action no package will result installed even if their files still rem
 
 **GUI**: browse and select a valid `.ipk` package then press: `Install`.
 
-**Console**: to install a package manually upload a valid `.ipk` package into `/tmp` dir with `curl`, `wget` or through `scp` ([**openssh**](https://github.com/negan07/ancistrus/wiki/openssh-package)) locally or remote.
+**Console**: to install a package manually upload a valid `.ipk` package into `/tmp` dir with one method like: `curl`, `wget` or through `scp` ([**openssh**](https://github.com/negan07/ancistrus/wiki/openssh-package)) locally or remote.
 
 _Curl_: `cd /tmp && curl -k -O http://<URL>/<PACKAGENAME.ipk>`
 
