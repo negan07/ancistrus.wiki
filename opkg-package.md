@@ -108,7 +108,7 @@ Cleanup tmp opkg dirs & cache infos.
 
 `opkg clean`
 
-`rm -rf /tmp/opkg`
+`rm -rf /tmp/opkg*`
 
 ### **Erase all Package reference Infos & Status**
 This action can be done in case of troubleshooting package installations/upgrades/removals.
@@ -121,7 +121,9 @@ After this action no package will result installed even if their files still rem
 
 **Console**: to erase package informations type:
 
-`rm -rf /usr/lib/opkg/* /tmp/opkg`
+`opkg clean`
+
+`rm -rf /usr/lib/opkg/* /tmp/opkg*`
 
 ### **Manually Install a Package**
 
