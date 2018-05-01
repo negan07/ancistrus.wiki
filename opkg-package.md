@@ -122,3 +122,21 @@ After this action no package will result installed even if their files still rem
 **Console**: to erase package informations type:
 
 `rm -rf /usr/lib/opkg/* /tmp/opkg`
+
+### **Manually Install a Package**
+
+**GUI**: browse and select a valid `.ipk` package then press: `Install`.
+
+**Console**: to install a package manually upload a valid `.ipk` package into `/tmp` dir with `curl`, `wget` or through `scp` (openssh) locally or remote.
+
+_Curl_: `cd /tmp && curl -k -O http://<URL>/<PACKAGENAME.ipk>`
+
+_Wget_: `cd /tmp && wget -O <PACKAGENAME.ipk> http://<URL>/<PACKAGENAME.ipk>`
+
+_Scp_ from host: `scp <PACKAGENAME.ipk> root@D7000:/tmp/`
+
+_Scp_ from router: `cd /tmp && scp <HOSTNAME>:/${HOME}/<PACKAGENAME.ipk> .`
+
+Then install package typing:
+
+`opkg install /tmp/<PACKAGENAME.ipk>`
