@@ -76,3 +76,11 @@ It displays:
 _a) total bandwidth available;_
 
 _b) the distribution of ping latency;_
+
+### **Remote Server Hostname**
+
+### **IP Version**
+
+### **Remote Ping Hostname**
+
+### **Duration**
