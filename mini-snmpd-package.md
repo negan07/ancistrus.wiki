@@ -42,7 +42,7 @@ Windows: `net-snmp` .
 
 [**MINI-SNMPD**](http://troglobit.com/projects/mini-snmpd/)
 
-## **mini_snmpd**
+## **mini snmpd**
 To Enable service type:
 
 `nvram set minisnmpd_enable=1`
