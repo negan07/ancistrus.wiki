@@ -47,6 +47,8 @@ To Enable service type:
 
 `nvram set minisnmpd_enable=1`
 
+Then restart daemon typing:
+
 `rc snmp start`
 
 To Disable service type:
@@ -55,3 +57,74 @@ To Disable service type:
 
 `rc snmp stop`
 
+## **Connection Protocol**
+Select connection protocol typing:
+
+`nvram set minisnmpd_prot=<udp|tcp>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Connection Port**
+Select connection port typing:
+
+`nvram set minisnmpd_port=<1 - 65534>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Community**
+Select community typing:
+
+`nvram set minisnmpd_community=<name>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Description**
+Write a description typing:
+
+`nvram set minisnmpd_description=<description>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Vendor**
+Setup the Vendor code typing:
+
+`nvram set minisnmpd_vendor=<vendorcode>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Location**
+Write the location typing:
+`nvram set minisnmpd_location=<locationname>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Contact**
+Write contact informations (email) typing:
+
+`nvram set minisnmpd_contact=<emailcontact>`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Activate Remote Access**
+Activate snmp remote access typing:
+
+`nvram set minisnmpd_remote_enable=1`
+
+
+Then restart daemon typing:
+
+`rc snmp start`
