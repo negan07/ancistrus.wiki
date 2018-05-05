@@ -90,15 +90,41 @@ There are many settings, but the main are generally the most important to know a
 (_Default_: **0**).
 
 ### **qos_uplink_rate**
-Real **Uplink Bandwidth** in _kbps_ (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh' script. 
+Real **Uplink Bandwidth** (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh (Speed Test)' script. 
 It is the most important parameter, bad setting may bring to qos failure.
 
 (_Default_: **512**).
 
+### **qos_rate_unit**
+Upload rate unit. Note that: `Mbps=1024*Kbps` .
+
+**GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly. In case of non integer result value, it rounds to the integer part of the value.
+
+_Options_
+
+' _Kbps_ ': kilobits per second.
+
+' _Mbps_ ': megabits per second.
+
+(_Default_: **Kbps**).
+
 ### **qos_dwlink_rate**
-Real **Downlink Bandwidth** in kbps: as before. 
+Real **Downlink Bandwidth**: as before. 
 
 (_Default_: **0** = _download qos disabled_).
+
+### **qos_rate_unit_dw**
+Download rate unit. Note that: `Mbps=1024*Kbps` .
+
+**GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly. In case of non integer result value, it rounds to the integer part of the value.
+
+_Options_
+
+' _Kbps_ ': kilobits per second.
+
+' _Mbps_ ': megabits per second.
+
+(_Default_: **Kbps**).
 
 ### **qos_llayer**
 Dsl link layer.
