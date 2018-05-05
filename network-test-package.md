@@ -42,10 +42,6 @@ with the internal usage of included [**Netperf**](https://hewlettpackard.github.
 
 `-n | --number:	Number of simultaneous up/dl sessions	(default: 5 sessions (betterspeedtest), 4 sessions (netperfrunner)`
 
-Notes:
-
-Alternate servers are `netperf-east` (east coast US), `netperf-west` (California) and `netperf-eu` (Denmark).
-
 Betterspeedtest default of 5 sessions chosen empirically because total didn't increase much after that number.
 
 Netperfrunner default of 4 sessions chosen to match default of RRUL test.
@@ -63,11 +59,11 @@ It's better than _speedtest.net_ because it measures latency *while* measuring t
 ### **Netperfrunner (Stress Test)**
 It is a shell script that runs several netperf commands simultaneously. 
 
-This mimics the stress test of netperf-wrapper without the GUI result. 
+This mimics the stress test of [**Flent**](www.flent.org) formerly _netperf-wrapper_ . 
 
-When you start this script, it concurrently uploads and downloads multiple streams (files) to a server on the Internet. 
+Starting this script, it concurrently uploads and downloads multiple streams (files) to a server on the Internet. 
 
-This places a heavy load on the bottleneck link of your network (probably your connection to the Internet). 
+This places a heavy load on the bottleneck link of the network (Internet connection). 
 
 It also starts a ping to a well-connected host.
 
@@ -77,10 +73,16 @@ _a) total bandwidth available;_
 
 _b) the distribution of ping latency;_
 
-### **Remote Server Hostname**
+## **Remote Server Hostname**
+DNS or IP address of a netperf server (default: `netperf.bufferbloat.net`).
 
-### **IP Version**
+Alternate servers are `netperf-east` (east coast US), `netperf-west` (California) and `netperf-eu` (Denmark).
 
-### **Remote Ping Hostname**
+## **IP Version**
+Enable _ipv4_ or _ipv6_ testing (default: `ipv4`). Note that if _ipv6_ is disabled from related GUI page its option cannot be selected.
 
-### **Duration**
+## **Remote Ping Hostname**
+Host to ping for latency measurements (default: `gstatic.com`).
+
+## **Duration**
+Test duration time on each dl/ul direction (default: `60` seconds).
