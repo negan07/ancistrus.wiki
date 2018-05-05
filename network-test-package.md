@@ -2,7 +2,7 @@
 
 Dependencies: `none`
 
-Files included: `network-test.sh, its symlinks betterspeedtest.sh, netperfrunner.sh, netperf`
+Files included: `network-test.sh, betterspeedtest.sh (ln), netperfrunner.sh (ln), netperf`
 
 GUI section: `Networking`
 
