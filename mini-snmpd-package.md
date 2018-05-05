@@ -94,9 +94,13 @@ Then restart daemon typing:
 `rc snmp start`
 
 ## **Vendor**
-Setup the Vendor code typing:
+Vendors are IANA assigned code identifiers. For more information: https://www.iana.org/assignments/enterprise-numbers/enterprise-numbers
 
-`nvram set minisnmpd_vendor=<vendorcode>`
+If no particular purposes occur, mantain the default string code.
+
+Otherwise, setup the vendor code string typing:
+
+`nvram set minisnmpd_vendor=<vendorcodestr>`
 
 Then restart daemon typing:
 
