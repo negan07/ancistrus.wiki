@@ -8,7 +8,7 @@ GUI section: `Networking`
 
 Nvram variables: `none`
 
-[**Usage**](https://github.com/negan07/ancistrus/wiki/network-test-package/_edit#usage)
+[**Usage**](https://github.com/negan07/ancistrus/wiki/network-test-package#usage)
 
 Docs:
 
