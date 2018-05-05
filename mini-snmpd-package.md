@@ -120,10 +120,25 @@ Then restart daemon typing:
 `rc snmp start`
 
 ## **Activate Remote Access**
-Activate snmp remote access typing:
+To remotely access the snmp service, first go to the web interface **Remote Management** page (**GUI _Click: Select Remote Access Type_**) and choose one of the **Allow Remote Access By** selection modes: **single** ip **range** ip **list** ip (fill the empty fields) or choose **Everyone** (default). Then **Apply**.
+
+There's **no need** to activate the https remote service too.
+
+Then, activate snmp remote access typing:
 
 `nvram set minisnmpd_remote_enable=1`
 
+To Disable remote service type:
+
+`nvram set minisnmpd_remote_enable=0`
+
+Select remote protocol typing:
+
+`nvram set minisnmpd_prot=<udp|tcp>`
+
+Select remote port typing:
+
+`nvram set minisnmpd_remote_port=<1 - 65534>`
 
 Then restart daemon typing:
 
