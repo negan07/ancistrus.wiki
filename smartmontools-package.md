@@ -38,8 +38,21 @@ To Disable service type:
 
 `rc smontools stop`
 
+(**GUI Tick/Untick: _Turn S.M.A.R.T. Daemon On_ then Click: _Apply_**).
+
 Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartd.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartd.8.in)
+
+### **smartd.conf**
+The config file includes many settings: for a further knowledge read the [**man page tutorial**](https://linux.die.net/man/5/smartd.conf) .
+
+Config file is located & stored in `/usr/etc/smartd.conf` .
+
+To make modifications, `vi /usr/etc/smartd.conf` then save it and reload ssh with: `rc_smontools start` .
+
+**GUI Click: _Modify S.M.A.R.T. Daemon Config_ , edit text then Click: _Save_ then Click: _Apply_** .
+
+The config file won't be mantained after package removal/upgrade and after firmware upgrade too.
 
 ### **Smartctl**
 Show health infos about your hdd like exercise temperature, hour of usage, damaged blocks, and more.
