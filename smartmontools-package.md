@@ -1,16 +1,16 @@
-# Smartmontools
+# **Smartmontools**
 
 `opkg update && opkg install smartmontools`
 
 [https://www.smartmontools.org/](https://www.smartmontools.org/)
 
-## Hdd storage reliability & health test
+## **Hdd storage reliability & Health Test**
 
-With this package you can test the hdd storage devices connected through the 2 router's usb 3.0 ports.
+With this package it's possibile to test the hdd storage devices connected through the 2 router's usb 3.0 ports.
 
 As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
 
-### Smartctl
+### **Smartctl**
 
 Show health infos about your hdd like exercise temperature, hour of usage, damaged blocks, and more.
 
