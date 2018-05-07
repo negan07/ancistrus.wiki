@@ -77,3 +77,8 @@ Note: commands used for `sda` device can be used for `sdb` too.
 
 Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
+
+### **Update Devices Database**
+Devices database is located & stored in `/usr/etc/drivedb.h` .
+
+Type: `rc_smontools updatedb` to renew/regenerate the devices database (**GUI Click: _Update Database_**).
