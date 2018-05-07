@@ -24,7 +24,19 @@ With this package it's possibile to test the hdd storage devices connected throu
 As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
 
 ### **Smartd**
+To Enable service type:
 
+`nvram set smartd_enable=1`
+
+Then restart daemon typing:
+
+`rc smontools start`
+
+To Disable service type:
+
+`nvram set smartd_enable=0`
+
+`rc smontools stop`
 
 Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartd.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartd.8.in)
