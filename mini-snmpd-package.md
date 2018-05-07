@@ -9,7 +9,6 @@ GUI section: `General`
 Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwdown remotedown > (<debug>)`
 
 ## **Nvram variables:**
-
 `minisnmpd_enable = 0|1 (0)`
 
 `minisnmpd_port (161)`
@@ -33,13 +32,11 @@ Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwd
 `minisnmpd_community = public|private (public)`
 
 ## **Tested clients**
-
 Unix: `net-snmp`
 
 Windows: `net-snmp` .
 
 ## **Docs:**
-
 [**MINI-SNMPD**](http://troglobit.com/projects/mini-snmpd/)
 
 ## **mini snmpd**
