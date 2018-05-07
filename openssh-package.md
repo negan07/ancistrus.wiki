@@ -133,7 +133,7 @@ disable remote ssh with:
 
 **GUI Tick/Untick: _Turn SSH Access Remote On_ then Click: _Apply_** .
 
-### sshd_config
+### **sshd_config**
 The config file includes many settings: for a further knowledge read the [**bsd tutorial**](http://netbsd.gw.com/cgi-bin/man-cgi?sshd_config+5+NetBSD-5.0) .
 
 Config file is located & stored in `/usr/etc/sshd_config` .
