@@ -55,7 +55,7 @@ To make modifications, `vi /usr/etc/smartd.conf` then save it and reload ssh wit
 The config file won't be mantained after package removal/upgrade and after firmware upgrade too.
 
 ### **Smartctl**
-Show health infos about your hdd like exercise temperature, hour of usage, damaged blocks, and more.
+Show health infos about storage devices like exercise temperature, hours of usage, damaged blocks, and more.
 
 List of some common commands. 
 
