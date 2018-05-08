@@ -97,30 +97,6 @@ Select the transmission mode: it depends from the connection type: adsl/vdsl .
 
 `VDSL=vdsl2 only` (try to negotiate link faster forcing 'v' configure flag only)
 
-### **Signal Noise Ratio**
-This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only.
-
-According, enable this tweak with:
-
-`nvram set anc_dslconfprofile=own`
-
-`nvram set anc_snrtweak_enable=1`
-
-Disable with:
-
-`nvram unset anc_snrtweak_enable`
-
-Then setup the snr target value with:
-`nvram set snr=< -136 - 32767> (100)`
-
-Value > 100 increase snr.
-
-Value < 100 decrease snr.
-
-Note that DSL driver allows positive numbers only so this workaround conversion for negatives:
-
-`[ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]`
-
 ### **Bitswap**
 SNR frequency equalizer.
 
@@ -223,6 +199,30 @@ Transport Protocol Specific Transmission Convergence sublayer. Setting made by t
 `14=AvPvAa`
 
 `15=AvPvAaPa`
+
+### **Signal Noise Ratio**
+This tweak can be activated in conjunction with: `anc_dslconfprofile=own` nvram setting only.
+
+According, enable this tweak with:
+
+`nvram set anc_dslconfprofile=own`
+
+`nvram set anc_snrtweak_enable=1`
+
+Disable with:
+
+`nvram unset anc_snrtweak_enable`
+
+Then setup the snr target value with:
+`nvram set snr=< -136 - 32767> (100)`
+
+Value > 100 increase snr.
+
+Value < 100 decrease snr.
+
+Note that DSL driver allows positive numbers only so this workaround conversion for negatives:
+
+`[ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]`
 
 ### **Max Data Rate Limiter**
 Limit **Downlink** and/or **Uplink** rate to a maximum value to improve line stability & reliability with the disadvantage of a lower line speed performance.
