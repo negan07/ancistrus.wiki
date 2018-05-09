@@ -78,6 +78,14 @@ Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
 Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
 
+**GUI**
+
+**Select the Device to Test and choose one of the test command then Click: _Run Test_ .**
+
+**To show Test progresses and results Click: _Show Test_ .**
+
+**To abort running Test Click: _Abort Test_ .**
+
 ### **Update Devices Database**
 Devices database is located & stored in `/usr/etc/drivedb.h` .
 
