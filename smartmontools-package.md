@@ -73,7 +73,7 @@ Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
 
 `smartctl -l selftest /dev/sda` - show test progresses and results.
 
-`smartctl -X` - abort current test.
+`smartctl -X` /dev/sda - abort current test.
 
 Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
