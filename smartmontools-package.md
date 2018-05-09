@@ -24,6 +24,8 @@ With this package it's possibile to test the hdd storage devices connected throu
 As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
 
 ### **Smartd**
+If enabled it is run post `rc usb_service` execution.
+ 
 To Enable service type:
 
 `nvram set smartd_enable=1`
