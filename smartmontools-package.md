@@ -59,7 +59,7 @@ Show health infos about storage devices like exercise temperature, hours of usag
 
 List of some common commands. 
 
-Note: commands used for `sda` device can be used for `sdb` too.
+Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
 
 `smartctl -?` - help usage.
 
