@@ -47,7 +47,7 @@ Install a package.
 `opkg install <packagename>`
 
 ### **Force Reinstall a Package**
-Install a new package or reinstall if already present: used to refresh a package in case of troubles or broken installaions.
+Install a new package or reinstall if already present: used to refresh a package in case of troubles or broken installations.
 
 **GUI**: here's the list of all the available packages. Select the package to install/refresh and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
