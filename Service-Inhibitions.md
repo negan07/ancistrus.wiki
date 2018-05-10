@@ -79,7 +79,7 @@ Type: `nvram set anc_upgr_disable=1` to disable upgrade notifications.
 Type: `nvram set anc_upgr_disable=0` to enable upgrade notifications.
 
 ### **telnet**
-If installed as a package, activate/deactivate **telnet** daemon service (Def: _activated_). If not installed, this flag has no effect.
+If installed as a package, activate/deactivate **telnet** daemon service (Def: _activated_). If not installed, this flag has no effect and the GUI won't show it.
 
 Type: `nvram set telnet_enable=1` to enable telnet daemon.
 
