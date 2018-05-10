@@ -18,6 +18,8 @@ It is compound by:
 
 * [**personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
 
+* [**utilities**](https://github.com/negan07/ancistrus/wiki/Utilities) with useful stuffs.
+
 * all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram) settings treatments included into modified **libscnvram.so** and some useful conversion tools;
 
 * [**firewall**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
