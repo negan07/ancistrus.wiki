@@ -11,7 +11,7 @@ Note that editing a binary file obtains a file failure. Moreover, a wrong editin
 ### **Download Nvram Settings**
 Download full raw `/tmp/nvram` file settings. 
 
-Note that this form differs from the original [**Backup Settings**](http://192.168.0.1/BAK_backup.htm&todo=cfg_init) web gui page because the obtained file is not parsed as text and contains also the added packages project settings.
+Note that this form differs from the original [**Backup Settings**](http://192.168.0.1/BAK_backup.htm&todo=cfg_init) web gui page because the obtained file is not parsed as text and contains also the additional packages project settings.
 
 The obtained `nvram` file cannot be read/edited with a normal text viewer but only through an hex-editor or with router's `nvram show` command.
 
