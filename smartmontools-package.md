@@ -106,13 +106,13 @@ Some infos about values: https://crystalmark.info/en/software/crystaldiskinfo/cr
 
 In general:
 
-...
+`...`
 
-128=Minimum acoustic emanation level
+`128=Minimum acoustic emanation level`
 
-...
+`...`
 
-254=Max performance
+`254=Max performance`
 
 To change the AAM value type:
 
@@ -129,15 +129,15 @@ Some infos about values: https://crystalmark.info/en/software/crystaldiskinfo/cr
 
 In general:
 
-1=Minimum power consumption with Standby
+`1=Minimum power consumption with Standby`
 
-...
+`...`
 
-128=Minimum power consumption without Standby
+`128=Minimum power consumption without Standby`
 
-...
+`...`
 
-254=Max performance
+`254=Max performance`
 
 To change the APM value type:
 
@@ -166,11 +166,11 @@ Type:
 
 `smartctl -X` /dev/sda - to abort current test.
 
-**GUI: 
+**GUI**
 Select the kind of test to execute (Short or Long) then Click _Run Test_ to start the test. 
 
 Test will be executed in background mode.
 
 Then Click: _Show Result_ after finishing.
 
-Click: _Abort Test_ to interrupt the current test.**
+Click: _Abort Test_ to interrupt the current test.
