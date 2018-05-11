@@ -14,6 +14,7 @@ Usage: `rc_smontools < start restart startforced restartforced stop updatedb > (
 
 ## **Nvram variables:**
 `smartd_enable = 0|1 (0)`
+`hdidle_timeout = <0-999> (30)`
 
 ## **Docs:** 
 [https://www.smartmontools.org/](https://www.smartmontools.org/)
@@ -45,6 +46,17 @@ To Disable service type:
 Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartd.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartd.8.in)
 
+### **Device Idle Timeout**
+Change all the devices standby timeout in minutes typing:
+
+`nvram set hdidle_timeout=<0-999>`
+
+`rc usb_service reconfig`
+
+(**GUI Enter the _Device Idle Timeout_ value then Click: _Apply_**).
+
+Note that not all the usb devices can be parked down in sleep mode.
+
 ### **smartd.conf**
 The config file includes many settings: for a further knowledge read the [**man page tutorial**](https://linux.die.net/man/5/smartd.conf) .
 
@@ -52,22 +64,36 @@ Config file is located & stored in `/usr/etc/smartd.conf` .
 
 To make modifications, `vi /usr/etc/smartd.conf` then save it and reload ssh with: `rc_smontools start` .
 
-**GUI Click: _Modify S.M.A.R.T. Daemon Config_ , edit text then Click: _Save_ then Click: _Apply_** .
+**GUI Click: _Modify S.M.A.R.T. Daemon Configuration_ , edit text then Click: _Save_ then Click: _Apply_** .
 
 The config file won't be mantained after package removal/upgrade and after firmware upgrade too.
+
+### **Update Devices Database**
+Devices database is located & stored in `/usr/etc/drivedb.h` .
+
+Type: `rc_smontools updatedb` to renew/regenerate the devices database (**GUI Click: _Update Database_**).
 
 ### **Smartctl**
 Show health infos about storage devices like exercise temperature, hours of usage, damaged blocks, and more.
 
-List of some common commands. 
+Man page:
+[https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
 
-Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
+### **Select Device**
+**GUI: select the Device to Analize (`/dev/sda` or `/dev/sdb`): note that the device assignement can be swapped after reboot or usb service reconfig**.
+
+### **Show Device Infos**
+List of some common info commands. Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
 
 `smartctl -?` - help usage.
 
 `smartctl -a /dev/sda` - show S.M.A.R.T. data.
 
-`smartctl -H /dev/sda` - quick test.
+`smartctl -H /dev/sda` - Health Status.
+
+`smartctl -g aam /dev/sda` - AAM Status
+
+`smartctl -g apm /dev/sda` - APM Status
 
 `smartctl --test=short /dev/sda` - short data test.
 
@@ -77,18 +103,30 @@ Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
 
 `smartctl -X` /dev/sda - abort current test.
 
-Man page:
-[https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
+**GUI: Select the info (S.M.A.R.T. data, Health Status, Acoustic & Power management status) then Click _Show Info_**
 
-**GUI**
+### **AAM Status**
+Automatic Acoustic Management: reduce the noise emission of a mass storage device.
 
-**Select the Device to Test and choose one of the test command then Click: _Run Test_ .**
+Some infos about values: https://crystalmark.info/en/software/crystaldiskinfo/crystaldiskinfo-aam-apm-control/
 
-**To show Test progresses and results Click: _Show Test_ .**
+To change the AAM value type:
 
-**To abort running Test Click: _Abort Test_ .**
+`smartctl /dev/sda -s aam,<off|1-254>`
 
-### **Update Devices Database**
-Devices database is located & stored in `/usr/etc/drivedb.h` .
+**GUI: Enter the value then Click _Apply_**
 
-Type: `rc_smontools updatedb` to renew/regenerate the devices database (**GUI Click: _Update Database_**).
+Note that not all the storage devices support this option and the value can be changed by the device internal firmware after being awaken from standby or after plug/unplug event.
+
+### **APM Status**
+Advanced Power Management: change power consumption (and performance) of a mass storage device.
+
+Some infos about values: https://crystalmark.info/en/software/crystaldiskinfo/crystaldiskinfo-aam-apm-control/
+
+To change the APM value type:
+
+`smartctl /dev/sda -s apm,<off|1-254>`
+
+**GUI: Enter the value then Click _Apply_**
+
+Note that not all the storage devices support this option and the value can be changed by the device internal firmware after being awaken from standby or after plug/unplug event.
