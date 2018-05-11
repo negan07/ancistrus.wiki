@@ -80,7 +80,9 @@ Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
 
 ### **Select Device**
-**GUI: select the Device to Analize (`/dev/sda` or `/dev/sdb`): note that the device assignement can be swapped after reboot or usb service reconfig**.
+**GUI: select the Device to Analize (`/dev/sda` or `/dev/sdb`).**
+
+Note that the device assignement can be swapped after reboot or after usb service reconfig.
 
 ### **Show Device Infos**
 List of some common info commands. Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
@@ -94,14 +96,6 @@ List of some common info commands. Note: commands used for `/dev/sda` device can
 `smartctl -g aam /dev/sda` - AAM Status
 
 `smartctl -g apm /dev/sda` - APM Status
-
-`smartctl --test=short /dev/sda` - short data test.
-
-`smartctl --test=long /dev/sda` - long data test.
-
-`smartctl -l selftest /dev/sda` - show test progresses and results.
-
-`smartctl -X` /dev/sda - abort current test.
 
 **GUI: Select the info (S.M.A.R.T. data, Health Status, Acoustic & Power management status) then Click _Show Info_**
 
@@ -130,3 +124,24 @@ To change the APM value type:
 **GUI: Enter the value then Click _Apply_**
 
 Note that not all the storage devices support this option and the value can be changed by the device internal firmware after being awaken from standby or after plug/unplug event.
+
+### **Device Test**
+Make a device test with following commands:
+
+`smartctl --test=short /dev/sda` - short data test.
+
+or
+
+`smartctl --test=long /dev/sda` - long data test.
+
+Test will be executed in background mode.
+
+Then type:
+
+`smartctl -l selftest /dev/sda` - to show test progresses and results.
+
+Type:
+
+`smartctl -X` /dev/sda - to abort current test.
+
+**GUI: Select the kind of test to execute (Short or Long) then Click _Run Test_ to start the test in background mode then Click: _Show Result_ after finishing. Click: _Abort Test_ to interrupt the current test.**
