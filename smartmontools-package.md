@@ -14,6 +14,7 @@ Usage: `rc_smontools < start restart startforced restartforced stop updatedb > (
 
 ## **Nvram variables:**
 `smartd_enable = 0|1 (0)`
+
 `hdidle_timeout = <0-999> (30)`
 
 ## **Docs:** 
