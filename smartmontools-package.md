@@ -27,7 +27,7 @@ As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
 ### **Smartd**
 If enabled it is run post `rc usb_service` execution.
  
-To Enable service type:
+To enable service type:
 
 `nvram set smartd_enable=1`
 
@@ -35,7 +35,7 @@ Then restart daemon typing:
 
 `rc smontools start`
 
-To Disable service type:
+To disable service type:
 
 `nvram set smartd_enable=0`
 
