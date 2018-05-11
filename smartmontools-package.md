@@ -167,6 +167,7 @@ Type:
 `smartctl -X` /dev/sda - to abort current test.
 
 **GUI**
+
 Select the kind of test to execute (Short or Long) then Click _Run Test_ to start the test. 
 
 Test will be executed in background mode.
