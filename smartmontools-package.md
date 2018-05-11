@@ -121,7 +121,7 @@ To change the AAM value type:
 
 **GUI: Enter the value then Click _Apply_**
 
-Note that not all the storage devices support this option and the value can be changed by the device internal firmware after being awaken from standby or after plug/unplug event.
+Note that not all the storage devices support this option and the value can be changed by the device internal firmware after reboot or plug/unplug event.
 
 ### **APM Status**
 **Advanced Power Management**: change power consumption (and performance) of a mass storage device.
@@ -146,7 +146,7 @@ To change the APM value type:
 
 **GUI: Enter the value then Click _Apply_**
 
-Note that not all the storage devices support this option and the value can be changed by the device internal firmware after being awaken from standby or after plug/unplug event.
+Note that not all the storage devices support this option and the value can be changed by the device internal firmware after reboot or plug/unplug event.
 
 ### **Device Test**
 Make a device test with following commands:
