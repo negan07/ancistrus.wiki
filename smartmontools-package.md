@@ -71,7 +71,7 @@ The config file won't be mantained after package removal/upgrade and after firmw
 ### **Update Devices Database**
 Devices database is located & stored in `/usr/etc/drivedb.h` .
 
-Type: `rc_smontools updatedb` to renew/regenerate the devices database (**GUI Click: _Update Database_**).
+Type: `rc_smontools updatedb` to renew/regenerate the device database (**GUI Click: _Update Database_**).
 
 ### **Smartctl**
 Show health infos about storage devices like exercise temperature, hours of usage, damaged blocks, and more.
