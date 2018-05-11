@@ -98,7 +98,7 @@ List of some common info commands. Note: commands used for `/dev/sda` device can
 
 `smartctl -g apm /dev/sda` - APM Status
 
-**GUI: Select the info (S.M.A.R.T. data, Health Status, Acoustic & Power management status) then Click _Show Info_**
+**GUI: Select the info (S.M.A.R.T. data, Health Status, Acoustic & Power management status) then Click _Show Info_ .**
 
 ### **AAM Status**
 **Automatic Acoustic Management**: reduce the noise emission (and performance) of a mass storage device.
