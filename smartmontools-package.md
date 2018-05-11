@@ -100,9 +100,19 @@ List of some common info commands. Note: commands used for `/dev/sda` device can
 **GUI: Select the info (S.M.A.R.T. data, Health Status, Acoustic & Power management status) then Click _Show Info_**
 
 ### **AAM Status**
-Automatic Acoustic Management: reduce the noise emission of a mass storage device.
+**Automatic Acoustic Management**: reduce the noise emission (and performance) of a mass storage device.
 
 Some infos about values: https://crystalmark.info/en/software/crystaldiskinfo/crystaldiskinfo-aam-apm-control/
+
+In general:
+
+...
+
+128=Minimum acoustic emanation level
+
+...
+
+254=Max performance
 
 To change the AAM value type:
 
@@ -113,9 +123,21 @@ To change the AAM value type:
 Note that not all the storage devices support this option and the value can be changed by the device internal firmware after being awaken from standby or after plug/unplug event.
 
 ### **APM Status**
-Advanced Power Management: change power consumption (and performance) of a mass storage device.
+**Advanced Power Management**: change power consumption (and performance) of a mass storage device.
 
 Some infos about values: https://crystalmark.info/en/software/crystaldiskinfo/crystaldiskinfo-aam-apm-control/
+
+In general:
+
+1=Minimum power consumption with Standby
+
+...
+
+128=Minimum power consumption without Standby
+
+...
+
+254=Max performance
 
 To change the APM value type:
 
