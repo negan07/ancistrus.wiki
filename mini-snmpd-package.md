@@ -27,7 +27,7 @@ Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwd
 
 `minisnmpd_location (here)`
 
-`minisnmpd_contact (void)`
+`minisnmpd_contact (mynum)`
 
 `minisnmpd_community = public|private (public)`
 
