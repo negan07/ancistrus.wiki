@@ -10,7 +10,7 @@ nvram variable settings: many (see next).
 It is compound by:
 * [**web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI) interface;
 
-* [**dsl**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) tweaking module to integrate dsl driver configuration settings;
+* [**dsl tweaking**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) module to integrate dsl driver configuration settings;
 
 * [**service inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) to inhibit some services from running;
 
