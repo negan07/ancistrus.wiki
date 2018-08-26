@@ -142,7 +142,7 @@ _Options_
 (_Default_: **none**).
 
 ### **qos_disc**
-The qos disc sched algorithm used: note that the related sched disc algorithm must be available on router.
+The qos disc sched algorithm used.
 
 _Options available_
 
@@ -153,7 +153,7 @@ _Options available_
 (_Default_: **fq_codel**).
 
 ### **qos_shaper**
-The qos shaper sched algorithm used: note that the related shaper sched algorithm must be available on router. 
+The qos shaper sched algorithm used. 
 
 _Options available_
 
