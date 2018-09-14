@@ -8,7 +8,7 @@
 
 Source compiling produces:
 
-1. A **monolithic image firmware .img** with all the work packages including opkg itself (type `make` ).
+1. A **monolithic image firmware .img** with all the work packages (type `make` ).
 
 2. The **original image firmware .img** with kernel, uclibc, builtin libs/apps optimizations only (type `make orig`).
 
