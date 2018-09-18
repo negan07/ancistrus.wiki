@@ -20,7 +20,7 @@ IOS: `Termius`, `Iterminal` .
 
 # **Usage**
 
-This is the utelnetd daemon used to establish console connection to the router: it substitute the useless `telnetenabled` originally run by `rc_debug_mode` service.
+This is the utelnetd daemon used to establish console connection to the router: it substitutes the useless `telnetenabled` originally run by `rc_debug_mode` service.
 
 According to the router login settings the ssh connection **username** is always: **admin** while **password** is the same of web intf.
 
