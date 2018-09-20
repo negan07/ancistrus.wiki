@@ -36,7 +36,9 @@ Clone the git project with:
 
 
 
-In particular, typing: `cd ancistrus/scripts`
+In particular, typing: 
+
+`cd ancistrus/scripts`
 
 `./hostprepare.sh`
 
