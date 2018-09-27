@@ -129,7 +129,7 @@ _Options_
 ### **qos_llayer**
 Dsl link layer.
 
-**GUI**: the web gui should recognize and set this configuration properly.
+**GUI**: at first usage, the web gui should recognize and set this configuration properly.
 
 _Options_
 
