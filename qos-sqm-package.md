@@ -80,6 +80,8 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
+**GUI**: on the top of the page click **Cancel** to discard changes, click **Show Stats** to show qos-sqm statistics, click **Apply** to save settings & apply changes.
+
 ## **Main settings**
 ### **qos_enable**
 
