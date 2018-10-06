@@ -173,6 +173,8 @@ Consider that ingress=download, egress=upload.
 Use a **personal qos script** instead of builtin. Scripts must have .sqm extension and must have compatible content. (see qos-sqm documentation). Scripts must be located at: `/usr/sbin/scripts` location.
 Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
 
+**GUI**: select the personal qos script and press **Install** . If already installed, type the exact name of the script in use (included .sqm extension) in the **Personal QOS Script Name** box above.
+
 (_Default_: **void**).
 
 ### **qos_llam**
