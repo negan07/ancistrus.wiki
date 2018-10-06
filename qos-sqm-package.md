@@ -249,7 +249,7 @@ To obtain _DSCP ingress_ availability a classfull method ( _classfull_, _diffser
 (_Default_: **diffserv3**).
 
 ### **qos_ignore_dscp_egress**
-Choose the priority scheme strategy. Note that DSCP filtering can be performed with diffserv prioritization scheme only (_htb_, _hfsc_ shapers).
+Choose the priority scheme strategy. Note that DSCP filtering can be performed with _diffserv_ prioritization scheme only (_htb_, _hfsc_ shapers).
 
 _Options available_
 
@@ -260,7 +260,7 @@ _Options available_
 (_Default_: **1**).
 
 ### **qos_ignore_dscp_ingress**
-Choose the priority scheme strategy. Note that DSCP filtering can be performed with diffserv prioritization scheme only (_htb_, _hfsc_ shapers).
+Choose the priority scheme strategy. Note that DSCP filtering can be performed with _diffserv_ prioritization scheme only (_htb_, _hfsc_ shapers).
 
 _Options available_
 
@@ -367,24 +367,15 @@ dw bandwidth and it is recalculated.
 
 (_Default_: **5ms**).
 
-### **qos_shaper_burst**
-_Options available_
-
-' _1_ ': set an optional burst parameter to leap over CPU interrupts when the CPU is severly loaded.
-
-' _0_ ': default burst, shaper will use MTU plus shipping and handling.
-
-(_Default_: **1**).
-
 ### **qos_itarget_burst_dur**
-Setup the ingress target burst duration (ms) to reduce CPU load and to mantain low latency.
-Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of twice the mtu.
+Setup the ingress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
+Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
 
 (_Default_: **3**).
 
 ### **qos_etarget_burst_dur**
-Setup the egress target burst duration (ms) to reduce CPU load and to mantain low latency.
-Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of twice the mtu.
+Setup the egress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
+Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
 
 (_Default_: **3**).
 
