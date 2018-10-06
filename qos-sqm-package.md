@@ -247,7 +247,7 @@ To obtain _DSCP ingress_ availability a classfull method ( _classfull_, _diffser
 (_Default_: **diffserv3**).
 
 ### **qos_ignore_dscp_egress**
-Choose the priority scheme strategy.
+Choose the priority scheme strategy. Note that DSCP filtering can be performed with diffserv prioritization scheme only (_htb_, _hfsc_ shapers).
 
 _Options available_
 
@@ -258,7 +258,7 @@ _Options available_
 (_Default_: **1**).
 
 ### **qos_ignore_dscp_ingress**
-Choose the priority scheme strategy.
+Choose the priority scheme strategy. Note that DSCP filtering can be performed with diffserv prioritization scheme only (_htb_, _hfsc_ shapers).
 
 _Options available_
 
@@ -373,6 +373,18 @@ _Options available_
 ' _0_ ': default burst, shaper will use MTU plus shipping and handling.
 
 (_Default_: **1**).
+
+### **qos_itarget_burst_dur**
+Setup the ingress target burst duration (ms) to reduce CPU load and to mantain low latency.
+Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of twice the mtu.
+
+(_Default_: **3**).
+
+### **qos_etarget_burst_dur**
+Setup the egress target burst duration (ms) to reduce CPU load and to mantain low latency.
+Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of twice the mtu.
+
+(_Default_: **3**).
 
 ### **qos_htb_quantum_function**
 Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
