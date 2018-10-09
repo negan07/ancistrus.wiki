@@ -113,9 +113,9 @@ Cleanup tmp opkg dirs & cache infos.
 ### **Erase all Package reference Infos & Status**
 This action can be done in case of troubleshooting package installations/upgrades/removals.
 
-It will erase all package related files present in the partition mounted in `/usr/lib/opkg` containing all package status, files lists, control scripts: no physical installed files will be removed.
+It will erase all packages related files present in the partition mounted in `/usr/lib/opkg` containing all packages status, files lists, control scripts: no physical installed files will be removed.
 
-After this action no package will result installed even if their files still remain on flash.
+After this action no packages will result installed even if their files still remain on flash.
 
 **GUI**: press `Erase Package Informations` to erase `/usr/lib/opkg/*` info/status dir & files.
 
