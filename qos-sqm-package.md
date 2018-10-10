@@ -80,7 +80,7 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
-**GUI**: on the top of the page click **Cancel** to discard changes, click **Show Stats** to show qos-sqm statistics, click **Apply** to save settings & apply changes.
+**GUI**: press `Cancel` to discard changes, press `Show Stats` to show qos-sqm statistics, press `Apply` to save settings & apply changes.
 
 ## **Main settings**
 ### **qos_enable**
@@ -143,6 +143,11 @@ _Options_
 
 (_Default_: **none**).
 
+### **qos_overhead**
+Per-packet size overhead: can be negative.
+
+(_Default_: **0**).
+
 ### **qos_disc**
 The qos disc sched algorithm used.
 
@@ -166,54 +171,6 @@ _Options available_
 ' _tbf_ ': one of the simplest algos. This shaper is classless (no _DSCP_ settings available).
 
 (_Default_: **htb**).
-
-## **Other settings**
-Default values should commonly satisfy: change them only if you know what to do. 
-Consider that ingress=download, egress=upload. 
-
-### **qos_script**
-Use a **personal qos script** instead of builtin. Scripts must have `.sqm` extension and must have compatible content. (see qos-sqm [**documentation**](https://github.com/guidosarducci/sqm-scripts/tree/wip/src/samples)). 
-
-Scripts must be located at: `/usr/sbin/scripts` location.
-
-Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
-
-**GUI**: select the personal qos script and press `Install` . 
-
-If already installed, type the exact name of the script in use (included .sqm extension) in the **Personal QOS Script Name** box above; finally, press `Apply` on the top of the page to apply changes. 
-
-To remove the personal script in use, delete the **Personal QOS Script Name** box content then press `Apply` on the top of the page to apply changes.
-
-(_Default_: **void**).
-
-### **qos_llam**
-Link layer adjustment method.
-
-_Options available_
-
-' _htb_private_ ' : htb fixed table size of 256.
-
-' _tc_stab_ ': generic size table manipulations.
-
-(_Default_: **default**=' _tc_stab_ ').
-
-### **qos_zero_dscp_egress**
-_Options available_
-
-' _1_ ': squashing differentiated services code points (DSCP) on egress.
-
-' _0_ ': keeping differentiated services code points (DSCP) on egress. 
-
-(_Default_: **1**).
-
-### **qos_zero_dscp_ingress**
-_Options available_
-
-' _1_ ': squashing differentiated services code points (DSCP) from ingress
-
-' _0_ ': keeping differentiated services code points (DSCP) from ingress.
-
-(_Default_: **1**).
 
 ### **qos_dserv_egress**
 Egress prioritization scheme. 
@@ -275,15 +232,84 @@ _Options available_
 
 (_Default_: **0**).
 
+### **qos_eecn**
+Egress Explicit Congestion Notification.
+
+_Options available_
+
+' _ECN_ ': egress ECN on.
+
+' _NOECN_ ': egress ECN off.
+
+(_Default_: **ECN**).
+
+### **qos_iecn**
+Ingress Explicit Congestion Notification.
+
+_Options available_
+
+' _ECN_ ': ingress ECN on.
+
+' _NOECN_ ': ingress ECN off.
+
+(_Default_: **ECN**).
+
+### **qos_script**
+Use a **personal qos script** instead of builtin. Scripts must have `.sqm` extension and must have compatible content. (see qos-sqm [**documentation**](https://github.com/guidosarducci/sqm-scripts/tree/wip/src/samples)). 
+
+Scripts must be located at: `/usr/sbin/scripts` location.
+
+Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
+
+**GUI**: select the personal qos script and press `Install` . 
+
+If already installed, type the exact name of the script in use (included .sqm extension) in the **Personal QOS Script Name** box above; finally, press `Apply` on the top of the page to apply changes. 
+
+To remove the personal script in use, delete the **Personal QOS Script Name** box content then press `Apply` on the top of the page to apply changes.
+
+(_Default_: **void**).
+
+## **Other settings**
+Default values should commonly satisfy: change them only if you know what to do. 
+Consider that ingress=download, egress=upload. 
+
+### **qos_llam**
+Link layer adjustment method.
+
+_Options available_
+
+' _htb_private_ ' : htb fixed table size of 256.
+
+' _tc_stab_ ': generic size table manipulations.
+
+(_Default_: **default**=' _tc_stab_ ').
+
+### **qos_htb_quantum_function**
+Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
+
+_Options available_
+
+' _linear_ ': function is a continuous straight line.
+
+' _step_ ': function is linear step by step only.
+
+In case of other option a value of _1500_ will be used as fallback.
+
+(_Default_: **linear**).
+
+### **qos_autoflow**
+_Options available_
+
+' _1_ ': limit the number of flows.
+
+' _0_ ': the default of 1024 will be used for all Xfq_codel qdiscs.
+
+(_Default_: **0**).
+
 ### **qos_ipt_mask**
 Iptables mask. To disable: set mask to ' _0xffffffff_ '.
 
 (_Default_: **0xff**).
-
-### **qos_overhead**
-Per-packet size overhead: can be negative.
-
-(_Default_: **0**).
 
 ### **qos_stab_mtu**
 Max packet size creating size table for.
@@ -299,15 +325,6 @@ Min packet size used.
 Table size.
 
 (_Default_: **512**).
-
-### **qos_autoflow**
-_Options available_
-
-' _1_ ': limit the number of flows.
-
-' _0_ ': the default of 1024 will be used for all Xfq_codel qdiscs.
-
-(_Default_: **0**).
 
 ### **qos_limit**
 Global queue size hard limit.
@@ -334,27 +351,41 @@ Ingress minimum queue delay target.
 
 (_Default_: **void**).
 
-### **qos_eecn**
-Egress Explicit Congestion Notification.
+### **qos_codel_target**
+Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from
+dw bandwidth and it is recalculated.
 
+(_Default_: **5ms**).
+
+### **qos_etarget_burst_dur**
+Setup the egress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
+Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
+
+(_Default_: **3**).
+
+### **qos_itarget_burst_dur**
+Setup the ingress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
+Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
+
+(_Default_: **3**).
+
+### **qos_zero_dscp_egress**
 _Options available_
 
-' _ECN_ ': egress ECN on.
+' _1_ ': squashing differentiated services code points (DSCP) on egress.
 
-' _NOECN_ ': egress ECN off.
+' _0_ ': keeping differentiated services code points (DSCP) on egress. 
 
-(_Default_: **ECN**).
+(_Default_: **1**).
 
-### **qos_iecn**
-Ingress Explicit Congestion Notification.
-
+### **qos_zero_dscp_ingress**
 _Options available_
 
-' _ECN_ ': ingress ECN on.
+' _1_ ': squashing differentiated services code points (DSCP) from ingress
 
-' _NOECN_ ': ingress ECN off.
+' _0_ ': keeping differentiated services code points (DSCP) from ingress.
 
-(_Default_: **ECN**).
+(_Default_: **1**).
 
 ### **qos_edisc_opts**
 Other defined egress qdisc options.
@@ -365,37 +396,6 @@ Other defined egress qdisc options.
 Other defined ingress qdisc options.
 
 (_Default_: **void**).
-
-### **qos_codel_target**
-Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from
-dw bandwidth and it is recalculated.
-
-(_Default_: **5ms**).
-
-### **qos_itarget_burst_dur**
-Setup the ingress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
-Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
-
-(_Default_: **3**).
-
-### **qos_etarget_burst_dur**
-Setup the egress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
-Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
-
-(_Default_: **3**).
-
-### **qos_htb_quantum_function**
-Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
-
-_Options available_
-
-' _linear_ ': function is a continuous straight line.
-
-' _step_ ': function is linear step by step only.
-
-In case of other option a value of _1500_ will be used as fallback.
-
-(_Default_: **linear**).
 
 ## **How to setup**
 All settings can be setup at once with:
