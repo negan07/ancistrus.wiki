@@ -37,6 +37,10 @@ Some Docs:
 
 [https://github.com/guidosarducci/sqm-scripts](https://github.com/guidosarducci/sqm-scripts)
 
+[https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm#smart_queue_management_sqm_-_minimizing_bufferbloat](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm#smart_queue_management_sqm_-_minimizing_bufferbloat)
+
+[https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm-details#troubleshooting_sqm](https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm-details#troubleshooting_sqm)
+
 [https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/](https://www.bufferbloat.net/projects/cerowrt/wiki/Smart_Queue_Management/)
 
 [https://wiki.linuxfoundation.org/networking/iproute2](https://wiki.linuxfoundation.org/networking/iproute2)
@@ -85,6 +89,8 @@ There are many settings, but the main are generally the most important to know a
 ## **Main settings**
 ### **qos_enable**
 
+_Options available_
+
 ' _0_ ': disable qos
 
 ' _1_ ': enable qos
@@ -102,7 +108,7 @@ Upload rate unit. Note that: `Mbps=1024*Kbps` .
 
 **GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly. In case of non integer result value, it rounds to the integer part of the value.
 
-_Options_
+_Options available_
 
 ' _Kbps_ ': kilobits per second.
 
@@ -120,7 +126,7 @@ Download rate unit. Note that: `Mbps=1024*Kbps` .
 
 **GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly. In case of non integer result value, it rounds to the integer part of the value.
 
-_Options_
+_Options available_
 
 ' _Kbps_ ': kilobits per second.
 
@@ -133,7 +139,7 @@ Dsl link layer.
 
 **GUI**: at first usage, the web gui should recognize and set this configuration properly.
 
-_Options_
+_Options available_
 
 ' _ethernet_ ': **VDSL** connections.
 
