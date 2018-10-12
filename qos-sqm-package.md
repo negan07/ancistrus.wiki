@@ -50,7 +50,7 @@ Some Docs:
 [https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/](https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/)
 
 # **Usage**
-`/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop show stats version help> (<debug>) (<verbose>)`
+`/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop details stats version help> (<debug>) (<verbose>)`
 
 ## **Main recipes**
 Used in conjuntion with general netgear code builtin command `rc qos` including startup .
@@ -66,9 +66,9 @@ Used in conjuntion with general netgear code builtin command `rc qos` including 
 
 **/usr/sbin/rc_app/rc_qos restartforced** : same as `startforced` .
 
-**/usr/sbin/rc_app/rc_qos show** : show class & filter in use.
+**/usr/sbin/rc_app/rc_qos details** : show sqm details.
 
-**/usr/sbin/rc_app/rc_qos stats**: show class & filter in use with the related statistics.
+**/usr/sbin/rc_app/rc_qos stats**: show sqm statistics.
 
 **/usr/sbin/rc_app/rc_qos version**: version in use.
 
@@ -84,7 +84,7 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
-**GUI**: press `Cancel` to discard changes, press `Show Stats` to show qos-sqm statistics, press `Apply` to save settings & apply changes.
+**GUI**: press `Cancel` to discard changes, press `Details` to show qos-sqm details, press `Stats` to show qos-sqm statistics, press `Apply` to save settings & apply changes.
 
 ## **Main settings**
 ### **qos_enable**
