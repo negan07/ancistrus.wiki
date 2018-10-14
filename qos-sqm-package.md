@@ -84,8 +84,6 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
-**GUI**: press `Cancel` to discard changes, press `Reset` to stop & reset qos-sqm to default, press `Details` to show qos-sqm details, press `Stats` to show qos-sqm statistics, press `Apply` to save settings & apply changes.
-
 ## **Main settings**
 ### **qos_enable**
 
@@ -459,8 +457,19 @@ or singularly with:
 `anc nvram get VARN` .
 
 ## **Setup with web GUI**
-A selection of the principal settings is available in the web gui on: `Ancistrus -> Networking -> QOS-SQM`
+A selection of the main settings is available on the web gui at the path: `Ancistrus -> Networking -> QOS-SQM`
 
 Each setting redirects here on the related paragraph.
+
+### **Buttons**
+Press `Cancel` to discard changes.
+
+Press `Reset` to stop & reset qos-sqm to default.
+
+Press `Details` to show qos-sqm details.
+
+Press `Stats` to show qos-sqm statistics.
+
+Press `Apply` to save settings & apply changes.
 
 **N.B.**: the class settings and services present in the original web gui page won't affect **qos-sqm**: it doesn't need to use the NG original classification method because it uses a more reliable **DSCP** filtering classification method.
