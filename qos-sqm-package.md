@@ -50,7 +50,7 @@ Some Docs:
 [https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/](https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/)
 
 # **Usage**
-`/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop details stats version help> (<debug>) (<verbose>)`
+`/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop details stats reset help> (<debug>) (<verbose>)`
 
 ## **Main recipes**
 Used in conjuntion with general netgear code builtin command `rc qos` including startup .
@@ -70,7 +70,7 @@ Used in conjuntion with general netgear code builtin command `rc qos` including 
 
 **/usr/sbin/rc_app/rc_qos stats**: show sqm statistics.
 
-**/usr/sbin/rc_app/rc_qos version**: version in use.
+**/usr/sbin/rc_app/rc_qos reset**: turn off qos-sqm, reset original qos vars to default & unset qos-sqm vars.
 
 **/usr/sbin/rc_app/rc_qos help**: help usage instructions.
 
@@ -84,7 +84,7 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
 
-**GUI**: press `Cancel` to discard changes, press `Details` to show qos-sqm details, press `Stats` to show qos-sqm statistics, press `Apply` to save settings & apply changes.
+**GUI**: press `Cancel` to discard changes, press `Reset` to stop & reset qos-sqm to default, press `Details` to show qos-sqm details, press `Stats` to show qos-sqm statistics, press `Apply` to save settings & apply changes.
 
 ## **Main settings**
 ### **qos_enable**
@@ -225,7 +225,7 @@ _Options available_
 
 ' _0_ ': **N-Tier Priority**, perform DSCP based filtering on egress (n-tier classification).
 
-(_Default_: **1**).
+(_Default_: **0**).
 
 ### **qos_ignore_dscp_ingress**
 Choose the priority scheme strategy. Note that DSCP filtering can be performed with _diffserv_ prioritization scheme only (_htb_, _hfsc_ shapers).
@@ -236,7 +236,7 @@ _Options available_
 
 ' _0_ ': **N-Tier Priority**, perform DSCP based filtering on ingress (n-tier classification).
 
-(_Default_: **0**).
+(_Default_: **1**).
 
 ### **qos_eecn**
 Egress Explicit Congestion Notification.
