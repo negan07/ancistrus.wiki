@@ -104,7 +104,7 @@ It is the most important parameter, bad setting may bring to qos failure.
 ### **qos_rate_unit**
 Upload rate unit. Note that as in pure SI-prefix notation: `Mbps=1000*Kbps` .
 
-**GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly.
+**GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly. In case of non integer result value, it rounds to the integer part of the value.
 
 _Options available_
 
@@ -122,7 +122,7 @@ Real **Downlink Bandwidth**: as before.
 ### **qos_rate_unit_dw**
 Download rate unit. Note that as in pure SI-prefix notation: `Mbps=1000*Kbps` .
 
-**GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly.
+**GUI**: when changing this selection, the web gui does the above conversion and sets rate value properly. In case of non integer result value, it rounds to the integer part of the value.
 
 _Options available_
 
