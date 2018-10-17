@@ -133,7 +133,7 @@ _Options available_
 (_Default_: **Kbps**).
 
 ### **qos_llayer**
-Dsl link layer.
+Link layer adaptation: wan connection proper overheads calculation.
 
 **GUI**: at first usage, the web gui should recognize and set this configuration properly.
 
