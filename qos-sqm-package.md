@@ -96,7 +96,7 @@ _Options available_
 (_Default_: **0**).
 
 ### **qos_uplink_rate**
-Real **Uplink Bandwidth** (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh (Speed Test)' script. It is the most important parameter: bad setting may bring to qos failure. Setup to '0' to disable qos uplink capability.
+Real **Uplink Bandwidth** (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh (Speed Test)' script. It is the most important parameter: bad setting may bring to qos failure. Setup to ' 0 ' to disable qos uplink capability.
 
 (_Default_: **512**).
 
@@ -114,7 +114,7 @@ _Options available_
 (_Default_: **Kbps**).
 
 ### **qos_dwlink_rate**
-Real **Downlink Bandwidth**: as before. Setup to '0' to disable qos downlink capability.
+Real **Downlink Bandwidth**: as before. Setup to ' 0 ' to disable qos downlink capability.
 
 (_Default_: **0** = _download qos disabled_).
 
@@ -238,7 +238,7 @@ _Options available_
 ### **qos_eecn**
 Egress Explicit Congestion Notification.
 
-It's recommended to set 'ECN' on high uplink rates (`VDSL` connections) and 'NOECN' on low uplink rates (`ADSL` connections). Note that this option is not available in conjunction with classless shapers (`sfq`).
+It's recommended to set ' ECN ' on high uplink rates (_VDSL_ connections) and ' NOECN ' on low uplink rates (_ADSL_ connections). Note that this option is not available in conjunction with classless shapers (_sfq_).
 
 _Options available_
 
@@ -251,7 +251,7 @@ _Options available_
 ### **qos_iecn**
 Ingress Explicit Congestion Notification.
 
-It's recommended to set 'ECN' to notify congestions to local hosts before starting to drop packets. Note that this option is not available in conjunction with classless shapers (sfq).
+It's recommended to set ' ECN ' to notify congestions to local hosts before starting to drop packets. Note that this option is not available in conjunction with classless shapers (_sfq_).
 
 _Options available_
 
