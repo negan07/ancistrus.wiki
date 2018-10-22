@@ -155,11 +155,11 @@ This setting may depend from the **wan connection** type and from the **ISP**.
 
 _Typical values_
 
-' VDSL ' connections: it starts from **22** bytes + **4** bytes for every vlan tag + **8** bytes for pppoe connection.
+' _VDSL_ ' connections: it starts from **22** bytes + **4** bytes for every vlan tag + **8** bytes for pppoe connection.
 
-' ADSL ' connections: typically **44** bytes overall; better tuning may be done with [**ATM overhead detector**](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
+' _ADSL_ ' connections: typically **44** bytes overall; better tuning may be done with [**ATM overhead detector**](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
 
-' Other ' connections: value is strictly **ISP dependent**.
+' _Other_ ' connections: value is strictly **ISP dependent**.
 
 (_Default_: **0**).
 
@@ -168,9 +168,9 @@ Max packet size creating size table for (bytes).
 
 _Typical values_
 
-' ethernet ' and  ' atm ' Link Layers: value must be `>= ( wan_mtu + qos_overhead )`. 
+' _ethernet_ ' and  ' _atm_ ' Link Layers: value must be `>= ( wan_mtu + qos_overhead )`. 
 
-' none ' Link Layer: this setting is **not active**.
+' _none_ ' Link Layer: this setting is **not active**.
 
 (_Default_: **2047**).
 
@@ -179,11 +179,11 @@ Number of entries in size/rates table (slots).
 
 _Typical values_
 
-' ethernet ' Link Layer: the **default value** can be used.
+' _ethernet_ ' Link Layer: the **default value** can be used.
 
-' atm ' Link Layer: value is `(qos_stab_mtu + 1) / 16` (typically **128**) .
+' _atm_ ' Link Layer: value is `(qos_stab_mtu + 1) / 16` (typically **128**) .
 
-' none ' Link Layer: this setting is **not active**.
+' _none_ ' Link Layer: this setting is **not active**.
 
 (_Default_: **512**).
 
@@ -192,11 +192,11 @@ Min packet size used (bytes).
 
 _Typical values_
 
-' ethernet ' Link Layer: value must be `> 0` (typically **64** is recommended).
+' _ethernet_ ' Link Layer: value must be `> 0` (typically **64** is recommended).
 
-' atm ' Link Layer: generally **not required** with exceptions depending from ISP (failsafe value could be **32**).
+' _atm_ ' Link Layer: generally **not required** with exceptions depending from ISP (failsafe value could be **32**).
 
-' none ' Link Layer: this setting is **not active**.
+' _none_ ' Link Layer: this setting is **not active**.
 
 (_Default_: **0**).
 
