@@ -151,7 +151,7 @@ Per-packet size overhead: can be negative. Range possibile is `[ -1500 - 1500 ]`
 
 This setting may depend from the **wan connection** type and from the **ISP**.
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related overhead value. This value can be modified if needed.
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Per-Packet Overhead value. This value can be modified if needed.
 
 _Typical values_
 
@@ -166,6 +166,8 @@ _Typical values_
 ### **qos_stab_mtu**
 Max packet size creating size table for (bytes).
 
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Size Table MTU value. This value can be modified if needed.
+
 _Typical values_
 
 ' _ethernet_ ' and  ' _atm_ ' Link Layers: value must be `>= ( wan_mtu + qos_overhead )`. 
@@ -176,6 +178,8 @@ _Typical values_
 
 ### **qos_stab_tsize**
 Number of entries in size/rates table (slots).
+
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Required Table Size value. This value can be modified if needed.
 
 _Typical values_
 
@@ -189,6 +193,8 @@ _Typical values_
 
 ### **qos_stab_mpu**
 Min packet size used (bytes).
+
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Size Table MPU value. This value can be modified if needed.
 
 _Typical values_
 
