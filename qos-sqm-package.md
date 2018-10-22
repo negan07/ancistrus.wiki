@@ -262,7 +262,7 @@ For _htb_, _hfsc_ shapers:
 
 ' _diffserv3_ ': priority scheme is supported.
 
-For _tbf_ shaper value is only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
+For _tbf_ shaper value can only be: _shaper_ (setting will be adjusted automatically at runtime).
 
 To obtain _DSCP ingress_ availability a classfull method ( _classfull_, _diffserv3_ ) must be selected.
 
