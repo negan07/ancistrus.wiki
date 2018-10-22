@@ -134,7 +134,7 @@ _Options available_
 ### **qos_llayer**
 Link layer adaptation: wan connection proper overheads calculation.
 
-**GUI**: at first usage, the web gui should recognize and set this configuration properly.
+**GUI**: at first usage or after pressing `reset` button, the web gui should recognize and set this configuration properly.
 
 _Options available_
 
@@ -142,12 +142,61 @@ _Options available_
 
 ' _atm_ ': **ADSL** connections.
 
-' _none_ ': cables or **other** connections.
+' _none_ ': **FTTH fiber**, direct **LAN**, **Cable** or **other** connections.
 
 (_Default_: **none**).
 
 ### **qos_overhead**
-Per-packet size overhead: can be negative.
+Per-packet size overhead: can be negative. Range possibile is `[ -1500 - 1500 ]`.
+
+This setting may depend from the **wan connection** type and from the **ISP**.
+
+**GUI**: when selecting the appropriate **Link Layer**, the web gui fills the typical related **LL** value: this value can be modified if needed.
+
+_Typical values_
+
+' VDSL ' connections: it starts from **22** bytes + **4** bytes for every vlan tag + **8** bytes for pppoe connection.
+
+' ADSL ' connections: typically **44** bytes overall; better tuning may be done with [ATM overhead detector](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
+
+' Other ' connections: value is strictly **ISP dependent**.
+
+(_Default_: **0**).
+
+### **qos_stab_mtu**
+Max packet size creating size table for (bytes).
+
+_Typical values_
+
+' ethernet ' and  ' atm ' Link Layers: value must be `>= ( wan_mtu + qos_overhead )`. 
+
+' none ' Link Layer: this setting is **not active**.
+
+(_Default_: **2047**).
+
+### **qos_stab_tsize**
+Number of entries in size/rates table (slots).
+
+_Typical values_
+
+' ethernet ' Link Layer: the **default value** can be used.
+
+' atm ' Link Layer: value is `(qos_stab_mtu + 1) / 16` (typically **128**) .
+
+' none ' Link Layer: this setting is **not active**.
+
+(_Default_: **512**).
+
+### **qos_stab_mpu**
+Min packet size used (bytes).
+
+_Typical values_
+
+' ethernet ' Link Layer: value must be `> 0` (typically **64** is recommended).
+
+' atm ' Link Layer: generally **not required** with exceptions depending from ISP (failsafe value could be **32**).
+
+' none ' Link Layer: this setting is **not active**.
 
 (_Default_: **0**).
 
@@ -169,7 +218,7 @@ _Options available_
 
 ' _htb_ ': is the recommended for most usage.
 
-' _hfsc_ ': best combined with ' _sfq_ ' qdisc, but unavailable with ' _fq_codel_ ' qdisc due to some possible hfsc module incompatibilities.
+' _hfsc_ ': best combined with ' _sfq_ ' qdisc, but unavailable with ' _fq_codel_ ' qdisc due possible incompatibilities.
 
 ' _tbf_ ': one of the simplest algos. This shaper is classless (no _DSCP_ settings available).
 
@@ -291,19 +340,6 @@ _Options available_
 
 (_Default_: **default**=' _tc_stab_ ').
 
-### **qos_htb_quantum_function**
-Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
-
-_Options available_
-
-' _linear_ ': function is a continuous straight line.
-
-' _step_ ': function is linear step by step only.
-
-In case of other option a value of _1500_ will be used as fallback.
-
-(_Default_: **linear**).
-
 ### **qos_autoflow**
 _Options available_
 
@@ -317,21 +353,6 @@ _Options available_
 Iptables mask. To disable: set mask to ' _0xffffffff_ '.
 
 (_Default_: **0xff**).
-
-### **qos_stab_mtu**
-Max packet size creating size table for.
-
-(_Default_: **2047**).
-
-### **qos_stab_mpu**
-Min packet size used.
-
-(_Default_: **0**).
-
-### **qos_stab_tsize**
-Table size.
-
-(_Default_: **512**).
 
 ### **qos_limit**
 Global queue size hard limit.
@@ -359,10 +380,63 @@ Ingress minimum queue delay target.
 (_Default_: **void**).
 
 ### **qos_codel_target**
-Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from
-dw bandwidth and it is recalculated.
+Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated.
 
 (_Default_: **5ms**).
+
+### **qos_eshaper_burst_dur**
+Setup the egress shaper burst duration (`us`) to leap over CPU interrupts when the CPU is severly loaded. Setting this value to _0_, in conjunction with _htb_ shaper, allows default burst of the ATM/AAL5 expanded mtu packet with overhead.
+
+(_Default_: **1000**).
+
+### **qos_ishaper_burst_dur**
+Setup the ingress shaper burst duration (`us`) to leap over CPU interrupts when the CPU is severly loaded. Setting this value to _0_, in conjunction with _htb_ shaper, allows default burst of the ATM/AAL5 expanded mtu packet with overhead.
+
+(_Default_: **1000**).
+
+### **qos_eshaper_quantum_dur**
+Setup the egress shaper quantum duration (`us`).
+This checks how many bytes _htb_ tries to deque from the current tier before switching to the next to lower CPU cost. In first approximation this value should be `<= qos_eshaper_burst_dur`.
+
+(_Default_: **1000**).
+
+### **qos_ishaper_quantum_dur**
+Setup the ingress shaper quantum duration (`us`).
+This checks how many bytes _htb_ tries to deque from the current tier before switching to the next to lower CPU cost. In first approximation this value should be `<= qos_ishaper_burst_dur`.
+
+(_Default_: **1000**).
+
+### **qos_edisc_opts**
+Other defined egress qdisc options.
+
+(_Default_: **void**).
+
+### **qos_idisc_opts**
+Other defined ingress qdisc options.
+
+(_Default_: **void**).
+
+### **qos_zero_dscp_egress**
+Legacy option to mantain retrocompatibility with old configs.
+
+_Options available_
+
+' _1_ ': squashing differentiated services code points (DSCP) on egress.
+
+' _0_ ': keeping differentiated services code points (DSCP) on egress. 
+
+(_Default_: **1**).
+
+### **qos_zero_dscp_ingress**
+Legacy option to mantain retrocompatibility with old configs.
+
+_Options available_
+
+' _1_ ': squashing differentiated services code points (DSCP) from ingress
+
+' _0_ ': keeping differentiated services code points (DSCP) from ingress.
+
+(_Default_: **1**).
 
 ### **qos_etarget_burst_dur**
 Setup the egress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
@@ -376,33 +450,18 @@ Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ de
 
 (_Default_: **1**).
 
-### **qos_zero_dscp_egress**
+### **qos_htb_quantum_function**
+Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
+
 _Options available_
 
-' _1_ ': squashing differentiated services code points (DSCP) on egress.
+' _linear_ ': function is a continuous straight line.
 
-' _0_ ': keeping differentiated services code points (DSCP) on egress. 
+' _step_ ': function is linear step by step only.
 
-(_Default_: **1**).
+In case of other option a value of _1500_ will be used as fallback.
 
-### **qos_zero_dscp_ingress**
-_Options available_
-
-' _1_ ': squashing differentiated services code points (DSCP) from ingress
-
-' _0_ ': keeping differentiated services code points (DSCP) from ingress.
-
-(_Default_: **1**).
-
-### **qos_edisc_opts**
-Other defined egress qdisc options.
-
-(_Default_: **void**).
-
-### **qos_idisc_opts**
-Other defined ingress qdisc options.
-
-(_Default_: **void**).
+(_Default_: **linear**).
 
 ## **How to setup**
 All settings can be setup at once with:
