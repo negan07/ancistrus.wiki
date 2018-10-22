@@ -224,7 +224,7 @@ _Options available_
 
 ' _htb_ ': is the recommended for most usage.
 
-' _hfsc_ ': best combined with ' _sfq_ ' qdisc, but unavailable with ' _fq_codel_ ' qdisc due possible incompatibilities.
+' _hfsc_ ': best combined with _sfq_ qdisc, but unavailable with _fq_codel_ qdisc due possible incompatibilities.
 
 ' _tbf_ ': one of the simplest algos. This shaper is classless (no _DSCP_ settings available).
 
@@ -243,7 +243,7 @@ For _htb_, _hfsc_ shapers:
 
 ' _diffserv3_ ': priority scheme is supported.
 
-For _tbf_ shaper value can be only: ' _shaper_ ' (setting will be adjusted automatically at runtime).
+For _tbf_ shaper value can only be: _shaper_ (setting will be adjusted automatically at runtime).
 
 To obtain _DSCP egress_ availability a classfull method ( _classfull_, _diffserv3_ ) must be selected.
 
