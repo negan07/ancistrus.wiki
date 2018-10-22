@@ -293,7 +293,7 @@ _Options available_
 ### **qos_eecn**
 Egress Explicit Congestion Notification.
 
-It's recommended to set ' ECN ' on high uplink rates (_VDSL_ connections) and ' NOECN ' on low uplink rates (_ADSL_ connections). Note that this option is not available in conjunction with classless shapers (_sfq_).
+It's recommended to set _ECN_ on high uplink rates (_VDSL_ connections) and _NOECN_ on low uplink rates (_ADSL_ connections). Note that this option is not available in conjunction with classless shapers (_sfq_).
 
 _Options available_
 
@@ -306,7 +306,7 @@ _Options available_
 ### **qos_iecn**
 Ingress Explicit Congestion Notification.
 
-It's recommended to set ' ECN ' to notify congestions to local hosts before starting to drop packets. Note that this option is not available in conjunction with classless shapers (_sfq_).
+It's recommended to set _ECN_ to notify congestions to local hosts before starting to drop packets. Note that this option is not available in conjunction with classless shapers (_sfq_).
 
 _Options available_
 
