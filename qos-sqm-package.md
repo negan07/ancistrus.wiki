@@ -321,7 +321,7 @@ Use a **personal qos script** instead of builtin. Scripts must have `.sqm` exten
 
 Scripts must be located at: `/usr/sbin/scripts` location.
 
-Note that old legacy scripts: ' _simple.qos_ ', ' _simplest.qos_ ', ' _simplest_tbf.qos_ ' are embedded now.
+Note that old legacy scripts: _simple.qos_, _simplest.qos_, _simplest_tbf.qos_ are embedded now.
 
 **GUI**: select the personal qos script and press `Install` . 
 
@@ -340,7 +340,7 @@ Link layer adjustment method.
 
 _Options available_
 
-' _htb_private_ ' : htb fixed table size of 256.
+' _htb_private_ ' : htb fixed table size of **256**.
 
 ' _tc_stab_ ': generic size table manipulations.
 
@@ -351,12 +351,12 @@ _Options available_
 
 ' _1_ ': limit the number of flows.
 
-' _0_ ': the default of 1024 will be used for all Xfq_codel qdiscs.
+' _0_ ': the default of **1024** will be used for _fq_codel_ qdiscs.
 
 (_Default_: **0**).
 
 ### **qos_ipt_mask**
-Iptables mask. To disable: set mask to ' _0xffffffff_ '.
+Iptables mask. To disable: set mask to _0xffffffff_ .
 
 (_Default_: **0xff**).
 
@@ -386,7 +386,7 @@ Ingress minimum queue delay target.
 (_Default_: **void**).
 
 ### **qos_codel_target**
-Used in conjunction with _fq_codel_ disc only: target of ' _5ms_ ' is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated.
+Used in conjunction with _fq_codel_ disc only: target of _5ms_ is good for fast links, in the worst cases it depends from dw bandwidth and it is recalculated.
 
 (_Default_: **5ms**).
 
