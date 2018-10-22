@@ -151,13 +151,13 @@ Per-packet size overhead: can be negative. Range possibile is `[ -1500 - 1500 ]`
 
 This setting may depend from the **wan connection** type and from the **ISP**.
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_overhead) setting value, the web gui fills the typical related overhead value. This value can be modified if needed.
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related overhead value. This value can be modified if needed.
 
 _Typical values_
 
 ' VDSL ' connections: it starts from **22** bytes + **4** bytes for every vlan tag + **8** bytes for pppoe connection.
 
-' ADSL ' connections: typically **44** bytes overall; better tuning may be done with [ATM overhead detector](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
+' ADSL ' connections: typically **44** bytes overall; better tuning may be done with [**ATM overhead detector**](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
 
 ' Other ' connections: value is strictly **ISP dependent**.
 
