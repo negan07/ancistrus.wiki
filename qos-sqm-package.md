@@ -151,7 +151,7 @@ Per-packet size overhead: can be negative. Range possibile is `[ -1500 - 1500 ]`
 
 This setting may depend from the **wan connection** type and from the **ISP**.
 
-**GUI**: when selecting the appropriate **Link Layer**, the web gui fills the typical related **LL** value: this value can be modified if needed.
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_overhead) setting value, the web gui fills the typical related overhead value. This value can be modified if needed.
 
 _Typical values_
 
