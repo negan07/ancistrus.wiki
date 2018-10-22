@@ -96,7 +96,7 @@ _Options available_
 (_Default_: **0**).
 
 ### **qos_uplink_rate**
-Real **Uplink Bandwidth** (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package 'betterspeedtest.sh (Speed Test)' script. It is the most important parameter: bad setting may bring to qos failure. Setup to ' 0 ' to disable qos uplink capability.
+Real **Uplink Bandwidth** (no bearer, no max): it can be discovered with 'speedtest' or with **[network-test](https://github.com/negan07/ancistrus/wiki/Network-test-package)** package `betterspeedtest.sh` (Speed Test) script. It is the most important parameter: bad setting may bring to qos failure. Setup to ' 0 ' to disable qos uplink capability.
 
 (_Default_: **512**).
 
