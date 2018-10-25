@@ -166,7 +166,7 @@ _Typical values_
 ### **qos_stab_mtu**
 Max packet size creating size table for (bytes).
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Size Table MTU value. This value can be modified if needed.
+**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Size Table MTU value. This value can be modified if needed in particular in case of wan mtu >> 1500.
 
 _Typical values_
 
@@ -237,11 +237,11 @@ _Options available_
 
 For _htb_, _hfsc_ shapers:
 
-' _shaper_ ': acting as a shaper (only).
+' _shaper_ ': acting as a **shaper (only)**.
 
-' _classful_ ': use of priority tiers.
+' _classful_ ': use of **classful** priority tiers.
 
-' _diffserv3_ ': priority scheme is supported.
+' _diffserv3_ ': **diffserv** priority scheme is supported.
 
 For _tbf_ shaper value can only be: _shaper_ (setting will be adjusted automatically at runtime).
 
@@ -256,11 +256,11 @@ _Options available_
 
 For _htb_, _hfsc_ shapers:
 
-' _shaper_ ': acting as a shaper (only).
+' _shaper_ ': acting as a **shaper (only)**.
 
-' _classful_ ': use of priority tiers.
+' _classful_ ': use of **classful** priority tiers.
 
-' _diffserv3_ ': priority scheme is supported.
+' _diffserv3_ ': **diffserv** priority scheme is supported.
 
 For _tbf_ shaper value can only be: _shaper_ (setting will be adjusted automatically at runtime).
 
@@ -297,9 +297,9 @@ It's recommended to set _ECN_ on high uplink rates (_VDSL_ connections) and _NOE
 
 _Options available_
 
-' _ECN_ ': egress ECN on.
+' _ECN_ ': egress **ECN on**.
 
-' _NOECN_ ': egress ECN off.
+' _NOECN_ ': egress **ECN off**.
 
 (_Default_: **NOECN**).
 
@@ -310,9 +310,9 @@ It's recommended to set _ECN_ to notify congestions to local hosts before starti
 
 _Options available_
 
-' _ECN_ ': ingress ECN on.
+' _ECN_ ': ingress **ECN on**.
 
-' _NOECN_ ': ingress ECN off.
+' _NOECN_ ': ingress **ECN off**.
 
 (_Default_: **ECN**).
 
