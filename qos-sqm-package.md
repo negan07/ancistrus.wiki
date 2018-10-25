@@ -16,6 +16,8 @@ KO modules included: `sch_fq_codel, sch_hfsc, act_ipt, cls_flow`
 
 [**Usage**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#usage)
 
+[**Setup with Web GUI**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#setup-with-web-gui)
+
 # **General Infos**
 This package is a fork of **sqm-scripts** **CeroWrt** project, created to minimize **buffer-bloat** and other stuffs.
 
@@ -80,6 +82,24 @@ To debug the scripts, in addition with previous there are this 2 last options ( 
 **debug**: during scripts execution it creates a debug temporary file `/tmp/qosdebug.log` for debug purpose usage.
 
 **verbose**: _used only in addition with debug parameter_  it shows pedantic messages during scripts execution. 
+
+## **Setup with web GUI**
+A selection of the main settings is available on the web gui at the path: `Ancistrus -> Networking -> QOS-SQM`
+
+Each setting redirects here on the related paragraph.
+
+### **Buttons**
+Press `Cancel` to discard changes.
+
+Press `Reset` to stop & reset qos-sqm to default.
+
+Press `Details` to show qos-sqm details.
+
+Press `Stats` to show qos-sqm statistics.
+
+Press `Apply` to save settings & apply changes.
+
+**N.B.**: the class settings and services present in the original web gui page won't affect **qos-sqm**: it doesn't need to use the NG original classification method because it uses a more reliable **DSCP** filtering classification method.
 
 # **Settings**
 There are many settings, but the main are generally the most important to know and to be modified for best usage.
@@ -444,31 +464,6 @@ _Options available_
 
 (_Default_: **1**).
 
-### **qos_etarget_burst_dur**
-Setup the egress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
-Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
-
-(_Default_: **1**).
-
-### **qos_itarget_burst_dur**
-Setup the ingress target burst duration (ms) to leap over CPU interrupts when the CPU is severly loaded.
-Setting this value to ' _0_ ', in conjunction with _htb_ shaper, allows _htb_ default burst of 2 x mtu.
-
-(_Default_: **1**).
-
-### **qos_htb_quantum_function**
-Used only in conjunction with _htb_ shaper: scale quantum with bandwidth to lower computation cost.
-
-_Options available_
-
-' _linear_ ': function is a continuous straight line.
-
-' _step_ ': function is linear step by step only.
-
-In case of other option a value of _1500_ will be used as fallback.
-
-(_Default_: **linear**).
-
 ## **How to setup**
 All settings can be setup at once with:
 
@@ -523,21 +518,3 @@ or singularly with:
 ...
 
 `anc nvram get VARN` .
-
-## **Setup with web GUI**
-A selection of the main settings is available on the web gui at the path: `Ancistrus -> Networking -> QOS-SQM`
-
-Each setting redirects here on the related paragraph.
-
-### **Buttons**
-Press `Cancel` to discard changes.
-
-Press `Reset` to stop & reset qos-sqm to default.
-
-Press `Details` to show qos-sqm details.
-
-Press `Stats` to show qos-sqm statistics.
-
-Press `Apply` to save settings & apply changes.
-
-**N.B.**: the class settings and services present in the original web gui page won't affect **qos-sqm**: it doesn't need to use the NG original classification method because it uses a more reliable **DSCP** filtering classification method.
