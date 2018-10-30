@@ -11,15 +11,9 @@ Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwd
 ## **Nvram variables:**
 `minisnmpd_enable = 0|1 (0)`
 
-`minisnmpd_port (161)`
-
-`minisnmpd_prot = udp|tcp (udp)`
-
 `minisnmpd_remote_enable = 0|1 (0)`
 
 `minisnmpd_remote_port = 1-65534 (161)`
-
-`minisnmpd_remote_prot = udp|tcp (udp)`
 
 `minisnmpd_description (router)`
 
@@ -54,19 +48,46 @@ To Disable service type:
 
 `rc snmp stop`
 
-## **Connection Protocol**
-Select connection protocol typing:
+## **Protocol Version**
+To enable ipv6 protocol version (disabling ipv4) type:
 
-`nvram set minisnmpd_prot=<udp|tcp>`
+`nvram set minisnmpd_ip6=1`
 
 Then restart daemon typing:
 
 `rc snmp start`
 
-## **Connection Port**
-Select connection port typing:
+Note that ipv6 protocol option cannot be available if ipv6 protocol is globally disabled.
 
-`nvram set minisnmpd_port=<1 - 65534>`
+To disable ipv6 protocol version (enabling ipv4) type:
+
+`nvram set minisnmpd_ip6=0`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+## **Authentication**
+To Enable authentication type:
+
+`nvram set minisnmpd_auth=1`
+
+Then restart daemon typing:
+
+`rc snmp start`
+
+To Disable authentication type:
+
+`nvram set minisnmpd_auth=0`
+
+`rc snmp start`
+
+## **MIB Poll Timeout**
+Timeout for MIB updates.
+
+Setup the MIB poll timeout typing:
+
+`nvram set minisnmpd_timeout=<1 - 999>`
 
 Then restart daemon typing:
 
