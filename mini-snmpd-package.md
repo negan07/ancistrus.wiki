@@ -15,6 +15,12 @@ Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwd
 
 `minisnmpd_remote_port = 1-65534 (161)`
 
+`minisnmpd_ip6 = 0|1 (0)`
+
+`minisnmpd_auth = 0|1 (1)`
+
+`minisnmpd_timeout = 1-999 (1)`
+
 `minisnmpd_description (router)`
 
 `minisnmpd_vendor (.1.3.6.1.4.1)`
