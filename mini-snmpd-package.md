@@ -39,6 +39,8 @@ Windows: `net-snmp` .
 ## **Docs:**
 [**MINI-SNMPD**](http://troglobit.com/projects/mini-snmpd/)
 
+[**Playing with SNMP**](http://troglobit.com/howto/snmp/)
+
 ## **mini snmpd**
 To Enable service type:
 
