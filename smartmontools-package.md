@@ -58,6 +58,8 @@ Change all the devices standby timeout in minutes typing:
 
 Note that not all the usb devices can be parked down in sleep mode.
 
+To put storage devices into _always on_ mode, set timeout value to _0_ .
+
 ### **smartd.conf**
 The config file includes many settings: for a further knowledge read the [**man page tutorial**](https://linux.die.net/man/5/smartd.conf) .
 
