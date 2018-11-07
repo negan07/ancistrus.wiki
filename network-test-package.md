@@ -23,7 +23,7 @@ This script consolidates functionality of the original CeroWrt scripts **betters
 
 **betterspeedtest.sh** (sequential download/upload **Speed Test**)
 
-**Netperfrunner.sh** (concurrent download/upload **Stress Test**)
+**netperfrunner.sh** (concurrent download/upload **Stress Test**)
 
 with the internal usage of included [**Netperf**](https://hewlettpackard.github.io/netperf/) package.
 
