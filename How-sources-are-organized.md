@@ -59,8 +59,6 @@ Each script has its own built documentation inside.
 
 **opkg-utils-x.x.x** - Dir containing packet building scripts & tools.
 
-**rcS.anc** - Auxiliary startup boot script.
-
 **receive** - Prepare debug environment on running router.
 
 **leds.sh** - Led board treatment script & guideline.
