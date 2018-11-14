@@ -8,9 +8,11 @@ Add the related variables in this way:
 
 `VER_$(NEWAPP_NAME)	:= x.x.x`
 
-`NEWAPP		:= $(APP_NAME)-$(VER_$(NEWAPP_NAME))`
+`NEWAPP		:= $(NEWAPP_NAME)-$(VER_$(NEWAPP_NAME))`
 
 `NAME_$(NEWAPP)	:= $(NEWAPP_NAME)$(DBG)`
+
+`SUBVER_$(NEWAPP)			:= `
 
 `VER_$(NEWAPP)		:= $(VER_$(NEWAPP_NAME))`
 
@@ -22,7 +24,7 @@ Add the related variables in this way:
 
 `LIC_$(NEWAPP)		:= GPLv2`
 
-`SEC_$(NEWAPP)		:= builtin`
+`SEC_$(NEWAPP)		:= builtin|builtinlib|thirdpartylib|thirdparty`
 
 `PRIO_$(NEWAPP)	:= standard`
 
@@ -34,7 +36,8 @@ Add the related variables in this way:
 
 `TARLIST			+= $(NEWAPP)`
 
-change NEWAPP with app name and on VER_$(APP_NAME) x.x.x with the app version: 
+change NEWAPP with app name and on VER_$(APP_NAME) x.x.x with the app version and SUBVER_$(NEWAPP) with an optional sub version if needed:
+ 
 follow the opkg documentation for naming and versioning.
 
 SEC_$(NEWAPP) must have builtin|builtinlib|thirdpartylib|thirdparty depending;
