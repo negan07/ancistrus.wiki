@@ -15,7 +15,6 @@ to compile tools and apps locally on host PC machine generally for safer/quicker
 ### BUILD: 
 to distinguish between .ipk packages creation and simple install: generally it is already invoked by main Makefile when needed.
 
-
 # diffs
 Includes patch applied before compiling.
 
@@ -42,7 +41,6 @@ Patch dirs:
 **uclibc** - Uclibc libs fixes, tunings, adaptations.
 
 **work** - Work-thirdparty dir fixes, tunings, ...: it contains subdirs.
-
 
 # scripts
 The scripts used.
@@ -73,21 +71,16 @@ Each script has its own built documentation inside.
 
 **tchainprepare.sh** - Toolchain crosstools extract & patch modifications.
 
-
 # work
 The workjob dir contaning the apps.
-
 
 ## work/dirs.mak
 Includes app vars information and apps subdirs var list: a sort of rudimental `Config.in` for `make menuconfig` .
 Here apps can be included or excluded from compiling.
 See the related document: [include a new app to make work recipe](https://github.com/negan07/ancistrus/wiki/Include-a-new-app-to-make-work-recipe) for more informations. 
 
-
 ## work/env.mak
 Includes dirs used on package installation, arch-dependent flag used on preprocessing compiling and linking.
 
-
 ## work/Rules.mak
 Dynamically created at runtime by makefile: don't edit directly.
-
