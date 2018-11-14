@@ -12,29 +12,22 @@ Some links:
 
 [https://www.debian.org](https://www.debian.org)
 
-
 ## Build Sources
-
 _To finalize make successfully, root privilegs (sudo) must be available._
 
 `su`
 
-`apt-get install sudo`
+`sudo apt-get update && apt-get install sudo`
 
 `exit`
 
-
 Make sure git is installed too, otherwise type:
 
-`sudo apt-get update && sudo apt-get upgrade && sudo apt-get install git`
-
-
+`sudo apt-get update && sudo apt-get install git`
 
 Clone the git project with:
 
 `git clone https://github.com/negan07/ancistrus`
-
-
 
 In particular, typing: 
 
@@ -58,9 +51,7 @@ Type: `make help` to see the make options.
 
 Typing: `make` will begin all the building stage.
 
-
 ### During make processes, automake does the following:
-
 * Download Netgear firmware sources including toolchain;
 * Patch & compile the toolchain;
 * Patch & compile kernel & original netgear sources;
