@@ -60,4 +60,4 @@ Typing: `make` will begin all the building stage.
 * Build an opkg local bin app & use it to offline-install work thirdparty packages on target netgear sources;
 * Prepare & build the .img firmware with the included work thirdparty modifications.
 
-After ending compiling type `make ipk` to prepare, create and build .ipk packages & related index, ready to be uploaded onto a repository mirror.
+After compiling type `make ipk` to prepare, create and build .ipk packages & related index, ready to be uploaded onto a repository mirror.
