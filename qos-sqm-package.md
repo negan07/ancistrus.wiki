@@ -47,8 +47,6 @@ Some Docs:
 
 [https://wiki.linuxfoundation.org/networking/iproute2](https://wiki.linuxfoundation.org/networking/iproute2)
 
-[https://lede-project.org/docs/howto/sqm?s[]=qos](https://lede-project.org/docs/howto/sqm?s[]=qos)
-
 [https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/](https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/)
 
 # **Usage**
