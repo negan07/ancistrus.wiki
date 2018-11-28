@@ -237,7 +237,7 @@ _Typical values_
 
 ' _ptm_ ' Link Layer: value must be `> 0` (**64** is recommended).
 
-' _ethernet_ ' Link Layer: value must be `> 0` (**64** is recommended for `link ethernet` and **84 **for `cable ethernet`).
+' _ethernet_ ' Link Layer: value must be `> 0` (**64** is recommended for `link ethernet` and **84** for `cable ethernet`).
 
 ' _atm_ ' Link Layer: generally **not required** (**0**) with exceptions depending from ISP.
 
