@@ -156,39 +156,58 @@ Link layer adaptation: wan connection proper overheads calculation.
 
 _Options available_
 
-' _ethernet_ ': **VDSL** connections.
+' _ptm_ ': **VDSL** connections.
+
+' _ethernet_ ': True **Ethernet** connections (**Link**, **Cable**).
 
 ' _atm_ ': **ADSL** connections.
 
-' _none_ ': **FTTH fiber**, direct **LAN**, **Cable** or **other** connections.
+' _none_ ': **FTTH fiber**, direct **LAN**, or **Other** connections.
 
 (_Default_: **none**).
 
+### **qos_framecompprof**
+Frame compensation profile settings.
+
+This setting is related to web **GUI** configuration panel only.
+
+**GUI**: at first usage or after pressing `reset` button, according to [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) above setting, the web gui should set the first profile available for the related Link Layer.
+
+Choose the **wan connection type** related profile for the next link layer related settings: `qos_overhead`, `qos_stab_mtu`, `qos_stab_tsize`, `qos_stab_mpu` .
+
+Note that the available profiles are strictly related to the [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) adaptation value.
+
+If the frame compensation profile is unknown or the related link layer settings are different due to ISP tunings & adaptations, select: `personal` (`own`) and setup the next link layer related settings manually.
+
+(_Default_: **own**=' _personal_ ').
+
 ### **qos_overhead**
-Per-packet size overhead: can be negative. Range possibile is `[ -1500 - 1500 ]`.
+Per-packet size overhead: can be negative and ISP dependent. Range possibile is `[ -64 - 256 ]`.
 
 This setting may depend from the **wan connection** type and from the **ISP**.
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Per-Packet Overhead value. This value can be modified if needed.
+**GUI**: when selecting the appropriate [**Frame Compensation Profile**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_framecompprof), the web gui fills the related Per-Packet Overhead value. This value can be modified if needed and the Frame Compensation Profile will be switched to `Personal`.
 
 _Typical values_
 
-' _VDSL_ ' connections: it starts from **22** bytes + **4** bytes for every vlan tag + **8** bytes for pppoe connection.
+' _ptm_ ' Link Layer: **30** bytes on `pppoe-ptm`, **22** bytes on `bridged-ptm` .
 
-' _ADSL_ ' connections: typically **44** bytes overall; better tuning may be done with [**ATM overhead detector**](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
+' _ethernet_ ' Link Layer: **38** bytes on `ethernet link`, **18** on `cable link`.
 
-' _Other_ ' connections: value is strictly **ISP dependent**.
+' _atm_ ' Link Layer: values may vary depending on wan atm connection type; better tuning may be done with [**ATM overhead detector**](https://raw.githubusercontent.com/moeller0/ATM_overhead_detector/master/ping_collector.sh) script.
+
+' _none_ ' Link Layer: this setting is **not active**.
 
 (_Default_: **0**).
 
 ### **qos_stab_mtu**
 Max packet size creating size table for (bytes).
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Size Table MTU value. This value can be modified if needed in particular in case of wan mtu >> 1500.
+**GUI**: when selecting the appropriate [**Frame Compensation Profile**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_framecompprof), the web gui fills the related Size Table MTU value. This value can be modified if needed in particular in case of wan mtu >> 1500 and the Frame Compensation Profile will be switched to `Personal`.
 
 _Typical values_
 
-' _ethernet_ ' and  ' _atm_ ' Link Layers: value must be `>= ( wan_mtu + qos_overhead )`. 
+' _ptm_ ', ' _ethernet_ ' and  ' _atm_ ' Link Layers: value must be `>= ( wan_mtu + qos_overhead )`. 
 
 ' _none_ ' Link Layer: this setting is **not active**.
 
@@ -197,11 +216,11 @@ _Typical values_
 ### **qos_stab_tsize**
 Number of entries in size/rates table (slots).
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Required Table Size value. This value can be modified if needed.
+**GUI**: when selecting the appropriate [**Frame Compensation Profile**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_framecompprof), the web gui fills the related Required Table Size value. This value can be modified if needed and the Frame Compensation Profile will be switched to `Personal`.
 
 _Typical values_
 
-' _ethernet_ ' Link Layer: the **default value** can be used.
+' _ptm_ ' and ' _ethernet_ ' Link Layers: the **default value** can be used.
 
 ' _atm_ ' Link Layer: value is `(qos_stab_mtu + 1) / 16` (typically **128**) .
 
@@ -210,15 +229,17 @@ _Typical values_
 (_Default_: **512**).
 
 ### **qos_stab_mpu**
-Min packet size used (bytes).
+Min packet size used (bytes). Range possibile is `[ 0 - 256 ]`.
 
-**GUI**: when selecting the appropriate [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) setting value, the web gui fills the typical related Size Table MPU value. This value can be modified if needed.
+**GUI**: when selecting the appropriate [**Frame Compensation Profile**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_framecompprof), the web gui fills the related Size Table MPU value. This value can be modified if needed and the Frame Compensation Profile will be switched to `Personal`.
 
 _Typical values_
 
-' _ethernet_ ' Link Layer: value must be `> 0` (typically **64** is recommended).
+' _ptm_ ' Link Layer: value must be `> 0` (**64** is recommended).
 
-' _atm_ ' Link Layer: generally **not required** with exceptions depending from ISP (failsafe value could be **32**).
+' _ethernet_ ' Link Layer: value must be `> 0` (**64** is recommended for `link ethernet` and **84 **for `cable ethernet`).
+
+' _atm_ ' Link Layer: generally **not required** (**0**) with exceptions depending from ISP.
 
 ' _none_ ' Link Layer: this setting is **not active**.
 
