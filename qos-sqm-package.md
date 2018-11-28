@@ -173,7 +173,7 @@ This setting is related to web **GUI** configuration panel only.
 
 **GUI**: at first usage or after pressing `reset` button, according to [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) above setting, the web gui should set the first profile available for the related Link Layer.
 
-Choose the **wan connection type** related profile for the next link layer related settings: `qos_overhead`, `qos_stab_mtu`, `qos_stab_tsize`, `qos_stab_mpu` .
+Choose the **wan connection** type related profile for the next link layer related settings: `qos_overhead`, `qos_stab_mtu`, `qos_stab_tsize`, `qos_stab_mpu` .
 
 Note that the available profiles are strictly related to the [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) adaptation value.
 
