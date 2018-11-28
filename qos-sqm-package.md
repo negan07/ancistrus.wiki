@@ -177,9 +177,9 @@ Choose the **wan connection** type related profile for the next link layer relat
 
 Note that the available profiles are strictly related to the [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) adaptation value.
 
-If the frame compensation profile is unknown or the related link layer settings are different due to ISP tunings & adaptations, select: `personal` (`own`) and setup the next link layer related settings manually.
+If the frame compensation profile is unknown or the related link layer settings are different due to ISP tunings & adaptations, select: `Personal` (`own`) and setup the next link layer related settings manually.
 
-(_Default_: **own**=' _personal_ ').
+(_Default_: **own**=' _Personal_ ').
 
 ### **qos_overhead**
 Per-packet size overhead: can be negative and ISP dependent. Range possibile is `[ -64 - 256 ]`.
