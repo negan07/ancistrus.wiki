@@ -152,7 +152,7 @@ _Options available_
 ### **qos_llayer**
 Link layer adaptation: wan connection proper overheads calculation.
 
-**GUI**: at first usage or after pressing `reset` button, the web gui should recognize and set this configuration properly.
+**GUI**: at first usage or after pressing `Reset` button, the web gui should recognize and set this configuration properly.
 
 _Options available_
 
@@ -171,7 +171,7 @@ Frame compensation profile settings.
 
 This setting is related to web **GUI** configuration panel only.
 
-**GUI**: at first usage or after pressing `reset` button, according to [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) above setting, the web gui should set the first profile available for the related Link Layer.
+**GUI**: at first usage or after pressing `Reset` button, according to [**Link Layer**](https://github.com/negan07/ancistrus/wiki/qos-sqm-package#qos_llayer) above setting, the web gui should set the first profile available for the related Link Layer.
 
 Choose the **wan connection** type related profile for the next link layer related settings: `qos_overhead`, `qos_stab_mtu`, `qos_stab_tsize`, `qos_stab_mpu` .
 
