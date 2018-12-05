@@ -28,7 +28,7 @@ Some **libarchive** Docs
 [http://www.libarchive.org/](http://www.libarchive.org/)
 
 ## Zlib
-This shared lib is needed to let the utility work with **.gz** compression format. 
+This shared lib is needed to work with **.gz** compression format. 
 
 Some Zlib Docs
 
