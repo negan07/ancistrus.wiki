@@ -89,7 +89,7 @@ Connect to the router loginless typing:
 `ssh root@D7000`
 
 ### **Automate with windows host machines**
-install [**Putty**](https://www.putty.org/) then follow [**this**](https://www.putty.org/) tutorial.
+install [**Putty**](https://www.putty.org/) then follow [**this**](https://cs.uwaterloo.ca/cscf/howto/ssh/public_key/#putty) tutorial.
 
 ### **Automate with IOS machines**
 Mobile devices: for `termius` not needed because login infos can be stored anyway follow [**this**](http://support.termius.com/knowledgebase/articles/1808836--getting-started-private-keys-import-via-itunes) tutorial.
