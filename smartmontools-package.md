@@ -23,7 +23,7 @@ Usage: `rc_smontools < start restart startforced restartforced stop updatedb > (
 ## **Hdd storage reliability & Health Test**
 With this package it's possibile to test the hdd storage devices connected through the 2 router's usb 3.0 ports.
 
-As default, the devices are named `/dev/sda` or `/dev/sdb` as well.
+As default, the devices are named `/dev/sd[a-h]` .
 
 ### **Smartd**
 If enabled it is run post `rc usb_service` execution.
@@ -69,7 +69,7 @@ To make modifications, `vi /usr/etc/smartd.conf` then save it and reload ssh wit
 
 **GUI Click: _Modify S.M.A.R.T. Daemon Configuration_ , edit text then Click: _Save_ then Click: _Apply_** .
 
-The config file won't be mantained after package removal/upgrade and after firmware upgrade too.
+The config file won't be saved after package removal/upgrade and after firmware upgrade too.
 
 ### **Update Devices Database**
 Devices database is located & stored in `/usr/etc/drivedb.h` .
@@ -83,24 +83,28 @@ Man page:
 [https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in](https://www.smartmontools.org/browser/trunk/smartmontools/smartctl.8.in)
 
 ### **Select Device**
-**GUI: select the Device to Analize (`/dev/sda` or `/dev/sdb`).**
+**GUI: select the Device to Analize (`/dev/sd[a-h]`).**
 
-Note that the device assignement can be swapped after reboot or after usb service reconfig.
+Note that the device letter assignement can be changed after reboot or after usb service reconfig.
 
 ### **Show Device Infos**
-List of some common info commands. Note: commands used for `/dev/sda` device can be used for `/dev/sdb` too.
+List of some common info commands.
 
 `smartctl -?` - help usage.
 
-`smartctl -a /dev/sda` - show S.M.A.R.T. data.
+`smartctl -a /dev/sd[a-h]` - show S.M.A.R.T. data.
 
-`smartctl -H /dev/sda` - Health Status.
+`smartctl -x /dev/sd[a-h]` - show device data.
 
-`smartctl -g aam /dev/sda` - AAM Status
+`smartctl -i /dev/sd[a-h]` - show device ID info.
 
-`smartctl -g apm /dev/sda` - APM Status
+`smartctl -H /dev/sd[a-h]` - health status.
 
-**GUI: Select the info (S.M.A.R.T. data, Health Status, Acoustic & Power management status) then Click _Show Info_ .**
+`smartctl -g aam /dev/sd[a-h]` - AAM status.
+
+`smartctl -g apm /dev/sd[a-h]` - APM status.
+
+**GUI: Select device to test then select an option then Click _Show Info_ .**
 
 ### **AAM Status**
 **Automatic Acoustic Management**: reduce the noise emission (and performance) of a mass storage device.
@@ -119,7 +123,7 @@ In general:
 
 To change the AAM value type:
 
-`smartctl /dev/sda -s aam,<off|1-254>`
+`smartctl /dev/sd[a-h] -s aam,<off|1-254>`
 
 **GUI: Enter the value then Click _Apply_**
 
@@ -144,7 +148,7 @@ In general:
 
 To change the APM value type:
 
-`smartctl /dev/sda -s apm,<off|1-254>`
+`smartctl /dev/sd[a-h] -s apm,<off|1-254>`
 
 **GUI: Enter the value then Click _Apply_**
 
@@ -153,21 +157,21 @@ Note that not all the storage devices support this option and the value can be c
 ### **Device Test**
 Make a device test with following commands:
 
-`smartctl --test=short /dev/sda` - short data test.
+`smartctl --test=short /dev/sd[a-h]` - short data test.
 
 or
 
-`smartctl --test=long /dev/sda` - long data test.
+`smartctl --test=long /dev/sd[a-h]` - long data test.
 
 Test will be executed in background mode.
 
 Then type:
 
-`smartctl -l selftest /dev/sda` - to show test progresses and results.
+`smartctl -l selftest /dev/sd[a-h]` - to show test progresses and results.
 
 Type:
 
-`smartctl -X` /dev/sda - to abort current test.
+`smartctl -X` /dev/sd[a-h] - to abort current test.
 
 **GUI**
 
