@@ -21,7 +21,7 @@ Usage: `rc_smontools < start restart startforced restartforced stop updatedb > (
 [https://www.smartmontools.org/](https://www.smartmontools.org/)
 
 ## **Hdd storage reliability & Health Test**
-With this package it's possibile to test the hdd storage devices connected through the 2 router's usb 3.0 ports.
+With this package it's possible to test the hdd storage devices connected through the 2 router's usb 3.0 ports.
 
 As default, the devices are named `/dev/sd[a-h]` .
 
