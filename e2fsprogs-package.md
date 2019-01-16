@@ -2,7 +2,7 @@
 
 Dependencies: `none`
 
-Binaries included: `e2fsck`
+Binaries included: `e2fsck, blkid`
 
 Config files: `/usr/etc/e2fsck.conf`
 
