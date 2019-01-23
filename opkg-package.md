@@ -38,7 +38,7 @@ Some Zlib Docs
 ### **Upgrade / Install a Package**
 Install a package.
 
-**GUI**: here's the list of the available packages. Select the package to install and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
+**GUI**: here's the list of the available packages with related description and byte size. Select the package to install and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
 **Console**: to install a package type:
 
@@ -49,7 +49,7 @@ Install a package.
 ### **Force Reinstall a Package**
 Install a new package or reinstall if already present: used to refresh a package in case of troubles or broken installations.
 
-**GUI**: here's the list of all the available packages. Select the package to install/refresh and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
+**GUI**: here's the list of all the available packages with related description and byte size. Select the package to force-reinstall and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
 **Console**: to force-reinstall a package type:
 
@@ -58,7 +58,7 @@ Install a new package or reinstall if already present: used to refresh a package
 `opkg install --force-reinstall <packagename>`
 
 ### **Remove a Package**
-Remove an installed package. Note that some packages like `iproute2` and `zlib` are essential for the router and can't be removed.
+Remove an installed package. Note that some packages like `openssl` `curl` and `zlib` are essential for the router and can't be removed.
 
 **GUI**: here's the list of the installed packages. Select the package to remove and click `Apply` . Then, press: `Refresh GUI` to refresh the GUI with the updated menu list.
 
