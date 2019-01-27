@@ -8,12 +8,11 @@ Config files: `/usr/etc/e2fsck.conf`
 
 GUI section: `Storage`
 
+Nvram variables: `none`
+
 Usage: `rc_e2fsck < start restart stop > < device_part >`
 
 `<device_part>` is the partition device to check (mandatory).
-
-## **Nvram variables:**
-`None`
 
 ## **Docs:** 
 [http://e2fsprogs.sourceforge.net](http://e2fsprogs.sourceforge.net)
