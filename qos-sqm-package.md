@@ -1,8 +1,8 @@
 `opkg update && opkg install qos-sqm`
 
-Dependencies: `ancistrus-core, iproute2`
+Dependencies: `ancistrus-core`
 
-Binaries included: `none`
+Binaries included: `ip, tc`
 
 GUI section: `Networking`
 
@@ -23,9 +23,7 @@ This package is a fork of **sqm-scripts** **CeroWrt** project, created to minimi
 
 Adapted for this router to minimize its **buffer-bloat** issue.
 
-It requires the installation of one of the latest version of **iproute2** ( with necessary patches) supporting **fq_codel** algorithm and other needed features.
-
-Installation of **iproute2** is automatic when installing **qos-sqm** because it is included into the package dependencies.
+It includes the installation of **iproute2** package ( with necessary patches) supporting **fq_codel** algorithm and other needed features.
 
 **It completely substitutes the builtin qos stuff** and supports both **ingress** and **egress** modes.
 
