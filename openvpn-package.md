@@ -47,7 +47,7 @@ To Disable service type:
 
 `rc openvpn stop`
 
-## **Advanced Configuration**
+## **Advanced Configurations**
 
 ### **TAP mode service Port**
 
