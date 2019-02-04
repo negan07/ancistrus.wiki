@@ -32,7 +32,7 @@ Usage: `rc openvpn < start restart stop >`
 ## **Docs:**
 [**OPENVPN ONLINE QUICK DOCS**](http://openvpn.net/index.php/open-source/documentation/howto.html#quick)
 
-## **openvpn**
+## **Openvpn**
 To Enable service type:
 
 `nvram set openvpn_enable=1`
@@ -46,3 +46,11 @@ To Disable service type:
 `nvram set openvpn_enable=0`
 
 `rc openvpn stop`
+
+## **Advanced Configuration**
+
+## **TAP mode service Port**
+
+## **TUN mode service Port**
+
+## **Access Type**
