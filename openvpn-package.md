@@ -4,6 +4,8 @@ Dependencies: `ancistrus-core`
 
 Binaries included: `openvpn`
 
+KO modules included: `tun.ko`
+
 GUI section: `Management`
 
 Usage: `rc openvpn < start restart stop >`
