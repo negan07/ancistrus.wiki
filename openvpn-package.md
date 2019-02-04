@@ -34,6 +34,18 @@ Usage: `rc openvpn < start restart stop >`
 ## **Docs:**
 [**OPENVPN ONLINE QUICK DOCS**](http://openvpn.net/index.php/open-source/documentation/howto.html#quick)
 
+## **Web GUI**
+The `openvpn.htm` web GUI page is an extension of the original `openvpn.html` adding some security and flexibility choice options.
+
+## **Web GUI Buttons**
+Press `Cancel` to discard changes.
+
+Press `Show Log` to show detailed openvpn service log.
+
+Press `Delete Log` to delete openvpn service log.
+
+Press `Apply` to save settings, restart service & apply changes.
+
 ## **Openvpn**
 To Enable service type:
 
