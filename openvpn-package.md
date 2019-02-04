@@ -49,8 +49,22 @@ To Disable service type:
 
 ## **Advanced Configuration**
 
-## **TAP mode service Port**
+### **TAP mode service Port**
 
-## **TUN mode service Port**
+### **TUN mode service Port**
 
-## **Access Type**
+### **Access Type**
+
+### **Cipher Algorithm**
+
+### **Digest Algorithm**
+
+### **Show Config files**
+
+### **Personal Server Options**
+
+### **Personal Server Options List**
+
+### **Personal Client Options**
+
+### **Personal Client Options List**
