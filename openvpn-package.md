@@ -117,16 +117,126 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
+**GUI**: select access type then press **Apply**
+
 ### **Cipher Algorithm**
+Here's possible to choose the encryption algorithm which is used for the data channel.
+
+The available ciphers list can be viewed typing:
+
+`openvpn --show-ciphers`
+
+Select the cipher algorithm typing: 
+
+`nvram set openvpn_cipher=<...>`
+
+Note that not all the ciphers are recommended for the better security: prefer those with at least 128 bit key and block.
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: select access cipher algorithm then press **Apply**
 
 ### **Digest Algorithm**
 
 ### **Show Config files**
+Here's it's possible to view all the config files for clients & server.
+
+**GUI**: select the config file to show then press **Show Config**
 
 ### **Personal Server Options**
+Here's possible to add some more personal server option in addition to those already setup.
+
+A list of the options available can be viewed with:
+
+`openvpn --help`
+
+The option created will be added to both server & server for smartphone.
+
+Note that no inserted option check is made: wrong or inappropriate options may cause service failure or security risks.
+
+Add one or more server options typing:
+
+`anc nvram add openvpn_server_opt "<option1 (value)>" "<option2 (value)>" "..." `
+
+`nvram commit`
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: to add a server option type a personal server option in the box then press **Add server opt**
 
 ### **Personal Server Options List**
+Here's possible to remove/clear the personal server options.
+
+Remove one or more personal server options typing:
+
+`anc nvram del openvpn_server_opt "<option1 (value)>" "<option2 (value)>" "..." `
+
+`nvram commit`
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: To remove a personal server option select a personal server option in the list below then press **Delete server opt**
+
+Clear the personal server options list typing:
+
+`nvram unset openvpn_server_opt`
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: To clear the personal server options list press **Clear server list**
 
 ### **Personal Client Options**
+Here's possible to add some more personal client option in addition to those already setup.
+
+A list of the options available can be viewed with:
+
+`openvpn --help`
+
+The option created will be added to all the client config files (windows, linux, smartphone).
+
+Note that no inserted option check is made: wrong or inappropriate options may cause service failure or security risks.
+
+Add one or more client options typing:
+
+`anc nvram add openvpn_client_opt "<option1 (value)>" "<option2 (value)>" "..." `
+
+`nvram commit`
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: to add a client option type a personal client option in the box then press **Add client opt**
 
 ### **Personal Client Options List**
+Here's possible to remove/clear the personal client options.
+
+Remove one or more personal client options typing:
+
+`anc nvram del openvpn_client_opt "<option1 (value)>" "<option2 (value)>" "..." `
+
+`nvram commit`
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: To remove a personal client option select a personal client option in the list below then press **Delete client opt**
+
+Clear the personal client options list typing:
+
+`nvram unset openvpn_client_opt`
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: To clear the personal client options list press **Clear client list**
