@@ -37,6 +37,8 @@ Usage: `rc openvpn < start restart stop >`
 ## **Web GUI**
 The `openvpn.htm` web GUI page is an extension of the original `openvpn.html` adding some security and flexibility choice options.
 
+Note that the original settings maintain the GUI selected language (included the bottom frame help) while the addicted are in English language viewable through this Wiki board.
+
 ## **Web GUI Buttons**
 Press `Cancel` to discard changes.
 
@@ -136,9 +138,26 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select access cipher algorithm then press **Apply**
+**GUI**: select the cipher algorithm then press **Apply**
 
 ### **Digest Algorithm**
+Here's possible to choose the hash function authentication digest encryption algorithm.
+
+The available digests list can be viewed typing:
+
+`openvpn --show-digests`
+
+Select the digest algorithm typing: 
+
+`nvram set openvpn_auth=<...>`
+
+Note that not all the digests are recommended for the better security: prefer those with at least 256 bit size.
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: select the digest algorithm then press **Apply**
 
 ### **Show Config files**
 Here's it's possible to view all the config files for clients & server.
@@ -181,7 +200,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To remove a personal server option select a personal server option in the list below then press **Delete server opt**
+**GUI**: select the personal server option to remove from the list below then press **Delete server opt**
 
 Clear the personal server options list typing:
 
@@ -229,7 +248,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To remove a personal client option select a personal client option in the list below then press **Delete client opt**
+**GUI**: select a personal client option to remove from the list below then press **Delete client opt**
 
 Clear the personal client options list typing:
 
