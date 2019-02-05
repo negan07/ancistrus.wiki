@@ -51,7 +51,7 @@ To Enable service type:
 
 `nvram set openvpn_enable=1`
 
-Then restart daemon typing:
+Then restart openvpn service typing:
 
 `rc openvpn restart`
 
@@ -62,12 +62,60 @@ To Disable service type:
 `rc openvpn stop`
 
 ## **Advanced Configurations**
+Here's possible to setup some advanced settings: these settings are not mandatory and the defaults should match the common purposes.
 
 ### **TAP mode service Port**
+Select the port and the protocol for TAP driver VPN connection typing:
+
+`nvram set openvpn_protocol=<udp|tcp>`
+
+`nvram set openvpn_port=<1-65534>`
+
+Make sure the port used is different from TUN port.
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: select TAP port and protocol then press **Apply**
 
 ### **TUN mode service Port**
+Select the port and the protocol for TUN driver VPN connection (smartphone) typing:
+
+`nvram set openvpn_tun_protocol=<udp|tcp>`
+
+`nvram set openvpn_tun_port=<1-65534>`
+
+Make sure the port used is different from TAP port.
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
+
+**GUI**: select TUN port and protocol then press **Apply**
 
 ### **Access Type**
+Here it's possible to select the clients connection mode: 
+
+_All sites on the Internet & Home Network_ : if, for example, the clients have to bypass some geographic limitations when abroad. Note that in this mode the vpn clients will use the router wan connection increasing bandwidth overhead.
+
+_Home Network only_ : if the clients need to connect to local network from outside only;
+
+_Auto_ : in this mode the router will decide itself which one of the above modes to choose basing on some embedded algorithm;
+
+Select the VPN connection access type typing:
+
+`nvram set openvpn_type=<0|1|2>`
+
+_0_ = Auto
+
+_1_ = All sites on the Internet & Home Network
+
+_2_ = Home Network only
+
+Restart openvpn service with: 
+
+`rc openvpn restart`
 
 ### **Cipher Algorithm**
 
