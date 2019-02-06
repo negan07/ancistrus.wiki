@@ -92,10 +92,11 @@ Select the port and the protocol for TUN driver VPN connection (smartphone) typi
 
 `nvram set openvpn_tun_protocol=<udp|tcp>`
 
-(_Default_: **sha256**).
+(_Default_: **udp**).
 
 `nvram set openvpn_tun_port=<1-65534>`
 
+(_Default_: **12973**).
 
 Make sure the port used is different from TAP port.
 
