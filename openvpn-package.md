@@ -34,6 +34,8 @@ Usage: `rc openvpn < start restart stop >`
 ## **Docs:**
 [**OPENVPN ONLINE QUICK DOCS**](http://openvpn.net/index.php/open-source/documentation/howto.html#quick)
 
+[**OPENVPN MAN PAGE**](https://community.openvpn.net/openvpn/wiki/Openvpn24ManPage)
+
 ## **Web GUI**
 The `openvpn.htm` web GUI page is an extension of the original `openvpn.html` adding some security and flexibility choice options.
 
@@ -167,7 +169,7 @@ Here's it's possible to view all the config files for clients & server.
 ### **Personal Server Options**
 Here's possible to add some more personal server option in addition to those already setup.
 
-A list of the options available can be viewed with:
+A list of the options available can be viewed at the [**OPENVPN MAN PAGE**](https://community.openvpn.net/openvpn/wiki/Openvpn24ManPage) or with the cmd:
 
 `openvpn --help`
 
@@ -215,7 +217,7 @@ Restart openvpn service with:
 ### **Personal Client Options**
 Here's possible to add some more personal client option in addition to those already setup.
 
-A list of the options available can be viewed with:
+A list of the options available can be viewed at the [**OPENVPN MAN PAGE**](https://community.openvpn.net/openvpn/wiki/Openvpn24ManPage) or with the cmd:
 
 `openvpn --help`
 
