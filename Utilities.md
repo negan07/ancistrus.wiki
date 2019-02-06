@@ -12,12 +12,12 @@ Note that editing a binary file obtains a file failure. Moreover, a wrong editin
 Here's possible to regenerate the `mini_httpd.pem` key encryption file and certificate used when connecting through an `https` web GUI session on a remote connection.
 
 ### **Digest encryption algorithm**
-Here's possible to select the cryptographic hash function to use. The more complex/longest it is more secure the web GUI connection will be, but it can also become slower.
+Here's possible to select the cryptographic hash function to use. The more complex/longest it is the more secure the web GUI connection will be, but it can also become slower.
 
 (_Default_: **sha256**).
 
 ### **Key length**
-Here's possible to select the length of the encryption key to use. The longest it is more secure the web GUI connection will be, but it can also become slower.
+Here's possible to select the length of the encryption key to use. The longest it is the more secure the web GUI connection will be, but it can also become slower.
 
 (_Default_: **2048 bytes**).
 
