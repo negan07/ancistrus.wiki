@@ -37,9 +37,9 @@ Usage: `rc openvpn < start restart stop >`
 [**OPENVPN MAN PAGE**](https://community.openvpn.net/openvpn/wiki/Openvpn24ManPage)
 
 ## **Web GUI**
-The `openvpn.htm` web GUI page is an extension of the original `openvpn.html` adding some security and flexibility choice options.
+The `openvpn.htm` web GUI page is an extension of the original `openvpn.html` (still present on the ADVANCED menu tag) adding some security and flexibility choice options.
 
-Note that the original settings maintain the GUI selected language (included the bottom frame help) while the addicted are in English language viewable through this Wiki board.
+Note that the original settings maintain the GUI selected language (included the bottom frame help) while the addicted are in English language whose online help is viewable through this Wiki board page.
 
 ## **Web GUI Buttons**
 Press `Cancel` to discard changes.
