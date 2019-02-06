@@ -73,7 +73,11 @@ Select the port and the protocol for TAP driver VPN connection typing:
 
 `nvram set openvpn_protocol=<udp|tcp>`
 
+(_Default_: **udp**).
+
 `nvram set openvpn_port=<1-65534>`
+
+(_Default_: **12974**).
 
 Make sure the port used is different from TUN port.
 
@@ -88,7 +92,10 @@ Select the port and the protocol for TUN driver VPN connection (smartphone) typi
 
 `nvram set openvpn_tun_protocol=<udp|tcp>`
 
+(_Default_: **sha256**).
+
 `nvram set openvpn_tun_port=<1-65534>`
+
 
 Make sure the port used is different from TAP port.
 
@@ -117,6 +124,8 @@ _1_ = All sites on the Internet & Home Network
 
 _2_ = Home Network only
 
+(_Default_: **0** = Auto).
+
 Restart openvpn service with: 
 
 `rc openvpn restart`
@@ -134,7 +143,9 @@ Select the cipher algorithm typing:
 
 `nvram set openvpn_cipher=<...>`
 
-Note that not all the ciphers are recommended for the better security: prefer those with at least 128 bit key and block.
+(_Default_: **AES-256-CBC**).
+
+Note that not all the ciphers are recommended for the better security: prefer those with at least 128 bit key and block. The more complex/longest the cipher is the more secure the VPN connection will be, but it can also become slower.
 
 Restart openvpn service with: 
 
@@ -153,7 +164,9 @@ Select the digest algorithm typing:
 
 `nvram set openvpn_auth=<...>`
 
-Note that not all the digests are recommended for the better security: prefer those with at least 256 bit size.
+(_Default_: **sha256**).
+
+Note that not all the digests are recommended for the better security: prefer those with at least 256 bit size. The more complex/longest the digest is the more secure the VPN connection will be, but it can also become slower.
 
 Restart openvpn service with: 
 
