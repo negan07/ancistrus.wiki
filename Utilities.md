@@ -33,7 +33,7 @@ To regenerate the key type:
 
 If called without parameters, default values will be used.
 
-**GUI Click: _Regenerate_** .
+**GUI Click: _Regenerate PEM_** .
 
 ## **Download Nvram Settings**
 Download full raw `/tmp/nvram` file settings. 
