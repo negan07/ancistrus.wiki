@@ -1,3 +1,7 @@
+Press `Cancel` to discard changes.
+
+Press `Refresh GUI` to force web GUI interface refresh in case, for example, of forced browser cache retain or to force the left menu frame reload in case of package list update from console.
+
 ## **Router Infos**
 Show some useful informations from the router.
 
