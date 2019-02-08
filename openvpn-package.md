@@ -201,7 +201,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: to add a server option type a personal server option in the box then press **Add server opt**
+**GUI**: to add a server option type a personal server option in the box then press **Add server opt**. When finished, press **Apply**.
 
 ### **Personal Server Options List**
 Here's possible to remove/clear the personal server options.
@@ -216,7 +216,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select the personal server option to remove from the list below then press **Delete server opt**
+**GUI**: select the personal server option to remove from the list below then press **Delete server opt**. When finished, press **Apply**.
 
 Clear the personal server options list typing:
 
@@ -226,7 +226,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To clear the personal server options list press **Clear server list**
+**GUI**: To clear the personal server options list press **Clear server list** then press **Apply**.
 
 ### **Personal Client Options**
 Here's possible to add some more personal client option in addition to those already setup.
@@ -249,7 +249,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: to add a client option type a personal client option in the box then press **Add client opt**
+**GUI**: to add a client option type a personal client option in the box then press **Add client opt**. When finished, press **Apply**.
 
 ### **Personal Client Options List**
 Here's possible to remove/clear the personal client options.
@@ -264,7 +264,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select a personal client option to remove from the list below then press **Delete client opt**
+**GUI**: select a personal client option to remove from the list below then press **Delete client opt**. When finished, press **Apply**.
 
 Clear the personal client options list typing:
 
@@ -274,4 +274,4 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To clear the personal client options list press **Clear client list**
+**GUI**: To clear the personal client options list press **Clear client list** then press **Apply**.
