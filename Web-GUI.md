@@ -39,6 +39,9 @@ To add some personal commands to runlevel boot or services.
 ### [**Utilities**](https://github.com/negan07/ancistrus/wiki/Utilities)
 Includes some useful stuffs like some router infos, text/conf file editing, remote https pem key renewal, full raw settings backup/restore and [**wake on lan**](https://github.com/negan07/ancistrus/wiki/wake-on-lan).
 
+### [**Wake On Lan**](https://github.com/negan07/ancistrus/wiki/wake-on-lan)
+To wake up local devices.
+
 ## **Management**
 Includes router **administration** management packages (_ssh_ & similar).
 
