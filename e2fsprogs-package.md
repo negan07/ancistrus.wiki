@@ -20,7 +20,7 @@ Usage: `rc_e2fsck < start restart stop > < device_part >`
 [https://linux.die.net/man/8/e2fsck](https://linux.die.net/man/8/e2fsck)
 
 ## **Ext2/3/4 Filesystem Utilities**
-With this package it's possible to check a Linux hdd storage ext2/ext3/ext4 file system device connected through the 2 router's usb 3.0 ports.
+With this package it's possible to check a Linux hdd storage `ext2/ext3/ext4` file system device connected through the 2 router's usb 3.0 ports.
 
 To start a partition device check type:
 
