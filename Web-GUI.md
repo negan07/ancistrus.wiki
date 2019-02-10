@@ -37,7 +37,7 @@ To add/remove schedule events.
 To add some personal commands to runlevel boot or services.
 
 ### [**Utilities**](https://github.com/negan07/ancistrus/wiki/Utilities)
-Includes some useful stuffs like some router infos, text/conf file editing and full raw settings backup/restore.
+Includes some useful stuffs like some router infos, text/conf file editing, remote https pem key renewal, full raw settings backup/restore and wake on lan.
 
 ## **Management**
 Includes router **administration** management packages (_ssh_ & similar).
