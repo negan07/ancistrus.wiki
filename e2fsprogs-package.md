@@ -30,7 +30,7 @@ To stop/interrupt a partition device check type:
 
 `rc_e2fsck stop`
 
-(**GUI Select device name & partition then Click: _Analyze_ then follow screen output**).
+**GUI Select device name & partition then Click: _Analyze_ then follow screen output** .
 
 The process doesn't fork to background while running.
 
