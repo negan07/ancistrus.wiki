@@ -36,6 +36,8 @@ Selecting one of the device on the list the related mac address will be pasted i
 
 Click then: `Apply` to send the magic packet to the device.
 
+Click `Cancel` to discard changes.
+
 ## **MAC Address**
 If the MAC Address of the device to turn on is not present on the above list, it can be typed manually in this box in the form: `00:11:22:33:44:55` (see the [**man help**](https://github.com/negan07/ancistrus/wiki/Wake-On-Lan/_edit#ether-wake-man) documentation above).
 
