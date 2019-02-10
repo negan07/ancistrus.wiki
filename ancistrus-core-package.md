@@ -20,8 +20,6 @@ It is compound by:
 
 * [**utilities**](https://github.com/negan07/ancistrus/wiki/Utilities) with useful stuffs.
 
-* [**wake on lan**](https://github.com/negan07/ancistrus/wiki/wake-on-lan) to wake up local devices.
-
 * all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram) settings treatments included into modified **libscnvram.so** and some useful conversion tools;
 
 * [**firewall**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#firewall) creation rules module integrating with internal firewall service to enable remote services or else;
