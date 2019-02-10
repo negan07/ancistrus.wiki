@@ -6,8 +6,6 @@ Some Docs:
 
 [**Wake-on-LAN**](https://wiki.archlinux.org/index.php/Wake-on-LAN)
 
-[**Ether-Wake man**](https://busybox.net/BusyBox.html) (see `ether-wake` section)
-
 The Wake on lan magic packet can be sent through the **ether-wake** busybox applet with a syntax as follows:
 
 ## **ether-wake Usage**
