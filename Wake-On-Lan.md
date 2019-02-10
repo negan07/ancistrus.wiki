@@ -6,11 +6,11 @@ Some Docs:
 
 [**Wake-on-LAN**](https://wiki.archlinux.org/index.php/Wake-on-LAN)
 
-[**Ether-Wake**](https://busybox.net/BusyBox.html) (see ether-wake section)
+[**Ether-Wake man**](https://busybox.net/BusyBox.html) (see `ether-wake` section)
 
 The Wake on lan magic packet can be sent through the **ether-wake** busybox applet with a syntax as follows:
 
-## **ether-wake man**
+## **ether-wake Usage**
     ether-wake [-b] [-i iface] [-p aa:bb:cc:dd[:ee:ff]] MAC
 
     Send a magic packet to wake up sleeping machines. MAC must be a station address (00:11:22:33:44:55) or a hostname with a known 'ethers' entry.
@@ -39,11 +39,13 @@ Click then: `Apply` to send the magic packet to the device.
 Click `Cancel` to discard changes.
 
 ## **MAC Address**
-If the MAC Address of the device to turn on is not present on the above list, it can be typed manually in this box in the form: `00:11:22:33:44:55` (see the [**man help**](https://github.com/negan07/ancistrus/wiki/Wake-On-Lan/_edit#ether-wake-man) documentation above).
+If the MAC Address of the device to turn on is not present on the above list, it can be typed manually in this box in the form: `00:11:22:33:44:55` (see the [**man help**](https://github.com/negan07/ancistrus/wiki/Wake-On-Lan/_edit#ether-wake-man) usage documentation above).
 
 ## **Password**
 Some network devices may need a password to be woken up.
 
-In this case, insert the 4 bytes or 6 bytes password in the form: `aa:bb:cc:dd` or `aa:bb:cc:dd:ee:ff` (see the [**man help**](https://github.com/negan07/ancistrus/wiki/Wake-On-Lan/_edit#ether-wake-man) documentation above).
+In this case, insert the 4 bytes or 6 bytes password in the form: `aa:bb:cc:dd` or `aa:bb:cc:dd:ee:ff` (see the [**man help**](https://github.com/negan07/ancistrus/wiki/Wake-On-Lan/_edit#ether-wake-man) usage documentation above).
 
 Click then: `Apply` to send the magic packet to the device.
+
+Click `Cancel` to discard changes.
