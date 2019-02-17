@@ -28,7 +28,7 @@ Note that `$(anc nvram rget lan_if)` is mostly `group1` and `-p <4/6_bytes_passw
 
 ## **Web GUI**
 ### **Device List**
-To fetch the device mac address easily, it may come in help the `mac address dhcp reservation list` including device name if any and reserved ip address.
+To fetch the device mac address easily, it may comes in help the `mac address dhcp reservation list` including device name if any and reserved ip address.
 
 Selecting one of the device on the list the related mac address will be pasted in the next MAC address box. The `password`, if needed, must be inserted manually.
 
