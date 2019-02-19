@@ -1,12 +1,20 @@
-The **Wake On Lan** functionality allows to turn on (**Wake Up**) a network machine or device from router console or GUI.
-
-The **Wake On Lan** functionality must be enabled on the related devices (generally can be setup on **BIOS** menu or **Ethernet** menu) and its **MAC Address** must be known.
+Dependencies: `busybox`
 
 Some Docs:
 
 [**Wake-on-LAN**](https://wiki.archlinux.org/index.php/Wake-on-LAN)
 
-The Wake on lan magic packet can be sent through the **ether-wake** busybox applet with a syntax as follows:
+The **Wake On Lan** functionality allows to turn on (**Wake Up**) a network machine or device from router console or GUI.
+
+The **Wake On Lan** functionality must be enabled on the related devices (generally can be setup on **BIOS** menu or **Ethernet** menu) and its **MAC Address** must be known.
+
+The Wake on lan magic packet can be sent through the **ether-wake** busybox applet command.
+
+This applet is not available on original `busybox` set of commands and, if not already present as a package, it must be installed typing:
+
+`opkg update && opkg install busybox`
+
+or using the **package manager** web GUI (`Ancistrus->Package Manager->Upgrade/Install a Package->busybox-xxx`).
 
 ## **ether-wake Usage**
     ether-wake [-b] [-i iface] [-p aa:bb:cc:dd[:ee:ff]] MAC
