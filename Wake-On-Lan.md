@@ -28,7 +28,7 @@ or using the **package manager** web GUI (`Ancistrus->Package Manager->Upgrade/I
 ## **Console**
 To wake up a network device with a known Mac Address type:
 
-`ether-wake -b -i $(anc nvram rget lan_if) (-p <4/6_bytes_password_if_needed>) <mac_address>`
+    ether-wake -b -i $(anc nvram rget lan_if) (-p <4/6_bytes_password_if_needed>) <mac_address>
 
 Note that `$(anc nvram rget lan_if)` is mostly `group1` and `-p <4/6_bytes_password_if_needed>` parameter option can be almost always omitted.
 
