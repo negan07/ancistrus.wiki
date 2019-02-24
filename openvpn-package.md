@@ -37,9 +37,9 @@ Usage: `rc openvpn < start restart stop >`
 [**OPENVPN MAN PAGE**](https://community.openvpn.net/openvpn/wiki/Openvpn24ManPage)
 
 ## **Web GUI**
-The `openvpn.htm` web GUI page is an extension of the original `VPN Service` menu page (still present on the `ADVANCED` menu tag) adding some security and flexibility choice options.
+The `openvpn.htm` web GUI page is an extension of the original `VPN Service` menu page (still present and usable on the `ADVANCED` menu tag) adding some security and flexibility choice options.
 
-Note that the original settings maintain the GUI selected language (included the bottom frame help) while the addicted are in English language whose online help is viewable through this Wiki board page.
+Note that the original settings maintain the GUI selected language (included the bottom frame help) while the addicted ones are in English language whose on line help is viewable through this Wiki board page.
 
 ## **Web GUI Buttons**
 Click `Cancel` to discard changes.
@@ -201,7 +201,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: to add a server option type a personal server option in the box then press **Add server opt**. When finished, click `Apply` .
+**GUI**: to add a server option type a personal server option in the box then click `Add server opt` . When finished, click `Apply` .
 
 ### **Personal Server Options List**
 Here's possible to remove/clear the personal server options.
@@ -216,7 +216,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select the personal server option to remove from the list below then press **Delete server opt**. When finished, click `Apply` .
+**GUI**: select the personal server option to remove from the list below then click `Delete server opt` . When finished, click `Apply` .
 
 Clear the personal server options list typing:
 
@@ -226,7 +226,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To clear the personal server options list press **Clear server list** then click `Apply` .
+**GUI**: To clear the personal server options list click `Clear server list` then click `Apply` .
 
 ### **Personal Client Options**
 Here's possible to add some more personal client option in addition to those already setup.
@@ -249,7 +249,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: to add a client option type a personal client option in the box then press **Add client opt**. When finished, click `Apply` .
+**GUI**: to add a client option type a personal client option in the box then click `Add client opt` . When finished, click `Apply` .
 
 ### **Personal Client Options List**
 Here's possible to remove/clear the personal client options.
@@ -264,7 +264,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select a personal client option to remove from the list below then press **Delete client opt**. When finished, click `Apply` .
+**GUI**: select a personal client option to remove from the list below then click `Delete client opt` . When finished, click `Apply` .
 
 Clear the personal client options list typing:
 
@@ -274,4 +274,4 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To clear the personal client options list press **Clear client list** then click `Apply` .
+**GUI**: To clear the personal client options list click `Clear client list` then click `Apply` .
