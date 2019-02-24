@@ -6,7 +6,9 @@ Binaries included: `mini_snmpd`
 
 GUI section: `General`
 
-Usage: `rc_snmp < start restart startforced restartforced stop fwup remoteup fwdown remotedown > (<debug>)`
+Usage:
+
+    rc_snmp < start restart startforced restartforced stop fwup remoteup fwdown remotedown > (<debug>)
 
 ## **Nvram variables:**
 `minisnmpd_enable = 0|1 (0)`
