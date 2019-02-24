@@ -222,7 +222,7 @@ Value < 100 decrease snr.
 
 Note that DSL driver allows positive numbers only so this workaround conversion for negatives:
 
-`[ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]`
+    [ min -136 = 65400 ] ... [ -1 = 65535 ] [ 0 = 65536 ] 1 ... [ 100 = default ] ... [ 32767 max ]
 
 ### **Max Data Rate Limiter**
 Limit **Downlink** and/or **Uplink** rate to a maximum value to improve line stability & reliability with the disadvantage of a lower line speed performance.
