@@ -12,7 +12,9 @@ The Wake on lan magic packet can be sent through the **ether-wake** busybox appl
 
 `opkg update && opkg install busybox`
 
-or using the **package manager** web GUI (`Ancistrus->Package Manager->Upgrade/Install a Package->busybox-xxx`).
+or using the **package manager** web GUI: 
+
+    Ancistrus->Package Manager->Upgrade/Install a Package->busybox-xxx
 
 ## **ether-wake Usage**
     ether-wake [-b] [-i iface] [-p aa:bb:cc:dd[:ee:ff]] MAC
