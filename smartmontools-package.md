@@ -175,10 +175,10 @@ Type:
 
 **GUI**
 
-Select the kind of test to execute (Short or Long) then Click _Run Test_ to start the test. 
+Select the kind of test to execute (Short or Long) then click `Run Test` to start the test. 
 
 Test will be executed in background mode.
 
-Then Click: _Show Result_ after finishing.
+Then click: `Show Result` after finishing.
 
-Click: _Abort Test_ to interrupt the current test.
+Click: `Abort Test` to interrupt the current test.
