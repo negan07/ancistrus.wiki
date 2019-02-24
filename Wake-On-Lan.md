@@ -8,9 +8,7 @@ The **Wake On Lan** functionality allows to turn on (**Wake Up**) a network mach
 
 The **Wake On Lan** functionality must be enabled on the related devices (generally can be setup on **BIOS** menu or **Ethernet** menu) and its **MAC Address** must be known.
 
-The Wake on lan magic packet can be sent through the **ether-wake** busybox applet command.
-
-This applet is not available on original `busybox` set of commands and, if not already present as a package, it must be installed typing:
+The Wake on lan magic packet can be sent through the **ether-wake** busybox applet command: this applet is not available on original `busybox` set of commands and, if not already present as a package, it must be installed typing:
 
 `opkg update && opkg install busybox`
 
