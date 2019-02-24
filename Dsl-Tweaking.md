@@ -30,7 +30,7 @@ Activate with:
 
 Same as typing: 
 
-`xdslctl.bin configure --lpair i --mod <dlt2pemv|vp|2v|dmv|v> --bitswap on --sra on --trellis on --sesdrop off --CoMinMgn off --SOS on --dynamicD on`
+    xdslctl.bin configure --lpair i --mod <dlt2pemv|vp|2v|dmv|v> --bitswap on --sra on --trellis on --sesdrop off --CoMinMgn off --SOS on --dynamicD on
 
 With this conf profile the only adjustable setting is modulation mode `wan_dsl_mode` setting (see next).
 
