@@ -32,7 +32,7 @@ This **network-test.sh** script merges both scripts above and allows selection o
 It also measures **processor usage** while testing to help identify being CPU-bound.
 
 ## **Usage**
-`network-test.sh [ -s | -c ] [-4 -6] [ -H netperf-server ] [ -t duration ] [ -p host-to-ping ] [ -n simultaneous-streams ]`
+    network-test.sh [ -s | -c ] [-4 -6] [ -H netperf-server ] [ -t duration ] [ -p host-to-ping ] [ -n simultaneous-streams ]
 
 `Options (if present):`
 
