@@ -48,7 +48,7 @@ Some Docs:
 [https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/](https://www.systutorials.com/docs/linux/man/8-tc-fq_codel/)
 
 # **Usage**
-`/usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop details stats reset help> (<debug>) (<verbose>)`
+    /usr/sbin/rc_app/rc_qos <start restart startforced restartforced stop details stats reset help> (<debug>) (<verbose>)
 
 ## **Main recipes**
 Used in conjuntion with general netgear code builtin command `rc qos` including startup .
