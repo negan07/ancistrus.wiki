@@ -6,7 +6,7 @@ Not all services can be disabled because essentials.
 
 Services available for disabling are: 
 
-`check_conn check_fw dnrd dnshj apple iserver ntp potcounter printk schedule show_mem_log syslogd xCloud led_ctrl printserver`
+    check_conn check_fw dnrd dnshj apple iserver ntp potcounter printk schedule show_mem_log syslogd xCloud led_ctrl printserver
 
 ### **check_conn**
 Connection checking: ping randomly remote host and so on to check if router is connected properly.
