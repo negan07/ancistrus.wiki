@@ -12,7 +12,9 @@ Moduli file: stored permanently on: `/config/nvram/ssh` , working on: `/etc/modu
 
 GUI section: `Management`
 
-Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli zipkeys > (<debug>)`
+Usage:
+
+    rc_ssh < start restart startforced restartforced stop fwup remoteup fwdown remotedown regenkeys regenauth regenmoduli zipkeys > (<debug>)
 
 ## **Nvram variables:**
 
@@ -24,7 +26,7 @@ Usage: `rc_ssh < start restart startforced restartforced stop fwup remoteup fwdo
 
 ## **Tested clients**
 
-Unix: `openssh-client (ssh 7.4p1@Debian)`
+Unix: `openssh-client (ssh @Debian)`
 
 Windows: `putty 0.70`
 
