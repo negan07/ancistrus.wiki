@@ -6,9 +6,7 @@ The script can be executed once and only once and it should be deleted after bei
 
 It initializes router for package installations downloading and installing the essential packages including [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) itself and [**ancistrus-core**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package) .
 
-
 ## How to obtain startup.sh script
-
 Web-login the router and enable **debug mode**. 
 
 With the default lan ip setting:
@@ -19,14 +17,10 @@ With the default lan ip setting:
 
 Execute the following console commands:
 
-`cd /etc`
-
-`curl -k -O https://raw.githubusercontent.com/negan07/ancistrus/master/scripts/startup.sh`
-
-`chmod 755 startup.sh`
-
-`./startup.sh`
-
+    cd /etc
+    curl -k -O https://raw.githubusercontent.com/negan07/ancistrus/master/scripts/startup.sh
+    chmod 755 startup.sh
+    ./startup.sh
 
 Follow the instructions on terminal.
 
