@@ -42,13 +42,13 @@ The `openvpn.htm` web GUI page is an extension of the original `VPN Service` men
 Note that the original settings maintain the GUI selected language (included the bottom frame help) while the addicted are in English language whose online help is viewable through this Wiki board page.
 
 ## **Web GUI Buttons**
-Press `Cancel` to discard changes.
+Click `Cancel` to discard changes.
 
-Press `Show Log` to show detailed openvpn service log.
+Click `Show Log` to show detailed openvpn service log.
 
-Press `Delete Log` to delete openvpn service log.
+Click `Delete Log` to delete openvpn service log.
 
-Press `Apply` to save settings, restart service & apply changes.
+Click `Apply` to save settings, restart service & apply changes.
 
 ## **Openvpn**
 To Enable service type:
@@ -85,7 +85,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select TAP port and protocol then press **Apply**
+**GUI**: select TAP port and protocol then click `Apply` .
 
 ### **TUN mode service Port**
 Select the port and the protocol for TUN driver VPN connection (smartphone) typing:
@@ -104,7 +104,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select TUN port and protocol then press **Apply**
+**GUI**: select TUN port and protocol then click `Apply` .
 
 ### **Access Type**
 Here it's possible to select the clients connection mode: 
@@ -131,7 +131,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select access type then press **Apply**
+**GUI**: select access type then click `Apply` .
 
 ### **Cipher Algorithm**
 Here's possible to choose the encryption algorithm which is used for the data channel.
@@ -152,7 +152,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select the cipher algorithm then press **Apply**
+**GUI**: select the cipher algorithm then click `Apply` .
 
 ### **Digest Algorithm**
 Here's possible to choose the hash function authentication digest encryption algorithm.
@@ -173,12 +173,12 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select the digest algorithm then press **Apply**
+**GUI**: select the digest algorithm then click `Apply` .
 
 ### **Show Config files**
 Here's it's possible to view all the config files for clients & server.
 
-**GUI**: select the config file to show then press **Show Config**
+**GUI**: select the config file to show then click `Show Config` .
 
 ### **Personal Server Options**
 Here's possible to add some more personal server option in addition to those already setup.
@@ -201,7 +201,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: to add a server option type a personal server option in the box then press **Add server opt**. When finished, press **Apply**.
+**GUI**: to add a server option type a personal server option in the box then press **Add server opt**. When finished, click `Apply` .
 
 ### **Personal Server Options List**
 Here's possible to remove/clear the personal server options.
@@ -216,7 +216,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select the personal server option to remove from the list below then press **Delete server opt**. When finished, press **Apply**.
+**GUI**: select the personal server option to remove from the list below then press **Delete server opt**. When finished, click `Apply` .
 
 Clear the personal server options list typing:
 
@@ -226,7 +226,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To clear the personal server options list press **Clear server list** then press **Apply**.
+**GUI**: To clear the personal server options list press **Clear server list** then click `Apply` .
 
 ### **Personal Client Options**
 Here's possible to add some more personal client option in addition to those already setup.
@@ -249,7 +249,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: to add a client option type a personal client option in the box then press **Add client opt**. When finished, press **Apply**.
+**GUI**: to add a client option type a personal client option in the box then press **Add client opt**. When finished, click `Apply` .
 
 ### **Personal Client Options List**
 Here's possible to remove/clear the personal client options.
@@ -264,7 +264,7 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: select a personal client option to remove from the list below then press **Delete client opt**. When finished, press **Apply**.
+**GUI**: select a personal client option to remove from the list below then press **Delete client opt**. When finished, click `Apply` .
 
 Clear the personal client options list typing:
 
@@ -274,4 +274,4 @@ Restart openvpn service with:
 
 `rc openvpn restart`
 
-**GUI**: To clear the personal client options list press **Clear client list** then press **Apply**.
+**GUI**: To clear the personal client options list press **Clear client list** then click `Apply` .
