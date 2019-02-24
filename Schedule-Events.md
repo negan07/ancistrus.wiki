@@ -27,7 +27,7 @@ For more explanations about **crontab**:
 
 Create 2 trigger cronjob events for router leds management (turn off in the night, turn on on daylight).
 
-    anc nvram add anc_sch_opt "0 23 * * * root /usr/sbin/scripts/led.sh stop" "0 8 * * * root /usr/sbin/scripts/led.sh start"
+`anc nvram add anc_sch_opt "0 23 * * * root /usr/sbin/scripts/led.sh stop" "0 8 * * * root /usr/sbin/scripts/led.sh start"`
 
 `nvram commit`
 
