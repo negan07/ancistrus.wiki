@@ -32,7 +32,6 @@ Type `anc nvram` for nvram detailed help.
 See the related usage help next.
 
 ### **Examples**
-
 Typical example is setting up **qos-sqm** package var settings.
 
 All settings can be setup at once with:
@@ -90,7 +89,6 @@ or singularly with
 `anc nvram get VARN` .
 
 ## **Nvram structure explanation**
-
 **libscnvram** has been updated with more internal options making setting treatment easier & more flexible.
 
 Nvram settings are included into a binary file ( `/tmp/nvram` ) containing a list of var=value separated by **NULL** endofstring (**\0**) char. 
@@ -99,11 +97,9 @@ This file is loaded from a dedicated flash partition (mounted in `/config/nvram`
 
 At the end of the nvram file there's another **NULL** (so last 2 chars are **NULLNULL**).
 
-`var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL`
-
+    var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL
 
 ### **Nvram subvalues**
-
 Each nvram var can also be compound of **subvars**.
 
 Each subvar is separated by **\1** char (separator) at the end: 
@@ -113,21 +109,15 @@ So a var with a single subvar is equivalent to a simple var.
 
 `varlist=var1\1var2\1var3\1...varn`
 
-
 ### **Nvram commit changes**
-
 The volatile settings `/tmp/nvram` are saved permanently into its flash partition by `nvram commit` .
 
-
 ### **Other nvram files**
-
 There is also another nvram file, volatile only, called `/tmp/nvram.bcm` dedicated to broadcom settings: generally not needed for this usage.
 
 Some other nvram temporary files are located in `/tmp/nv/` and they are referred to internal system usage (firewall, wan connection, web interface ... ).
 
-
 ### **Options**
-
 **anc nvram show**: nvram name=value list & status.
 
 **anc nvram get var1 var2 ... varn**: get a var series: output is `var1=val1 var2=val2 ... varn=valn`
