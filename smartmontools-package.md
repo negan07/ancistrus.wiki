@@ -1,6 +1,6 @@
 `opkg update && opkg install smartmontools`
 
-Dependencies: `core, hdparm`
+Dependencies: `core, hdparm, hd-idle`
 
 Binaries included: `smartctl, smartd`
 
