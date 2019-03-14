@@ -53,21 +53,17 @@ Led control (blink/unblink/off): note that power led isn't under control of this
 For a complete led control use the [led.sh](https://github.com/negan07/ancistrus/wiki/Board-leds-treatment) treatment script.
 
 ### **printserver**
-This service activates the usb **printserver/airprint** : this stuff is not present as rc service but it's run directly at the end of common boot stage. It can be disabled if no printers are connected to the usb ports saving a good amount of resources. Printers connected through lan/wlan are not affected by this running service.
+This service activates the usb **printserver/airprint** : this stuff is not present as rc service but it's run directly at the end of the common boot stage. It can be disabled if no printers are connected to the usb ports saving a good amount of resources. Printers connected through lan/wlan are not affected by this running service.
 
 Type:
 
-`nvram set printserver_disable=1` 
-
-`/etc/init.d/printserverkill.sh enablekill`
+`rc printserver disable`
 
 to disable printserver/airprint.
 
 Type:
 
-`nvram set printserver_disable=0` 
-
-`/etc/init.d/printserverkill.sh disablekill`
+`rc printserver enable`
 
 to enable printserver/airprint again.
 
