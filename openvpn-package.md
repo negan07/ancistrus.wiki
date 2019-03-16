@@ -1,6 +1,6 @@
 `opkg update && opkg install openvpn`
 
-Dependencies: `ancistrus-core`
+Dependencies: `ancistrus-core` ( >= **1.5.0** )
 
 Binaries included: `openvpn`
 
