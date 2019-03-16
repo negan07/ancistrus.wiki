@@ -1,6 +1,6 @@
 `opkg update && opkg install qos-sqm`
 
-Dependencies: `ancistrus-core`
+Dependencies: `ancistrus-core` ( >= **1.5.0** )
 
 Binaries included: `ip, tc`
 
