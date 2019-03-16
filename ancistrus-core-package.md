@@ -18,6 +18,8 @@ It is compound by:
 
 * [**personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
 
+* [**Wake on Lan**](https://github.com/negan07/ancistrus/wiki/wake-on-lan) to wake up local ethernet devices.
+
 * [**utilities**](https://github.com/negan07/ancistrus/wiki/Utilities) with useful stuffs.
 
 * all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram) settings treatments included into modified **libscnvram.so** and some useful conversion tools;
@@ -97,7 +99,7 @@ This file is loaded from a dedicated flash partition (mounted in `/config/nvram`
 
 At the end of the nvram file there's another **NULL** (so last 2 chars are **NULLNULL**).
 
-    var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL
+var1=val1NULLvar2=val2NULL...NULLqos_dwlink_rate=15000NULLqos_disc=fq_codelNULLqos_llam=tc_stabNULLqos_ignore_dscp_ingress=1NULLNULL
 
 ### **Nvram subvalues**
 Each nvram var can also be compound of **subvars**.
@@ -122,7 +124,11 @@ Some other nvram temporary files are located in `/tmp/nv/` and they are referred
 
 **anc nvram get var1 var2 ... varn**: get a var series: output is `var1=val1 var2=val2 ... varn=valn`
 
-**anc nvram rget var1**: get the value of a single var: output is `val1` only: useful to obtain the value only.
+**anc nvram dget var1 def1 var2 def2 ... varn defn**: get a var series with default value: output is `var1=val1 var2=val2 ... varn=valn`. If `valn` is void/empty/missed, output is the default value `def1` `def2` ... `defn` .
+
+**anc nvram rget var1**: get the value of a single var: output is `val1` only without `var1=` .
+
+**anc nvram drget var1 def1**: get the value of a single var: output is `val1` only. If `val1` is void/empty/missed, output is `def1` .
 
 **anc nvram set var1 val1 var2 val2 ... varn valn**: set vars.
 
