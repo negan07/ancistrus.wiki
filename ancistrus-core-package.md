@@ -124,7 +124,7 @@ Some other nvram temporary files are located in `/tmp/nv/` and they are referred
 
 **anc nvram get var1 var2 ... varn**: get a var series: output is `var1=val1 var2=val2 ... varn=valn`
 
-**anc nvram dget var1 def1 var2 def2 ... varn defn**: get a var series with default value: output is `var1=val1 var2=val2 ... varn=valn`. If `valn` is void/empty/missed, output is the default value `def1` `def2` ... `defn` .
+**anc nvram dget var1 def1 var2 def2 ... varn defn**: get a var series with default value: output is `var1=val1 var2=val2 ... varn=valn`. If `val1` `val2` ... `valn` is void/empty/missed, output is the default value `def1` `def2` ... `defn` .
 
 **anc nvram rget var1**: get the value of a single var: output is `val1` only without `var1=` .
 
