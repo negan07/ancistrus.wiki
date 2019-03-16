@@ -38,6 +38,6 @@ To activate it type:
 
 `rc debug_mode start`
 
-Or using the web GUI on: Ancistrus -> Service Inhibitions -> untick `Turn Telnet Daemon On` then click `Apply` on the right.
+Or using the web GUI on: `Ancistrus -> Service Inhibitions ->` untick `Turn Telnet Daemon On` then click `Apply` on the right.
 
 No remote access possible because the connection would be not encrypted and unsafe.
