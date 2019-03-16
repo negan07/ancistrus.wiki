@@ -1,6 +1,6 @@
 `opkg update && opkg install mini-snmpd`
 
-Dependencies: `ancistrus-core`
+Dependencies: `ancistrus-core (>=1.5.0)`
 
 Binaries included: `mini_snmpd`
 
