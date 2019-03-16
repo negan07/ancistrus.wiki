@@ -8,19 +8,19 @@ nvram variable settings: many (see next).
 **Core** (**ancistrus-core**) `anc` multibinary can be considered a bridge between original firmware and work modifications.
 
 It is compound by:
-* [**web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI) interface;
+* [**Web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI) interface;
 
-* [**dsl tweaking**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) module to integrate dsl driver configuration settings;
+* [**Dsl Tweaking**](https://github.com/negan07/ancistrus/wiki/Dsl-Tweaking) module to integrate dsl driver configuration settings;
 
-* [**service inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) to inhibit some services from running;
+* [**Service Inhibitions**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions) to inhibit some services from running;
 
-* [**schedule events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events) to add/remove cronjobs;
+* [**Schedule Events**](https://github.com/negan07/ancistrus/wiki/Schedule-Events) to add/remove cronjobs;
 
-* [**personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
+* [**Personal Instructions**](https://github.com/negan07/ancistrus/wiki/Personal-instructions) pre/post service commands, runlevel kill/startup module, to integrate the above fw module and all the router services with these firmware modifications;
 
 * [**Wake on Lan**](https://github.com/negan07/ancistrus/wiki/wake-on-lan) to wake up local ethernet devices.
 
-* [**utilities**](https://github.com/negan07/ancistrus/wiki/Utilities) with useful stuffs.
+* [**Utilities**](https://github.com/negan07/ancistrus/wiki/Utilities) with useful stuffs.
 
 * all the [**nvram**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package#nvram) settings treatments included into modified **libscnvram.so** and some useful conversion tools;
 
