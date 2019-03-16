@@ -24,9 +24,7 @@ Execute the following console commands:
 
 Follow the instructions on terminal.
 
-
 ## Behaviour
-
 The script acts in this way:
 
 1. Remove some **orphan files and dirs** present into the **router filesystem** to improve **free space** available for packages.
@@ -36,7 +34,7 @@ the **opkg.zip** archive contains [**opkg**](https://github.com/negan07/ancistru
 
 3. Update the repository packages **index list**.
 
-4. Install [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) package itself and the essential packages to flash.
+4. Install the essential packages including [**ancistrus-core**](https://github.com/negan07/ancistrus/wiki/ancistrus-core-package) and [**opkg**](https://github.com/negan07/ancistrus/wiki/opkg-package) itself to flash.
 
 5. Delete the **temporary files** from router ram.
 
