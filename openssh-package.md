@@ -76,15 +76,21 @@ install **openssh** package locally on machine.
 
 `cd $HOME/.ssh`
 
-`scp D7000:/config/nvram/ssh/D7000.*`
+`scp root@D7000://config/nvram/ssh/D7000.*`
 
-`chmod 600 D7000.rsa`
+`chmod 600 D7000.*`
 
 `echo "Host D7000" >> config`
 
-`echo "Hostname D7000" >> config`
+`echo "  Hostname 192.168.0.1" >> config`
 
-`echo "IdentityFile ~/.ssh/D7000.rsa" >> config`
+`echo "  IdentityFile ~/.ssh/D7000.rsa" >> config`
+
+`echo "  User root" >> config`
+
+`ssh-copy-id root@D7000`
+
+`ssh-add ~/.ssh/D7000.rsa`
 
 Connect to the router loginless typing:
 
