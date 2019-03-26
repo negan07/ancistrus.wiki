@@ -126,9 +126,9 @@ Some other nvram temporary files are located in `/tmp/nv/` and they are referred
 
 **anc nvram dget var1 def1 var2 def2 ... varn defn**: get a var series with default value: output is `var1=val1 var2=val2 ... varn=valn`. If `val1` `val2` ... `valn` is void/empty/missed, output is the default value `def1` `def2` ... `defn` .
 
-**anc nvram rget var1**: get the value of a single var: output is `val1` only without `var1=` .
+**anc nvram rget var1**: get the value of a single var: output is `val1` (without `var1=`) .
 
-**anc nvram drget var1 def1**: get the value of a single var: output is `val1` only. If `val1` is void/empty/missed, output is `def1` .
+**anc nvram drget var1 def1**: get the value of a single var: output is `val1` (without `var1=`) . If `val1` is void/empty/missed, output is `def1` .
 
 **anc nvram set var1 val1 var2 val2 ... varn valn**: set vars.
 
@@ -192,7 +192,7 @@ Create a ruleset for an inbound ssh connection to the router (Note: **openssh pa
 
 Create the ruleset typing:
 
-`anc fw add ls tcp SSH 8222 22` .
+`anc fw add ls tcp SSH 8222 22`
 
 Save rule with:
 
