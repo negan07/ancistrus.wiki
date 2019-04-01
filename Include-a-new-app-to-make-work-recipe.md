@@ -22,11 +22,11 @@ Add the related variables in this way:
 
 `HOME_$(NEWAPP)	:= https://www.newapp.com`
 
-`LIC_$(NEWAPP)		:= GPLv2`
+`LIC_$(NEWAPP)		:= GPLv2|GPLv3|BSD|MIT/X|ISC|Private`
 
-`SEC_$(NEWAPP)		:= builtin|builtinlib|thirdpartylib|thirdparty`
+`SEC_$(NEWAPP)		:= base|lib|aux|admin|net|storage|misc`
 
-`PRIO_$(NEWAPP)	:= standard`
+`PRIO_$(NEWAPP)	:= required|standard|optional`
 
 `DEP_$(NEWAPP)		:= `
 
@@ -40,7 +40,7 @@ change NEWAPP with app name and on VER_$(APP_NAME) x.x.x with the app version an
  
 follow the opkg documentation for naming and versioning.
 
-SEC_$(NEWAPP) must have builtin|builtinlib|thirdpartylib|thirdparty depending;
+SEC_$(NEWAPP) must have base|lib|aux|admin|net|storage|misc depending;
 
 DEP_$(NEWAPP) includes the dependencies (the packet needed to make this run): if more than 1, they are separated with comma , (e.g. nvram,iproute2,...);
 
