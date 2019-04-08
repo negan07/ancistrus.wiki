@@ -5,7 +5,7 @@ Packages included: `nvram`
 nvram variable settings: many (see next).
 
 ## General
-**Core** (**ancistrus-core**) `anc` multibinary can be considered a bridge between original firmware and work modifications.
+**ancistrus-core** (**core**) `anc` multi-binary is a bridge between original firmware and work modifications.
 
 It is compound by:
 * [**Web GUI**](https://github.com/negan07/ancistrus/wiki/Web-GUI) interface;
