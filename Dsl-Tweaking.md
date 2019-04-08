@@ -34,7 +34,7 @@ Same as typing:
 
 With this conf profile the only adjustable setting is modulation mode `wan_dsl_mode` setting (see next).
 
-With this conf profile all the other modifications are ignored included **snr** tweak.
+With this conf profile all the other modifications are ignored, including **snr** tweak.
 
 ### **broadcom profile settings**
 This is the **broadcom** driver default profile: same as **netgear**'s profile with the exception of `dlt2pev` fixed modulation mode and sra `off` in place of `on` .
@@ -49,7 +49,7 @@ Same as typing:
 
 `xdslctl.bin configure` (unparsed)
 
-With this conf profile setting all the other modifications are ignored, included **snr** tweak.
+With this conf profile setting all the other modifications are ignored, including **snr** tweak.
 
 ### **Personal profile settings**
 User's own profile settings.
