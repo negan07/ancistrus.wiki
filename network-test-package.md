@@ -61,7 +61,7 @@ It's better than _speedtest.net_ because it measures latency *while* measuring t
 ### **Stress Test**
 It is a shell script that runs several `netperf` commands simultaneously. 
 
-This mimics the stress test of [**Flent**](www.flent.org) formerly _netperf-wrapper_ . 
+This mimics the stress test of [**Flent**](https://www.flent.org/) formerly _netperf-wrapper_ . 
 
 Starting this script, it concurrently uploads and downloads multiple streams (files) to a server on the Internet. 
 
