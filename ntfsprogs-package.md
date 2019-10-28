@@ -45,7 +45,7 @@ Select the device to check.
 
 As default, the devices are named `/dev/sd[a-h]` .
 
-## **Select Partition**
+## **Select NTFS Partition**
 Select the NTFS partition related to the device above: normally, the partition #1 .
 
 Internal partitions possible are [1-15] for `sda` & `sdb` devices and [1-4] for [`sdc`-`sdh`] devices.
