@@ -80,7 +80,13 @@ _b) the distribution of ping latency;_
 _c) the CPU load;_
 
 ### **Latency Test**
-Just idle ping latency and cpu load measurement test.
+Just idle ping latency and cpu load measurement tests.
+
+It displays:
+
+_a) the distribution of ping latency;_
+
+_b) the CPU load;_
 
 ## **Remote Server Hostname**
 DNS or IP address of a netperf server (default: `netperf.bufferbloat.net`).
