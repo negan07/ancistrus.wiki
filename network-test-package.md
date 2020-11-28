@@ -32,11 +32,13 @@ This **network-test.sh** script merges both scripts above and allows selection o
 It also measures **processor usage** while testing to help identify being CPU-bound.
 
 ## **Usage**
-    network-test.sh [ -s | -c ] [-4 -6] [ -H netperf-server ] [ -t duration ] [ -p host-to-ping ] [ -n simultaneous-streams ]
+    network-test.sh [ -s | -c ] [ -i ] [-4 -6] [ -H netperf-server ] [ -t duration ] [ -p host-to-ping ] [ -n simultaneous-streams ]
 
 `Options (if present):`
 
 `-s | -c:              Sequential or concurrent download/upload (default: sequential)`
+
+`-i | --idle:          Don't send traffic, only measure idle latency`
 
 `-H | --host:   	DNS or IP address of a netperf server	(default: netperf.bufferbloat.net)`
 
@@ -81,6 +83,9 @@ _c) the CPU load;_
 DNS or IP address of a netperf server (default: `netperf.bufferbloat.net`).
 
 Alternate servers are `netperf-east` (east coast US), `netperf-west` (California) and `netperf-eu` (Denmark).
+
+### **Latency Test**
+Just idle ping latency and cpu load measurement test.
 
 ## **IP Version**
 Enable _ipv4_ or _ipv6_ testing (default: `ipv4`). Note that if _ipv6_ is disabled from related GUI page its option cannot be selected.
