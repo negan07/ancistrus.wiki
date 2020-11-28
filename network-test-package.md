@@ -79,13 +79,13 @@ _b) the distribution of ping latency;_
 
 _c) the CPU load;_
 
+### **Latency Test**
+Just idle ping latency and cpu load measurement test.
+
 ## **Remote Server Hostname**
 DNS or IP address of a netperf server (default: `netperf.bufferbloat.net`).
 
 Alternate servers are `netperf-east` (east coast US), `netperf-west` (California) and `netperf-eu` (Denmark).
-
-### **Latency Test**
-Just idle ping latency and cpu load measurement test.
 
 ## **IP Version**
 Enable _ipv4_ or _ipv6_ testing (default: `ipv4`). Note that if _ipv6_ is disabled from related GUI page its option cannot be selected.
