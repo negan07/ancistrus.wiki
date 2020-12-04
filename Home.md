@@ -14,7 +14,7 @@ Source compiling produces:
 3. A set of **.ipk work packages** to `opkg install` singularly on running router (type `make ipk` ).
 
 ## Concept
-This project consists in a series of **patch modifications of existing firmware** _(kernel, uclibc) libs, scripts, binaries, .conf files, flash partition usages_ and in the **installation/configuration of new stuffs**.
+This project consists in a series of **patch modifications of existing firmware** _(kernel, libs, scripts, binaries, .conf files, flash partition usages)_ and in the **installation/configuration of new stuffs**.
 
 **Compiling** the repository sources, the system will automatically **download** all the necessary archive sources from their mirrors (including Netgear GPL opensource code download mirror), **extract** them, **patch** them and then **compile & install/create** related **.ipk packages** or **monolithic images**.
 
