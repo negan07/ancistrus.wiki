@@ -146,8 +146,11 @@ Select the cipher algorithm typing:
 
 (_Default_: **AES-128-GCM**).
 
-Note that not all the ciphers are recommended for the better security: prefer those with at least 128 bit key and block. The more complex/longest the cipher is the more secure the VPN connection will be, but it can also become slower.
-Since Openvpn 2.4.0+ version, only `AES-128-GCM` and `AES-256-GCM` are recommended in conjunction with openssl 1.0.2. In the future, all the AES-CBC ciphers will be automatically converted into AES-GCM.
+Note that not all the ciphers are recommended for the better security: prefer those with at least 128 bit key and block. 
+The more complex/longest the cipher is the more secure the VPN connection will be, but it can also become slower.
+
+Since Openvpn 2.4.0+ version, only `AES-128-GCM` and `AES-256-GCM` are recommended in conjunction with openssl 1.0.2. 
+In the future, all the AES-CBC ciphers will be automatically converted into AES-GCM.
 
 Restart openvpn service with: 
 
