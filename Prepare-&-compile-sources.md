@@ -13,7 +13,7 @@ Some links:
 [https://www.debian.org](https://www.debian.org)
 
 ## Build Sources
-_To finalize make successfully, root privilegs (sudo) must be available._
+_To finalize make successfully, root privileges (sudo) must be available._
 
 `su`
 
