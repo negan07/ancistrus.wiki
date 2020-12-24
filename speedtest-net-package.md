@@ -36,7 +36,7 @@ All the files are downloaded into temporary ramfs and they are deleted after reb
 This script should be executed from web **GUI** accepting **EULA** & **Privacy** license agreements on the related webpage.
 
 ## **Usage**
-    `speedtest-net.sh (<...> ... <...>)`
+    speedtest-net.sh (<...> ... <...>)
 
 `Options (if present):`
 
