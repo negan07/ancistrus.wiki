@@ -45,5 +45,13 @@ This script should be executed from web **GUI** accepting **EULA** & **Privacy**
 Type: `/tmp/speedtest -h` to see all the parameters available.
 
 ## **Select Rate unit Speed per second**
+**Decimal** auto-scaled prefix, **bits** per second:  **bps, kbps, Mbps, Gbps**
+
+**Decimal** auto-scaled prefix, **bytes** per second: **B/s, kB/s, MB/s, GB/s**
+
+**Binary** auto-scaled prefix, **bits** per second:   **kibps, Mibps, Gibps**
+
+**Binary** auto-scaled prefix, **bytes** per second:  **kiB/s, MiB/s, GiB/s**
 
 ## **Use a specific Server**
+Specify a server ID number from one of the nearest available on the list (type: `/tmp/speedtest -L` ).
