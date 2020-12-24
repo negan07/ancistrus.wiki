@@ -19,8 +19,6 @@ Automate execution of `speedtest` .
 
 [https://www.speedtest.net](https://www.speedtest.net)
 
-Maintainer: [support@ookla.com](support@ookla.com)
-
 License: 
 
 [https://www.speedtest.net/about/eula](https://www.speedtest.net/about/eula)
