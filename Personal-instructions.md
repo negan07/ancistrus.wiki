@@ -92,8 +92,6 @@ Runlevel boot can be enabled at all typing: `nvram unset anc_boot_disable`
 ### **K runlevel**
 `/etc/init.d/rcS.d/K*` commands are run with `stop` parameter and they are historically used to stop previous runlevel services: in this tiny stage, there is only one runlevel so it is generally used to kill unwanted or useless processes run at boot by the router itself. 
 
-A common example of `K` runlevel usage is the usb [**printserver/airprint**](https://github.com/negan07/ancistrus/wiki/Service-Inhibitions#printserver) service: this stuff is not present as rc service but it's run directly at the end of common boot stage. For this reason service inhibition script cannot be used and `K` runlevel comes in help.
-
 Runlevel `K` stage boot can be disabled typing: `nvram set anc_kscripts_disable=1`
 
 Runlevel `K` stage boot can be enabled typing: `nvram set anc_kscripts_disable=0`
