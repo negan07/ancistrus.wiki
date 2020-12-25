@@ -1,6 +1,7 @@
 This section treats scheduled cronjob events.
 
 **GUI**:
+
 Click `Cancel` to discard changes.
 
 Click `Show Crontab` to see the crontab list.
