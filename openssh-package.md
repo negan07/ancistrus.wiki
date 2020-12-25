@@ -28,7 +28,7 @@ Usage:
 
 Unix: `openssh-client (ssh @Debian)`
 
-Windows: `putty 0.70`
+Windows: `putty 0.70+`
 
 IOS: `Termius`, `Iterminal`
 
