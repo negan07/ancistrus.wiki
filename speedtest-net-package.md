@@ -68,6 +68,6 @@ Press `Speed Test` to run the test.
 ## **Use a specific Server**
 Specify a server ID number from one of the nearest available on the list.
 
-Type: `/tmp/speedtest -L` to show the nearest server list; then type: `/tmp/speedtest -s <servid_num>` .
+**GUI**: click `List Servers` then type the remote server **ID number** in the related text box then click `Speed Test` .
 
-**GUI**: click `List Servers` then type the server ID number in the related text box then click `Speed Test` .
+Type: `/tmp/speedtest -L` to show the nearest server list; then type: `/tmp/speedtest -s <servid_num>` .
