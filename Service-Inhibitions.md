@@ -96,4 +96,7 @@ Type: `rc_<service> disable` to disable a service.
 
 Type: `rc_<service> enable` to enable a service. 
 
-Example: to disable `show_mem_log` service that writes every hour the status of ram memory on router logging events, type: `rc_show_mem_log disable` .
+### Example
+To disable `show_mem_log` service that writes every hour the status of ram memory on router logging events, type: `rc_show_mem_log disable` .
+
+**GUI**: select `Inhibit Scheduled Show Mem Log` flag service then click the related `Apply` button.
