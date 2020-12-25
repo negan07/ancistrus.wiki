@@ -43,15 +43,19 @@ This script should be executed from web **GUI** accepting **EULA** & **Privacy**
 Type: `/tmp/speedtest -h` ( `speedtest-net.sh -h` ) to see all the parameters available.
 
 ## **Select Rate unit Speed per second**
-Select the Speed Rate unit of measurement, according with network performance:
+**GUI**: select the Speed Rate unit of measurement, according with network performance.
 
-**Decimal bits (Mbps)** auto-scaled prefix, **bits** per second ( option:`-a` )
+**Decimal bits (Mbps)** auto-scaled prefix, **bits** per second ( `/tmp/speedtest -a` )
 
-**Decimal bytes (MB/s)** auto-scaled prefix, **bytes** per second ( option: `-A` )
+**Decimal bytes (MB/s)** auto-scaled prefix, **bytes** per second ( `/tmp/speedtest -A` )
 
-**Binary bits (Mibps)** auto-scaled prefix, **bits** per second ( option: `-b` )
+**Binary bits (Mibps)** auto-scaled prefix, **bits** per second ( `/tmp/speedtest -b` )
 
-**Binary bytes (MiB/s)** auto-scaled prefix, **bytes** per second ( option: `-B` )
+**Binary bytes (MiB/s)** auto-scaled prefix, **bytes** per second ( `/tmp/speedtest -B` )
 
 ## **Use a specific Server**
-Specify a server ID number from one of the nearest available on the list (type: `/tmp/speedtest -L` ).
+Specify a server ID number from one of the nearest available on the list.
+
+Type: `/tmp/speedtest -L` to show the nearest server list; then type: `/tmp/speedtest -s <servid_num>` .
+
+**GUI**: click `List Servers` then type the server ID number in the related text box then click `Speed Test` .
