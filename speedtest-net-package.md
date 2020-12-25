@@ -36,6 +36,12 @@ It's recommended to run the test assuring the bandwidth is fully available (no u
 ## **Usage**
     speedtest-net.sh (<...> ... <...>)
 
+`Options (if present):`
+
+`<...>` parameters are optional and appended to the basic `speedtest` command & parameters. 
+
+Type: `/tmp/speedtest -h` ( `speedtest-net.sh -h` ) to see all the parameters available.
+
 ### **Web GUI**
 
 Accept both **EULA** & **Privacy** license agreements to enable settings and buttons. The choice will be stored after running `Speed Test` and until clicking: `Clean Files` .
@@ -47,12 +53,6 @@ Press `Clean Files` to remove downloaded binaries, certificates and license acce
 Press `List Servers` to show the ID list of the nearest servers available for testing.
 
 Press `Speed Test` to run the test.
-
-`Options (if present):`
-
-`<...>` parameters are optional and appended to the basic `speedtest` command & parameters. 
-
-Type: `/tmp/speedtest -h` ( `speedtest-net.sh -h` ) to see all the parameters available.
 
 ## **Select Rate unit Speed per second**
 **GUI**: select the Speed Rate unit of measurement, according with network performance.
