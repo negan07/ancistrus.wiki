@@ -29,12 +29,24 @@ License:
 
 The script downloads all the necessary files needed to execute `speedtest` and run it accepting **EULA** & **Privacy** license agreements if needed.
 
-All the files are downloaded into temporary ramfs and they are deleted after reboot or poweroff.
-
 This script should be executed from web **GUI** accepting **EULA** & **Privacy** license agreements on the related webpage.
+
+It's recommended to run the test assuring the bandwidth is fully available (no upload/download sessions in progress), with the less established wan connections possible, with wi-fi turned off on both bands, samba file sharing disabled, media server disabled, print server disabled and in general as much as possible service disabled to free the most available router internal resources to avoid test result perturbations.
 
 ## **Usage**
     speedtest-net.sh (<...> ... <...>)
+
+### **Web GUI**
+
+Accept both **EULA** & **Privacy** license agreements to enable settings and buttons. The choice will be stored after running `Speed Test` and until clicking: `Clean Files` .
+
+Press `Cancel` to discard changes.
+
+Press `Clean Files` to remove downloaded binaries, certificates and license acceptances from ramfs.
+
+Press `List Servers` to show the ID list of the nearest servers available for testing.
+
+Press `Speed Test` to run the test.
 
 `Options (if present):`
 
