@@ -40,16 +40,18 @@ This script should be executed from web **GUI** accepting **EULA** & **Privacy**
 
 `<...>` parameters are optional and appended to the basic `speedtest` command & parameters. 
 
-Type: `/tmp/speedtest -h` to see all the parameters available.
+Type: `/tmp/speedtest -h` ( `speedtest-net.sh -h` ) to see all the parameters available.
 
 ## **Select Rate unit Speed per second**
-**Decimal** auto-scaled prefix, **bits** per second:  **bps, kbps, Mbps, Gbps**
+Select the Speed Rate unit of measurement, according with network performance:
 
-**Decimal** auto-scaled prefix, **bytes** per second: **B/s, kB/s, MB/s, GB/s**
+**Decimal bits (Mbps)** auto-scaled prefix, **bits** per second ( option:`-a` )
 
-**Binary** auto-scaled prefix, **bits** per second:   **kibps, Mibps, Gibps**
+**Decimal bytes (MB/s)** auto-scaled prefix, **bytes** per second ( option: `-A` )
 
-**Binary** auto-scaled prefix, **bytes** per second:  **kiB/s, MiB/s, GiB/s**
+**Binary bits (Mibps)** auto-scaled prefix, **bits** per second ( option: `-b` )
+
+**Binary bytes (MiB/s)** auto-scaled prefix, **bytes** per second ( option: `-B` )
 
 ## **Use a specific Server**
 Specify a server ID number from one of the nearest available on the list (type: `/tmp/speedtest -L` ).
