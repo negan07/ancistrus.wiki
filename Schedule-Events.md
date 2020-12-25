@@ -4,7 +4,7 @@ This section treats scheduled cronjob events.
 
 Click `Cancel` to discard changes.
 
-Click `Show Crontab` to see the crontab list.
+Click `Show Crontab` to see the crontab table.
 
 ## **Add a personal cronjob trigger event**
 Create a new cronjob trigger event (usually a script or command to be run at a certain time).
