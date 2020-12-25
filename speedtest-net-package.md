@@ -31,7 +31,7 @@ The script downloads all the necessary files needed to execute `speedtest` and r
 
 This script should be executed from web **GUI** accepting **EULA** & **Privacy** license agreements on the related webpage.
 
-It's recommended to run the test assuring the bandwidth is fully available (no upload/download sessions in progress), with the less established wan connections possible, with wi-fi turned off on both bands, samba file sharing disabled, media server disabled, print server disabled and in general as much as possible service disabled to free the most available router internal resources to avoid test result perturbations.
+It's recommended to run the test assuring the bandwidth is fully available (no upload/download sessions in progress), with the less established wan connections possible, with wi-fi turned off on both bands, samba file sharing disabled, media server disabled, print server disabled and in general as much as possible service disabled to free the most available internal resources to avoid test result perturbations.
 
 ## **Usage**
     speedtest-net.sh (<...> ... <...>)
