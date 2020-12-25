@@ -8,6 +8,16 @@ Services available for disabling are:
 
     check_conn check_fw dnrd dnshj apple iserver ntp potcounter printk schedule show_mem_log syslogd xCloud led_ctrl printserver
 
+**GUI**:
+
+Press `Cancel` to discard changes.
+
+Select the related service to inhibit then press the related `Apply` button.
+
+De-select `Turn Telnet Daemon On` to inhibit telnet console service.
+
+Do the opposite to re-enable services.
+
 ### **check_conn**
 Connection checking: ping randomly remote host and so on to check if router is connected properly.
 
