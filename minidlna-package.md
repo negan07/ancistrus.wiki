@@ -38,4 +38,4 @@ Usage: `rc_minidlna < start restart startforced restartforced stop dbregen dbcle
 ## **Docs:** 
 [https://sourceforge.net/projects/minidlna/](https://sourceforge.net/projects/minidlna/)
 
-[https://wiki.archlinux.org/index.php/ReadyMedia/](https://wiki.archlinux.org/index.php/ReadyMedia/)
+[https://wiki.archlinux.org/index.php/ReadyMedia](https://wiki.archlinux.org/index.php/ReadyMedia)
