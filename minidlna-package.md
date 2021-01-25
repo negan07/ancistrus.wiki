@@ -36,4 +36,6 @@ Usage: `rc_minidlna < start restart startforced restartforced stop dbregen dbcle
 `media_server_paths (/mnt/shares)`
 
 ## **Docs:** 
-[https://www.smartmontools.org/](https://www.smartmontools.org/)
+[https://sourceforge.net/projects/minidlna/](https://sourceforge.net/projects/minidlna/)
+
+[https://wiki.archlinux.org/index.php/ReadyMedia/](https://wiki.archlinux.org/index.php/ReadyMedia/)
