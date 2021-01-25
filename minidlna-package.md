@@ -35,7 +35,35 @@ Usage: `rc_minidlna < start restart startforced restartforced stop dbregen dbcle
 
 `media_server_paths (/mnt/shares)`
 
-## **Docs:** 
-[https://sourceforge.net/projects/minidlna/](https://sourceforge.net/projects/minidlna/)
+## **Tested clients**
+`VLC Player (Android Pie, fireOS), webOS, Tizen, VIDAA, Smarthub)`
 
-[https://wiki.archlinux.org/index.php/ReadyMedia](https://wiki.archlinux.org/index.php/ReadyMedia)
+## **Docs:** 
+[**MINIDLNA**](http://minidlna.sourceforge.net/)
+
+[**Archlinux Wiki**](https://wiki.archlinux.org/index.php/ReadyMedia)
+
+# **Mediaserver MINIDLNA**
+Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal Plug & Play_) server, useful to connect media devices to router hdd storages.
+
+## **Minidlna**
+
+## **Dlna Server Port**
+
+## **Notify Interval**
+
+## **Automatic Content Scan**
+
+## **Strict DLNA Protocol**
+
+## **subtitles-support-on-unknown-clients**
+
+## **artwork-metadata-thumbnails**
+
+## **native-filenames**
+
+## **tivo-support**
+
+## **log-verbosity-level**
+
+## **select-media-directories**
