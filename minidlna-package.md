@@ -79,6 +79,12 @@ Click `Apply` to save settings, apply changes & restart minidlna mediaserver. (`
 Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal Plug & Play_) server, useful to connect media devices to router hdd storages.
 
 ## **Minidlna**
+**GUI**
+
+To enable **minidlna** mediaserver tick/untick **Enable DLNA Media Server** then click **Apply** .
+
+**Console**
+
 To Enable service type:
 
 `nvram set media_server_enable=1`
