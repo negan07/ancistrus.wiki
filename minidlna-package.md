@@ -8,7 +8,9 @@ Config files: `/etc/minidlna.conf` (generated at startup)
 
 GUI section: `Storage`
 
-Usage: `rc_minidlna < start restart startforced restartforced stop dbregen dbclear dbpurge showlog clearlog > (<debug>)`
+Usage:
+
+    rc_minidlna < start restart startforced restartforced stop dbregen dbclear dbpurge showlog clearlog > (<debug>)
 
 ## **Nvram variables:**
 `media_server_enable = 0|1 (0)`
@@ -36,7 +38,7 @@ Usage: `rc_minidlna < start restart startforced restartforced stop dbregen dbcle
 `media_server_paths (/mnt/shares)`
 
 ## **Tested clients**
-`VLC Player (Android Pie, fireOS), webOS, Tizen, VIDAA, Smarthub)`
+`VLC Player (Android Pie, fireOS), webOS, Tizen, VIDAA, Smarthub`
 
 ## **Docs:** 
 [**MINIDLNA**](http://minidlna.sourceforge.net/)
