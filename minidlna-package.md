@@ -19,7 +19,7 @@ Usage:
 
 `media_server_port = <1-65534> (8200)`
 
-`media_server_notify_int = 10|30|60|120|180|300|600|900|1800|3600 (30)`
+`media_server_notify_int = <10|30|60|120|180|300|600|900|1800|3600> (30)`
 
 `media_server_inotify = 0|1 (1)`
 
@@ -33,7 +33,7 @@ Usage:
 
 `tivo_enable = 0|1 (0)`
 
-`media_server_loglevel = off|fatal|error|warn|info|debug (info)`
+`media_server_loglevel = <off|fatal|error|warn|info|debug> (info)`
 
 `media_server_paths (/mnt/shares)`
 
