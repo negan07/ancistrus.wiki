@@ -8,9 +8,47 @@ Config files: `/etc/minidlna.conf` (generated at startup)
 
 GUI section: `Storage`
 
-Usage:
+## **Tested clients**
+`VLC Player (Android Pie, fireOS), webOS, Tizen, VIDAA, Smarthub`
 
-    rc_minidlna < start restart startforced restartforced stop dbregen dbclear dbpurge showlog clearlog > (<debug>)
+## **Docs:** 
+[**MINIDLNA**](http://minidlna.sourceforge.net/)
+
+[**Archlinux Wiki**](https://wiki.archlinux.org/index.php/ReadyMedia)
+
+## **Usage**:
+
+    rc_mediaserver < start restart startforced restartforced stop dbregen dbclear dbpurge showlog clearlog > (<debug>)
+
+**rc mediaserver start|restart|dbregen** - Stop, create minidlna config file and start **minidlna** mediaserver (if DLNA mediaserver is enabled). Used also to regenerate media database & artwork thumbnails.
+
+**rc mediaserver stop** - Stop media server.
+
+**rc mediaserver startforced|restartforced** - Stop and start minidlna anyway without checking `media_server_enable` nvram setting.
+
+**rc mediaserver dbclear** - Clear generated media database & artwork thumbnails.
+
+**rc mediaserver showlog** - Show media server log events file.
+
+**rc mediaserver clearlog** - Clear media server log events file.
+
+**rc mediaserver dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
+
+### **Debug**
+Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
+
+### **Web GUI Buttons**
+Click `Cancel` to discard changes.
+
+Click `Show Server Status` to display minidlna's own server status recap webpage (Stats, clients connected, open connections).
+
+Click `Show Log` to show media server log events file (`rc mediaserver showlog`).
+
+Click `Delete Log` to clear media server log events file (`rc mediaserver clearlog`).
+
+Click `Rescan Media Files` to regenerate media database & artwork thumbnails (`rc mediaserver dbregen`).
+
+Click `Apply` to save settings, apply changes & restart minidlna mediaserver. (`rc mediaserver start`)
 
 ## **Nvram variables:**
 `media_server_enable = 0|1 (0)`
@@ -37,18 +75,23 @@ Usage:
 
 `media_server_paths (/mnt/shares)`
 
-## **Tested clients**
-`VLC Player (Android Pie, fireOS), webOS, Tizen, VIDAA, Smarthub`
-
-## **Docs:** 
-[**MINIDLNA**](http://minidlna.sourceforge.net/)
-
-[**Archlinux Wiki**](https://wiki.archlinux.org/index.php/ReadyMedia)
-
 # **Mediaserver MINIDLNA**
 Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal Plug & Play_) server, useful to connect media devices to router hdd storages.
 
 ## **Minidlna**
+To Enable service type:
+
+`nvram set media_server_enable=1`
+
+Then restart daemon typing:
+
+`rc mediaserver start`
+
+To Disable service type:
+
+`nvram set media_server_enable=0`
+
+`rc mediaserver stop`
 
 ## **Dlna Server Port**
 
