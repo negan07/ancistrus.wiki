@@ -107,14 +107,14 @@ To Disable service type:
 
 ## **Strict DLNA Protocol**
 
-## **subtitles-support-on-unknown-clients**
+## **Subtitles support on unknown clients**
 
-## **artwork-metadata-thumbnails**
+## **Artwork metadata thumbnails**
 
-## **native-filenames**
+## **Native filenames**
 
-## **tivo-support**
+## **TiVo support**
 
-## **log-verbosity-level**
+## **Log verbosity level**
 
-## **select-media-directories**
+## **Select Media Directories**
