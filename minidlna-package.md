@@ -83,7 +83,7 @@ Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal 
 
 To enable **minidlna** mediaserver tick/untick **Enable DLNA Media Server** then click **Apply** .
 
-**Console**
+**CONSOLE**
 
 To Enable service type:
 
@@ -98,6 +98,8 @@ To Disable service type:
 `nvram set media_server_enable=0`
 
 `rc mediaserver stop`
+
+## **Media Server Name**
 
 ## **Dlna Server Port**
 
