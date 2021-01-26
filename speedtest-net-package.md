@@ -66,6 +66,8 @@ Press `Speed Test` to run the test.
 ## **Select Rate unit Speed per second**
 **GUI**: select the Speed Rate unit of measurement, according with network performance.
 
+**CONSOLE**:
+
 **Decimal bits (Mbps)** auto-scaled prefix, **bits** per second ( `/tmp/speedtest -a` )
 
 **Decimal bytes (MB/s)** auto-scaled prefix, **bytes** per second ( `/tmp/speedtest -A` )
@@ -79,4 +81,4 @@ Specify a server ID number from one of the nearest available on the list.
 
 **GUI**: click `List Servers` then type the remote server **ID number** in the related text box then click `Speed Test` .
 
-Type: `/tmp/speedtest -L` to show the nearest server list; then type: `/tmp/speedtest -s <servid_num>` .
+**CONSOLE**: type: `/tmp/speedtest -L` to show the nearest server list; then type: `/tmp/speedtest -s <servid_num>` .
