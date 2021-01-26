@@ -100,23 +100,56 @@ To Disable service type:
 `rc mediaserver stop`
 
 ## **Media Server Name**
+**GUI**
+
+**CONSOLE**
 
 ## **Dlna Server Port**
+**GUI**
+
+**CONSOLE**
 
 ## **Notify Interval**
+**GUI**
+
+**CONSOLE**
 
 ## **Automatic Content Scan**
+**GUI**
+
+**CONSOLE**
 
 ## **Strict DLNA Protocol**
+**GUI**
+
+**CONSOLE**
 
 ## **Subtitles support on unknown clients**
+**GUI**
+
+**CONSOLE**
 
 ## **Artwork metadata thumbnails**
+**GUI**
+
+**CONSOLE**
 
 ## **Native filenames**
+**GUI**
+
+**CONSOLE**
 
 ## **TiVo support**
+**GUI**
+
+**CONSOLE**
 
 ## **Log verbosity level**
+**GUI**
+
+**CONSOLE**
 
 ## **Select Media Directories**
+**GUI**
+
+**CONSOLE**
