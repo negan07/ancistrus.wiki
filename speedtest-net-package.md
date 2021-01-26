@@ -39,6 +39,7 @@ It's recommended to run the test assuring:
 * ftp server disabled (`rc ftpd stop`)
 * media server disabled (`rc mediaserver stop`)
 * print server disabled (`rc printserver stop`)
+
 and in general as much as possible services disabled to free the most available internal resources to avoid test result perturbations.
 
 ## **Usage**
