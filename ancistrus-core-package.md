@@ -192,10 +192,10 @@ Create a ruleset for an inbound ssh connection to the router (Note: **openssh pa
 
 Create the ruleset typing:
 
-`anc fw add ls tcp SSH 8222 22`
+`anc fw remote add ls SSH tcp 8222 22`
 
 Save rule with:
 
-`anc nvram add anc_fwup_opt "anc fw add ls tcp SSH 8222 22"`
+`anc nvram add anc_fwup_opt "anc fw remote add ls SSH tcp 8222 22"`
 
 `nvram commit`
