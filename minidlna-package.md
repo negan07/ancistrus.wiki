@@ -103,7 +103,7 @@ To Disable service type:
 Set this to customize the name that shows up on the DLNA clients.
 
 **GUI**
-Enter the desired DLNA server name on the related box then Click: `Apply`
+Enter the desired DLNA server name on the related `Media Server Name` box then Click: `Apply`
 
 **CONSOLE**
 To setup, for example, `OWNDLNASERVERNAME` as media server friendly name, type:
