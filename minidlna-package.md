@@ -100,9 +100,23 @@ To Disable service type:
 `rc mediaserver stop`
 
 ## **Media Server Name**
+Set this to customize the name that shows up on the DLNA clients.
+
 **GUI**
+Enter the desired DLNA server name on the related box then Click: `Apply`
 
 **CONSOLE**
+To setup, for example, `OWNDLNASERVERNAME` as media server friendly name, type:
+
+`nvram set media_server_name=OWNDLNASERVERNAME`
+
+`rc mediaserver start`
+
+Revert to default typing:
+
+`nvram unset media_server_name`
+
+`rc mediaserver start`
 
 ## **Dlna Server Port**
 **GUI**
