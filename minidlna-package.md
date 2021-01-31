@@ -103,9 +103,11 @@ To Disable service type:
 Set this to customize the name that shows up on the DLNA clients.
 
 **GUI**
+
 Enter the desired DLNA server name on the related `Media Server Name` box then Click: `Apply` .
 
 **CONSOLE**
+
 To setup, for example, `OWNDLNASERVERNAME` as media server friendly name, type:
 
 `nvram set media_server_name=OWNDLNASERVERNAME`
@@ -127,9 +129,11 @@ Port used for **HTTP** (descriptions, **SOAP**, media transfer) traffic.
 Note that changing this value from the default one may brings collateral effects on some clients.
 
 **GUI**
+
 Enter the `DLNA Server Port` then click: `Apply` .
 
 **CONSOLE**
+
 To change the server port type:
 
 `nvram set media_server_port=<1-65534>`
