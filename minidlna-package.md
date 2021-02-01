@@ -126,7 +126,7 @@ Apply modifications, typing:
 
 `rc mediaserver start`
 
-## **Dlna Server Port**
+## **DLNA Server Port**
 Port used for **HTTP** (descriptions, **SOAP**, media transfer) traffic.
 Note that changing this value from the default one may brings collateral effects on some clients.
 
