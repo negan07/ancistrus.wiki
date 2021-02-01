@@ -76,7 +76,7 @@ Click `Apply` to save settings, apply changes & restart minidlna mediaserver. (`
 `media_server_paths (/mnt/shares)`
 
 # **Mediaserver MINIDLNA**
-Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal Plug & Play_) server, useful to connect media devices to router hdd storages.
+Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal Plug & Play_) server, useful to connect media devices to router hdd storage.
 
 ## **Minidlna**
 **GUI**
@@ -98,6 +98,8 @@ To Disable service type:
 `nvram set media_server_enable=0`
 
 `rc mediaserver stop`
+
+# **Minidlna SETTINGS**
 
 ## **Media Server Name**
 Set this to customize the name that shows up on the DLNA clients.
