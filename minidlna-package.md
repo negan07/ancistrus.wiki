@@ -18,21 +18,25 @@ GUI section: `Storage`
 
 ## **Usage**:
 
-    rc_mediaserver < start restart startforced restartforced stop dbregen dbclear dbpurge showlog clearlog > (<debug>)
+    rc_mediaserver < start restart startforced restartforced startorig stop dbregen dbclear dbpurge showlog clearlog * > (<debug>)
 
 **rc mediaserver start|restart|dbregen** - Stop, create minidlna config file and start **minidlna** mediaserver (if DLNA mediaserver is enabled). Used also to regenerate media database & artwork thumbnails.
 
-**rc mediaserver stop** - Stop media server.
-
 **rc mediaserver startforced|restartforced** - Stop and start minidlna anyway without checking `media_server_enable` nvram setting.
 
+**rc mediaserver startorig** - Start minidlna with original settings.
+
+**rc mediaserver stop** - Stop media server.
+
 **rc mediaserver dbclear** - Clear generated media database & artwork thumbnails.
+
+**rc mediaserver dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
 
 **rc mediaserver showlog** - Show media server log events file.
 
 **rc mediaserver clearlog** - Clear media server log events file.
 
-**rc mediaserver dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
+**rc mediaserver *** - For original service parameters usage only.
 
 ### **Debug**
 Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
