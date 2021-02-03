@@ -83,7 +83,7 @@ Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal 
 ## **Minidlna**
 **GUI**
 
-To enable **minidlna** mediaserver tick/untick **Enable DLNA Media Server** then click **Apply** .
+To enable **minidlna** mediaserver tick/untick **Enable DLNA Media Server** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -108,7 +108,7 @@ Set this to customize the name that shows up on the DLNA clients.
 
 **GUI**
 
-Enter the desired DLNA server name on the related `Media Server Name` box then Click: `Apply` .
+Enter the desired DLNA server name on the related `Media Server Name` box then Click: `Apply/Regen` .
 
 **CONSOLE**
 
@@ -134,7 +134,7 @@ Note that changing this value from the default one may brings collateral effects
 
 **GUI**
 
-Enter the `DLNA Server Port` then click: `Apply` .
+Enter the `DLNA Server Port` then click: `Apply/Regen` .
 
 **CONSOLE**
 
@@ -155,51 +155,211 @@ Apply modifications, typing:
 `rc mediaserver start`
 
 ## **Notify Interval**
+Setup time interval between 2 DLNA notify server announcements on the LAN network. 
+Enlarging this interval may reduce network traffic, but increases clients discovering delay.
+
 **GUI**
 
+Select the desired `Notify Interval` then click: `Apply/Regen` .
+
 **CONSOLE**
+
+To change the notify interval type:
+
+`nvram set media_server_notify_int=XXX`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+Revert to default typing:
+
+`nvram unset media_server_notify_int`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Max Connections Number**
+Specify maximum number of simultaneous connections. 
+Note that many clients may open several simultaneous connections while streaming.
+
 **GUI**
 
+Select the desired `Max Number of Simultaneous Connections` then click: `Apply/Regen` .
+
 **CONSOLE**
+
+To change the max connection number type:
+
+`nvram set media_server_max_connections=<10 - 4096>`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+Revert to default typing:
+
+`nvram unset media_server_max_connections`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Automatic Content Scan**
+Set this to enable/disable inotify monitoring of the files under Media Directories to automatically discover new files.
+
 **GUI**
 
+To enable Auto Content Scan tick/untick **Automatic Content Scan on New Additions** then click **Apply/Regen** .
+
 **CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_inotify=1`
+
+To Disable service type:
+
+`nvram set media_server_inotify=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Strict DLNA Protocol**
+
+
 **GUI**
 
+To enable  **** then click **Apply/Regen** .
+
 **CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_=1`
+
+To Disable service type:
+
+`nvram set media_server_=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Subtitles support on unknown clients**
+
+
 **GUI**
 
+To enable  **** then click **Apply/Regen** .
+
 **CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_=1`
+
+To Disable service type:
+
+`nvram set media_server_=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Artwork metadata thumbnails**
+
+
 **GUI**
 
+To enable  tick/untick **** then click **Apply/Regen** .
+
 **CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_=1`
+
+To Disable service type:
+
+`nvram set media_server_=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Native filenames**
+
+
 **GUI**
 
+To enable  tick/untick **** then click **Apply/Regen** .
+
 **CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_=1`
+
+To Disable service type:
+
+`nvram set media_server_=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **TiVo support**
+Set this to enable/disable support for streaming .jpg and .mp3 files to a **TiVo** supporting Home Media Option (**HMO**).
+
 **GUI**
 
+To enable  tick/untick **TiVo support** then click **Apply/Regen** .
+
 **CONSOLE**
+
+To Enable service type:
+
+`nvram set tivo_enable=1`
+
+To Disable service type:
+
+`nvram set tivo_enable=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
 
 ## **Log verbosity level**
+Set this to change the verbosity of the information that is logged: `off`, fatal`, `error`, `warn`, `info`, `debug` .
+Note that `debug` level results very pedantic and can keep 'always on' the storage devices involved.
+
 **GUI**
+Select the desired `Log Verbosity Level` then click: `Apply/Regen` .
 
 **CONSOLE**
 
+To change the Log Verbosity Level type:
+
+`nvram set media_server_loglevel=<off|fatal|error|warn|info|debug>`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+Revert to default typing:
+
+`nvram unset media_server_loglevel`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
 ## **Select Media Directories**
+
+
 **GUI**
 
 **CONSOLE**
