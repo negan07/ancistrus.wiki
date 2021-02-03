@@ -36,7 +36,7 @@ GUI section: `Storage`
 
 **rc mediaserver clearlog** - Clear media server log events file.
 
-**rc mediaserver *** - For original service parameters usage only.
+**rc mediaserver '*' ** - For original service parameters usage only.
 
 ### **Debug**
 Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
@@ -44,15 +44,13 @@ Run **minidlna** in foreground mode showing all pedantic messages on console scr
 ### **Web GUI Buttons**
 Click `Cancel` to discard changes.
 
-Click `Show Server Status` to display minidlna's own server status recap webpage (Stats, clients connected, open connections).
+Click `Show Status` to display minidlna's own server status recap webpage (stats, clients connected, open connections).
 
 Click `Show Log` to show media server log events file (`rc mediaserver showlog`).
 
 Click `Delete Log` to clear media server log events file (`rc mediaserver clearlog`).
 
-Click `Rescan Media Files` to regenerate media database & artwork thumbnails (`rc mediaserver dbregen`).
-
-Click `Apply` to save settings, apply changes & restart minidlna mediaserver. (`rc mediaserver start`)
+Click `Apply/Regen` to save settings, apply changes & restart minidlna mediaserver / regenerate media database & artwork thumbnails. (`rc mediaserver start`)
 
 ## **Nvram variables:**
 `media_server_enable = 0|1 (0)`
