@@ -157,6 +157,11 @@ Apply modifications, typing:
 
 **CONSOLE**
 
+## **Max Connections Number**
+**GUI**
+
+**CONSOLE**
+
 ## **Automatic Content Scan**
 **GUI**
 
