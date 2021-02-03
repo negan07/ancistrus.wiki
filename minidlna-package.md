@@ -36,7 +36,7 @@ GUI section: `Storage`
 
 **rc mediaserver clearlog** - Clear media server log events file.
 
-**rc mediaserver '*' ** - For original service parameters usage only.
+**rc mediaserver '*'** - For original service parameters usage only.
 
 ### **Debug**
 Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
