@@ -373,8 +373,27 @@ Apply modifications, typing:
 `rc mediaserver start`
 
 ## **Select Media Directories**
-
+Path to the directories containing the media files **Minidlna** should share. Use this option multiple times to share more than one directory. If no directories are selected, all the shared device contents of any category (`Audio`, `Video`, `Pictures`) will be included (`/mnt/shares`=root shared dir).
 
 **GUI**
+
+**Add Media Dir**
+Click: `Add Media Dir` to open a new browser window frameset browsing into the shared device dir folders. 
+
+Select the desired one clicking on the related carpet-icon. Move to **Parent Directory** to return back to the previous tree level (see: **Current Folder** box content above), click on the top left carpet-icon to return to the root dir level (`/mnt/shares/`). Only one dir tree can be selected at a time. Note that a dir selection will include all its subsequent tree hierarchy (subdirs). 
+
+Once selected the desired media dir tree, select the specific media type content to share (`Audio`, `Video`, `Pictures`). Note that more than one content at a time can be selected. Click: `All Media` to include all the media type content.
+
+Click: `Apply` to add the **Current Folder** dir tree selected returning back to **Minidlna** main webpage.
+
+**Remove Media Dir**
+Select the media dir to remove from the **Media Directories** table then click: `Remove Media Dir`.
+
+Note that each dir's media type contents shared cannot be modified from the table direcly: to change media content of a media dir, add the same media dir with new media types then remove the older.
+
+**Clear Media List**
+Click: `Clear Media List` to remove all singular media dirs tree list reverting to default root dir level sharing condition (`/mnt/shares`).
+
+Click: `Apply/Regen` to apply all the above modifications restarting the **DLNA** server.
 
 **CONSOLE**
