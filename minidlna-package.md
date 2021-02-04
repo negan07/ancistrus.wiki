@@ -379,6 +379,8 @@ Path to the directories containing the media files **Minidlna** should share. Us
 
 The **Media Directiories** table includes all the media dirs tree selected with related selected read only media type contents.
 
+Note that each dir's media type contents shared cannot be modified from the table direcly: to change media content of a media dir, add the same media dir with new media types then remove the older.
+
 **Add Media Dir**
 
 Click: `Add Media Dir` to open a new browser window frameset browsing into the shared device dir folders. 
@@ -392,8 +394,6 @@ Click: `Apply` to add the **Current Folder** dir tree selected returning back to
 **Remove Media Dir**
 
 Select the media dir to remove from the **Media Directories** table then click: `Remove Media Dir`.
-
-Note that each dir's media type contents shared cannot be modified from the table direcly: to change media content of a media dir, add the same media dir with new media types then remove the older.
 
 **Clear Media List**
 
