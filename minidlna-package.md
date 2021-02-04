@@ -466,18 +466,22 @@ Repeat the syntax for the other media dirs if needed, then save the settings to 
 Then restart **DLNA** server, typing: `rc mediaserver start` .
 
 **Examples**:
+
+Show the media dirs list with:
+
 `anc nvtotxt media_server_paths`
 
 Output as follows:
 
 `V,/mnt/shares/U/January`
+
 `/mnt/shares/U/December`
 
-to delete `V,/mnt/shares/U/January`, type: 
+To delete `V,/mnt/shares/U/January`, type: 
 
 `anc nvram delete media_server_paths V,/mnt/shares/U/January`
 
-to delete `/mnt/shares/U/December`, type: 
+To delete `/mnt/shares/U/December`, type: 
 
 `anc nvram delete media_server_paths /mnt/shares/U/December`
 
