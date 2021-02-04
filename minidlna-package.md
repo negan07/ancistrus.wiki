@@ -83,7 +83,7 @@ Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal 
 ## **Minidlna**
 **GUI**
 
-To enable **minidlna** mediaserver tick/untick **Enable DLNA Media Server** then click **Apply/Regen** .
+To enable and run **Minidlna** mediaserver tick/untick **Enable DLNA Media Server** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -102,6 +102,17 @@ To Disable service type:
 `rc mediaserver stop`
 
 # **Minidlna SETTINGS**
+**Minidlna** includes many settings read from `/etc/minidlna.conf` created on startup. The web **GUI** includes a selection & simplification of the mandatory & most important ones.
+
+Some of them, achieving better tuning usage, have been added from **Patches** & **Merge Requests** taken from the Sourceforge main webpage
+
+For further readings:
+
+[**MINIDLNA Patches**](https://sourceforge.net/p/minidlna/patches/)
+
+[**MINIDLNA Merge Requests**](https://sourceforge.net/p/minidlna/git/merge-requests/)
+
+[**MINIDLNA's Ubuntu Manpage**](http://manpages.ubuntu.com/manpages/bionic/man5/minidlna.conf.5.html/)
 
 ## **Media Server Name**
 Set this to customize the name that shows up on the DLNA clients.
