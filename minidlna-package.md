@@ -337,6 +337,7 @@ Set this to change the verbosity of the information that is logged: `off`, fatal
 Note that `debug` level results very pedantic and can keep 'always on' the storage devices involved.
 
 **GUI**
+
 Select the desired `Log Verbosity Level` then click: `Apply/Regen` .
 
 **CONSOLE**
