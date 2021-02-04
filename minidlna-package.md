@@ -114,7 +114,7 @@ For further readings:
 
 [**MINIDLNA Merge Requests**](https://sourceforge.net/p/minidlna/git/merge-requests/)
 
-[**MINIDLNA's Ubuntu Manpage**](http://manpages.ubuntu.com/manpages/bionic/man5/minidlna.conf.5.html/)
+[**MINIDLNA's Ubuntu Manpage**](http://manpages.ubuntu.com/manpages/bionic/man5/minidlna.conf.5.html)
 
 ## **Media Server Name**
 Set this to customize the name that shows up on the DLNA clients.
