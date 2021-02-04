@@ -333,7 +333,7 @@ Apply modifications, typing:
 `rc mediaserver start`
 
 ## **Log verbosity level**
-Set this to change the verbosity of the information that is logged: `off`, fatal`, `error`, `warn`, `info`, `debug` .
+Set this to change the verbosity of the information that is logged: `off`, `fatal`, `error`, `warn`, `info`, `debug` .
 Note that `debug` level results very pedantic and can keep 'always on' the storage devices involved.
 
 **GUI**
