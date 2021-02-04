@@ -228,84 +228,84 @@ Apply modifications, typing:
 `rc mediaserver start`
 
 ## **Strict DLNA Protocol**
-
+Set this to strictly adhere to **DLNA** standards. This will allow server-side downscaling of very large **JPEG** images, which may hurt **JPEG** serving performance on some **DLNA** products. Generally there's no need to activate this.
 
 **GUI**
 
-To enable  **** then click **Apply/Regen** .
+To enable Strict DLNA protocol tick/untick **Strict DLNA Protocol** then click **Apply/Regen** .
 
 **CONSOLE**
 
 To Enable service type:
 
-`nvram set media_server_=1`
+`nvram set media_server_strictdlna=1`
 
 To Disable service type:
 
-`nvram set media_server_=0`
+`nvram set media_server_strictdlna=0`
 
 Apply modifications, typing:
 
 `rc mediaserver start`
 
 ## **Subtitles support on unknown clients**
-
+Set this to enable/disable subtitle support on unknown or generic clients. In case of troubles with subtitles viewing, disable it.
 
 **GUI**
 
-To enable  **** then click **Apply/Regen** .
+To enable subtitle support on unknown clients tick/untick **Subtitle Support on Unknown Clients** then click **Apply/Regen** .
 
 **CONSOLE**
 
 To Enable service type:
 
-`nvram set media_server_=1`
+`nvram set media_server_subtitles=1`
 
 To Disable service type:
 
-`nvram set media_server_=0`
+`nvram set media_server_subtitles=0`
 
 Apply modifications, typing:
 
 `rc mediaserver start`
 
 ## **Artwork metadata thumbnails**
-
+Set this to enable/disable sending artwork **thumbnails** from file's metadata. In case of troubles with metadata thumbnails viewing, disable it.
 
 **GUI**
 
-To enable  tick/untick **** then click **Apply/Regen** .
+To enable metadata **thumbnails** tick/untick **Artwork Metadata Thumbnails** then click **Apply/Regen** .
 
 **CONSOLE**
 
 To Enable service type:
 
-`nvram set media_server_=1`
+`nvram set media_server_thumbnails=1`
 
 To Disable service type:
 
-`nvram set media_server_=0`
+`nvram set media_server_thumbnails=0`
 
 Apply modifications, typing:
 
 `rc mediaserver start`
 
 ## **Native filenames**
-
+Set this to only consider real own filename in place of metadata one when naming it in database. Disable it to use metadata name in place of real one.
 
 **GUI**
 
-To enable  tick/untick **** then click **Apply/Regen** .
+To enable native filenames tick/untick **Native Filenames** then click **Apply/Regen** .
 
 **CONSOLE**
 
 To Enable service type:
 
-`nvram set media_server_=1`
+`nvram set media_server_only_filenames=1`
 
 To Disable service type:
 
-`nvram set media_server_=0`
+`nvram set media_server_only_filenames=0`
 
 Apply modifications, typing:
 
@@ -316,7 +316,7 @@ Set this to enable/disable support for streaming .jpg and .mp3 files to a **TiVo
 
 **GUI**
 
-To enable  tick/untick **TiVo support** then click **Apply/Regen** .
+To enable **TiVo** tick/untick **TiVo support** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -334,6 +334,7 @@ Apply modifications, typing:
 
 ## **Log verbosity level**
 Set this to change the verbosity of the information that is logged: `off`, `fatal`, `error`, `warn`, `info`, `debug` .
+
 Note that `debug` level results very pedantic and can keep 'always on' the storage devices involved.
 
 **GUI**
