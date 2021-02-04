@@ -61,6 +61,8 @@ Click `Apply/Regen` to save settings, apply changes & restart minidlna mediaserv
 
 `media_server_notify_int = <10|30|60|120|180|300|600|900|1800|3600> (30)`
 
+`media_server_max_connections = <10|30|50|128|256|512|1024|2048|4096> (50)`
+
 `media_server_inotify = 0|1 (1)`
 
 `media_server_strictdlna = 0|1 (0)`
