@@ -404,3 +404,57 @@ Click: `Clear Media List` to remove all singular media dirs tree list reverting 
 Click: `Apply/Regen` to apply all the above modifications restarting the **DLNA** server.
 
 **CONSOLE**
+
+**Add Media Dir**
+
+To restrict a path to one specific media type (`A`=Audio, `V`=Video, `P`=Pictures), syntax is the following: 
+
+`anc nvram add` `A`|`V`|`P` + `,` + `/mnt/shares/<VOLUME>/<shared_media_dir_absolute_path>`
+
+Note that for each media dir path the media types can be combined together (`AV`, `VP`, `AP`, ...)
+
+Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit`
+
+Restart the **DLNA** server typing: `rc mediaserver start`
+
+**Examples**: 
+
+to only add the video files included into `/mnt/shares/U/multimedia` , type:
+
+`anc nvram add media_server_paths V,/mnt/shares/U/multimedia`
+
+to only add the music files included into `/mnt/shares/U/multimedia` , type:
+
+`anc nvram add media_server_paths A,/mnt/shares/U/multimedia`
+
+to only add the picture files included into `/mnt/shares/U/multimedia` , type:
+
+`anc nvram add media_server_paths P,/mnt/shares/U/multimedia`
+
+to only add the audio & video files included into `/mnt/shares/U/multimedia` , type:
+
+`anc nvram add media_server_paths AP,/mnt/shares/U/multimedia`
+
+to only add the video & picture files included into `/mnt/shares/U/multimedia` , type:
+
+`anc nvram add media_server_paths VP,/mnt/shares/U/multimedia`
+
+to add all the media files included into `/mnt/shares/U/multimedia` , type:
+
+`anc nvram add media_server_paths /mnt/shares/U/multimedia`
+
+**Remove Media Dir**
+
+
+
+Remove a media dir path typing:
+
+Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit`
+
+Apply modifications, typing: `rc mediaserver start`
+
+**Clear Media List**
+
+Revert to default (all storage devices shared paths: `/mnt/shares`) typing: `nvram unset media_server_paths`
+
+Apply modifications, typing: `rc mediaserver start`
