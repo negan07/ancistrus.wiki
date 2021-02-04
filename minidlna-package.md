@@ -376,6 +376,7 @@ Apply modifications, typing:
 Path to the directories containing the media files **Minidlna** should share. Use this option multiple times to share more than one directory. If no directories are selected, all the shared device contents of any category (`Audio`, `Video`, `Pictures`) will be included (`/mnt/shares`=root shared dir).
 
 **GUI**
+
 The **Media Directiories** table includes all the media dirs tree selected with related selected read only media type contents.
 
 **Add Media Dir**
