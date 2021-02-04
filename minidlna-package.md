@@ -224,7 +224,7 @@ Set this to enable/disable inotify monitoring of the files under `Media Director
 
 **GUI**
 
-To enable Auto Content Scan tick/untick **Automatic Content Scan on New Additions** then click **Apply/Regen** .
+To enable/disable Auto Content Scan tick/untick **Automatic Content Scan on New Additions** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -245,7 +245,7 @@ Set this to strictly adhere to **DLNA** standards. This will allow server-side d
 
 **GUI**
 
-To enable Strict DLNA protocol tick/untick **Strict DLNA Protocol** then click **Apply/Regen** .
+To enable/disable Strict DLNA protocol tick/untick **Strict DLNA Protocol** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -266,7 +266,7 @@ Set this to enable/disable subtitle support on unknown or generic clients. In ca
 
 **GUI**
 
-To enable subtitle support on unknown clients tick/untick **Subtitle Support on Unknown Clients** then click **Apply/Regen** .
+To enable/disable subtitle support on unknown clients tick/untick **Subtitle Support on Unknown Clients** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -287,7 +287,7 @@ Set this to enable/disable sending artwork **thumbnails** from file's metadata. 
 
 **GUI**
 
-To enable metadata **thumbnails** tick/untick **Artwork Metadata Thumbnails** then click **Apply/Regen** .
+To enable/disable metadata **thumbnails** tick/untick **Artwork Metadata Thumbnails** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -308,7 +308,7 @@ Set this to only consider real own filename in place of metadata one when naming
 
 **GUI**
 
-To enable native filenames tick/untick **Native Filenames** then click **Apply/Regen** .
+To enable/disable native filenames tick/untick **Native Filenames** then click **Apply/Regen** .
 
 **CONSOLE**
 
@@ -329,7 +329,7 @@ Set this to enable/disable support for streaming .jpg and .mp3 files to a **TiVo
 
 **GUI**
 
-To enable **TiVo** tick/untick **TiVo support** then click **Apply/Regen** .
+To enable/disable **TiVo** tick/untick **TiVo support** then click **Apply/Regen** .
 
 **CONSOLE**
 
