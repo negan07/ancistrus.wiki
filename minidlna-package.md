@@ -373,7 +373,7 @@ Apply modifications, typing:
 `rc mediaserver start`
 
 ## **Select Media Directories**
-Path to the directories containing the media files **Minidlna** should share. Use this option multiple times to share more than one directory. If no directories are selected, all the shared device contents of any category (`Audio`, `Video`, `Pictures`) will be included (`/mnt/shares`=root shared dir).
+Path to the directories containing the media files **Minidlna** should share. Use this option multiple times to share more than one directory. If no directories are selected, all the shared device contents of any category (`Audio`, `Video`, `Pictures`) will be included (`/mnt/shares` = root shared dir).
 
 **GUI**
 
