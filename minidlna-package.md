@@ -395,9 +395,13 @@ Click: `Apply` to add the **Current Folder** dir tree selected returning back to
 
 Select the media dir to remove from the **Media Directories** table then click: `Remove Media Dir`.
 
+Note that _no physical files/dirs are being removed from the storage devices using this procedure_.
+
 **Clear Media List**
 
 Click: `Clear Media List` to remove all singular media dirs tree list reverting to default root dir level sharing condition (`/mnt/shares`).
+
+Note that _no physical files/dirs are being removed from the storage devices using this procedure_.
 
 **Applying Modifications**
 
@@ -419,42 +423,50 @@ Restart the **DLNA** server typing: `rc mediaserver start`
 
 **Examples**: 
 
-to only add the video files included into `/mnt/shares/U/multimedia` , type:
+to only add the video files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths V,/mnt/shares/U/multimedia`
 
-`anc nvram add media_server_paths V,/mnt/shares/U/multimedia`
+to only add the music files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths A,/mnt/shares/U/multimedia`
 
-to only add the music files included into `/mnt/shares/U/multimedia` , type:
+to only add the picture files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths P,/mnt/shares/U/multimedia`
 
-`anc nvram add media_server_paths A,/mnt/shares/U/multimedia`
+to only add the audio & video files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths AP,/mnt/shares/U/multimedia`
 
-to only add the picture files included into `/mnt/shares/U/multimedia` , type:
+to only add the video & picture files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths VP,/mnt/shares/U/multimedia`
 
-`anc nvram add media_server_paths P,/mnt/shares/U/multimedia`
+to add all the media files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths /mnt/shares/U/multimedia`
 
-to only add the audio & video files included into `/mnt/shares/U/multimedia` , type:
+Save the settings to `nvram `partition typing: `nvram commit` then restart **DLNA** server, typing: `rc mediaserver start` .
 
-`anc nvram add media_server_paths AP,/mnt/shares/U/multimedia`
+**Delete Media Dir**
 
-to only add the video & picture files included into `/mnt/shares/U/multimedia` , type:
+Show the previously stored media server paths list typing: `anc nvtotxt media_server_paths`
 
-`anc nvram add media_server_paths VP,/mnt/shares/U/multimedia`
+Select one of the entire line showed above (related to the media dir to remove) then delete the media dir path typing: `anc nvram delete media_server_paths <MEDIADIRLINE>`
 
-to add all the media files included into `/mnt/shares/U/multimedia` , type:
-
-`anc nvram add media_server_paths /mnt/shares/U/multimedia`
-
-**Remove Media Dir**
-
-
-
-Remove a media dir path typing:
+Note that _no physical files/dirs are being removed from the storage devices using this procedure_.
 
 Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit`
 
-Apply modifications, typing: `rc mediaserver start`
+Then restart **DLNA** server, typing: `rc mediaserver start` .
+
+**Examples**:
+`anc nvtotxt media_server_paths`
+
+Output as follows:
+
+`V,/mnt/shares/U/January`
+`/mnt/shares/U/December`
+
+to delete `V,/mnt/shares/U/January`, type: anc nvram delete media_server_paths V,/mnt/shares/U/January`
+
+to delete `/mnt/shares/U/December`, type: anc nvram delete media_server_paths /mnt/shares/U/December`
+
+Save the settings to `nvram `partition typing: `nvram commit` then restart **DLNA** server, typing: `rc mediaserver start` .
 
 **Clear Media List**
 
-Revert to default (all storage devices shared paths: `/mnt/shares`) typing: `nvram unset media_server_paths`
+Revert to default (all storage devices shared paths: `/mnt/shares`) typing: `nvram unset media_server_paths` .
 
-Apply modifications, typing: `rc mediaserver start`
+Note that _no physical files/dirs are being removed from the storage devices using this procedure_.
+
+Restart **DLNA** server, typing: `rc mediaserver start` .
