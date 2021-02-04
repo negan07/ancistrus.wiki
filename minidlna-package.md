@@ -179,7 +179,7 @@ Select the desired `Notify Interval` then click: `Apply/Regen` .
 
 To change the notify interval type:
 
-`nvram set media_server_notify_int=<10|30|60|120|180|300|600|900|1800|3600>`
+`nvram set media_server_notify_int=<10 - 3600>`
 
 Apply modifications, typing:
 
@@ -220,7 +220,7 @@ Apply modifications, typing:
 `rc mediaserver start`
 
 ## **Automatic Content Scan**
-Set this to enable/disable inotify monitoring of the files under Media Directories to automatically discover new files.
+Set this to enable/disable inotify monitoring of the files under `Media Directories` to automatically discover new files.
 
 **GUI**
 
