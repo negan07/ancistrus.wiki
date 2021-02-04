@@ -419,33 +419,49 @@ Note that for each media dir path the media types can be combined together (`AV`
 
 Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit`
 
-Restart the **DLNA** server typing: `rc mediaserver start`
+Restart the **DLNA** server typing: `rc mediaserver start` .
 
 **Examples**: 
 
-to only add the video files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths V,/mnt/shares/U/multimedia`
+to only add the video files included into `/mnt/shares/U/multimedia` , type: 
 
-to only add the music files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths A,/mnt/shares/U/multimedia`
+`anc nvram add media_server_paths V,/mnt/shares/U/multimedia`
 
-to only add the picture files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths P,/mnt/shares/U/multimedia`
+to only add the music files included into `/mnt/shares/U/multimedia` , type: 
 
-to only add the audio & video files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths AP,/mnt/shares/U/multimedia`
+`anc nvram add media_server_paths A,/mnt/shares/U/multimedia`
 
-to only add the video & picture files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths VP,/mnt/shares/U/multimedia`
+to only add the picture files included into `/mnt/shares/U/multimedia` , type: 
 
-to add all the media files included into `/mnt/shares/U/multimedia` , type: `anc nvram add media_server_paths /mnt/shares/U/multimedia`
+`anc nvram add media_server_paths P,/mnt/shares/U/multimedia`
 
-Save the settings to `nvram `partition typing: `nvram commit` then restart **DLNA** server, typing: `rc mediaserver start` .
+to only add the audio & video files included into `/mnt/shares/U/multimedia` , type: 
+
+`anc nvram add media_server_paths AP,/mnt/shares/U/multimedia`
+
+to only add the video & picture files included into `/mnt/shares/U/multimedia` , type: 
+
+`anc nvram add media_server_paths VP,/mnt/shares/U/multimedia`
+
+to add all the media files included into `/mnt/shares/U/multimedia` , type: 
+
+`anc nvram add media_server_paths /mnt/shares/U/multimedia`
+
+Save the settings to `nvram `partition typing: `nvram commit` .
+
+Then restart **DLNA** server, typing: `rc mediaserver start` .
 
 **Delete Media Dir**
 
 Show the previously stored media server paths list typing: `anc nvtotxt media_server_paths`
 
-Select one of the entire line showed above (related to the media dir to remove) then delete the media dir path typing: `anc nvram delete media_server_paths <MEDIADIRLINE>`
+Select one of the entire line showed above (related to the media dir to remove) then delete the media dir path typing: 
+
+`anc nvram delete media_server_paths <MEDIADIRLINE>`
 
 Note that _no physical files/dirs are being removed from the storage devices using this procedure_.
 
-Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit`
+Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit` .
 
 Then restart **DLNA** server, typing: `rc mediaserver start` .
 
@@ -457,11 +473,17 @@ Output as follows:
 `V,/mnt/shares/U/January`
 `/mnt/shares/U/December`
 
-to delete `V,/mnt/shares/U/January`, type: anc nvram delete media_server_paths V,/mnt/shares/U/January`
+to delete `V,/mnt/shares/U/January`, type: 
 
-to delete `/mnt/shares/U/December`, type: anc nvram delete media_server_paths /mnt/shares/U/December`
+`anc nvram delete media_server_paths V,/mnt/shares/U/January`
 
-Save the settings to `nvram `partition typing: `nvram commit` then restart **DLNA** server, typing: `rc mediaserver start` .
+to delete `/mnt/shares/U/December`, type: 
+
+`anc nvram delete media_server_paths /mnt/shares/U/December`
+
+Save the settings to `nvram `partition typing: `nvram commit` .
+
+Then restart **DLNA** server, typing: `rc mediaserver start` .
 
 **Clear Media List**
 
