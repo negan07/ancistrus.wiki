@@ -40,11 +40,11 @@ If called without parameters, default values will be used.
 **GUI Click: _Regenerate PEM_** .
 
 ## **Download Nvram Settings**
-Download full raw `/tmp/nvram` file settings. 
+Download full raw `/tmp/nvram` file settings into a binary `nvram.zip` archive. 
 
-Note that this form differs from the original [**Backup Settings**](http://192.168.0.1/BAK_backup.htm&todo=cfg_init) web gui page because the obtained file is not parsed as text and contains also the additional packages project settings.
+Note that this form differs from the original [**Backup Settings**](http://192.168.0.1/BAK_backup.htm&todo=cfg_init) web gui page because, once extracted from the `.zip` archive, the obtained file is not parsed as text and contains also the additional packages project settings.
 
 The obtained `nvram` file cannot be read/edited with a normal text viewer but only through an hex-editor or with router's `nvram show` command.
 
 ## **Restore Nvram Settings**
-Restore a previously saved `nvram` settings file. File must be named `nvram` . Note that no file content check is made.
+Restore a previously saved `nvram` settings file. File must be named `nvram` not archived/compressed & not encrypted. Note that no file content check is made.
