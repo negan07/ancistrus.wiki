@@ -121,7 +121,7 @@ Set this to customize the name that shows up on the DLNA clients.
 
 **GUI**
 
-Enter the desired DLNA server name on the related `Media Server Name` box then Click: `Apply/Regen` .
+Enter the desired DLNA server name on the related `Media Server Name` box then click: `Apply/Regen` .
 
 **CONSOLE**
 
