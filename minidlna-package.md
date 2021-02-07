@@ -106,7 +106,7 @@ To Disable service type:
 # **Minidlna SETTINGS**
 **Minidlna** includes many settings read from `/etc/minidlna.conf` created at startup. The web **GUI** includes a selection & simplification of the mandatory & most important ones.
 
-Some of them, achieving better tuning usage, have been added from **Patches** & **Merge Requests** taken from the Sourceforge main webpage
+Some of them, achieving better tuning usage, have been added from **Patches** & **Merge Requests** taken from the Sourceforge main webpage.
 
 For further readings:
 
