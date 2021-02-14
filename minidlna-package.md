@@ -73,6 +73,8 @@ Click `Apply/Regen` to save settings, apply changes & restart minidlna mediaserv
 
 `media_server_only_filenames = 0|1 (0)`
 
+`media_server_live_browsing = 0|1 (0)`
+
 `tivo_enable = 0|1 (0)`
 
 `media_server_loglevel = <off|fatal|error|warn|info|debug> (info)`
@@ -298,6 +300,29 @@ To Enable service type:
 To Disable service type:
 
 `nvram set media_server_thumbnails=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+## **Live browsing files under Media dir**
+Set this to enable live browsing of the files under current media dir while using a **DLNA** client. This means that every time a client is listening a dir the database is being updated. Disabling this option, the database will always contain the latest browsed results only.
+
+This option is particularly useful when the client caches all the exchanges (like **VLC Player**), because the client restart is not needed to start live-browsing again. The expense is a little bit raise of overhead cpu load while browsing media dirs with clients.
+
+**GUI**
+
+To enable/disable **Live Browsing** tick/untick **Live Browsing Files under Media Dir** then click **Apply/Regen** .
+
+**CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_live_browsing=1`
+
+To Disable service type:
+
+`nvram set media_server_live_browsing=0`
 
 Apply modifications, typing:
 
