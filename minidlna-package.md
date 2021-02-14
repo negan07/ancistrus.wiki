@@ -305,6 +305,27 @@ Apply modifications, typing:
 
 `rc mediaserver start`
 
+## **Native filenames**
+Set this to only consider real own filename in place of metadata one when naming it in database. Disable it to use metadata name in place of real one.
+
+**GUI**
+
+To enable/disable native filenames tick/untick **Native Filenames** then click **Apply/Regen** .
+
+**CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_only_filenames=1`
+
+To Disable service type:
+
+`nvram set media_server_only_filenames=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
 ## **Live browsing files under Media dir**
 Set this to enable live browsing of the files under current media dir while using a **DLNA** client. This means that every time a client is listening a dir the database is being updated. Disabling this option, the database will always contain the latest browsed results only.
 
@@ -323,27 +344,6 @@ To Enable service type:
 To Disable service type:
 
 `nvram set media_server_live_browsing=0`
-
-Apply modifications, typing:
-
-`rc mediaserver start`
-
-## **Native filenames**
-Set this to only consider real own filename in place of metadata one when naming it in database. Disable it to use metadata name in place of real one.
-
-**GUI**
-
-To enable/disable native filenames tick/untick **Native Filenames** then click **Apply/Regen** .
-
-**CONSOLE**
-
-To Enable service type:
-
-`nvram set media_server_only_filenames=1`
-
-To Disable service type:
-
-`nvram set media_server_only_filenames=0`
 
 Apply modifications, typing:
 
