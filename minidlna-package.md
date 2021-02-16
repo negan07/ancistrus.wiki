@@ -408,7 +408,7 @@ Path to the directories containing the media files **Minidlna** should share. Us
 
 The **Media Directiories** table includes all the media dirs tree selected with related selected read only media type contents.
 
-Note that each dir's media type contents shared cannot be modified from the table direcly: to change media content of a media dir, add the same media dir with new media types then remove the older.
+Note that each dir's media type contents shared cannot be directly modified from the table: to change media content of a media dir, add the same media dir with new media types then remove the older.
 
 **Add Media Dir**
 
