@@ -18,25 +18,27 @@ GUI section: `Storage`
 
 ## **Usage**:
 
-    rc_mediaserver < start restart startforced restartforced startorig stop dbregen dbclear dbpurge showlog clearlog * > (<debug>)
+    rc_mediaserver < start restart event startforced restartforced startorig stop dbregen dbclear dbpurge showlog clearlog * > (<debug>)
 
-**rc mediaserver start|restart|dbregen** - Stop, create minidlna config file and start **minidlna** mediaserver (if DLNA mediaserver is enabled). Used also to regenerate media database & artwork thumbnails.
+**rc_mediaserver start|restart|dbregen** - Stop, create minidlna config file and start **minidlna** mediaserver (if DLNA mediaserver is enabled). Used also to regenerate media database & artwork thumbnails.
 
-**rc mediaserver startforced|restartforced** - Stop and start minidlna anyway without checking `media_server_enable` nvram setting.
+**rc_mediaserver event** - For hotplug storage devices mount/umount/reconfig events support .
 
-**rc mediaserver startorig** - Start minidlna with original settings.
+**rc_mediaserver startforced|restartforced** - Stop and start minidlna anyway without checking `media_server_enable` nvram setting.
 
-**rc mediaserver stop** - Stop media server.
+**rc_mediaserver startorig** - Start minidlna with original settings (for debug purposes only).
 
-**rc mediaserver dbclear** - Clear generated media database & artwork thumbnails.
+**rc_mediaserver stop** - Stop media server.
 
-**rc mediaserver dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
+**rc_mediaserver dbclear** - Clear generated media database & artwork thumbnails.
 
-**rc mediaserver showlog** - Show media server log events file.
+**rc_mediaserver dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
 
-**rc mediaserver clearlog** - Clear media server log events file.
+**rc_mediaserver showlog** - Show media server log events file.
 
-**rc mediaserver '*'** - For original service parameters usage only.
+**rc_mediaserver clearlog** - Clear media server log events file.
+
+**rc_mediaserver '*'** - For original service parameters usage only.
 
 ### **Debug**
 Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
