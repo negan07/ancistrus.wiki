@@ -41,6 +41,8 @@ GUI section: `Storage`
 **rc_mediaserver '*'** - For original service parameters usage only.
 
 ### **Debug**
+**rc_mediaserver start debug**
+
 Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
 
 ### **Web GUI Buttons**
