@@ -17,7 +17,7 @@ _To finalize make successfully, root privileges (sudo) must be available._
 
 `su`
 
-`sudo apt-get update && sudo apt-get install sudo`
+`apt-get update && apt-get install sudo`
 
 `exit`
 
