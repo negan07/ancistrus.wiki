@@ -31,9 +31,7 @@ Clone the git project with:
 
 In particular, typing: 
 
-`cd ancistrus/scripts`
-
-`./hostprepare.sh`
+`make prepare_host`
 
 could help installing the packets needed to compile sources successfully.
 
@@ -47,11 +45,13 @@ The in-use shell must be switched from default dash to bash with:
 
 `sudo dpkg-reconfigure -p critical dash`
 
+Exit from the shell terminal then enter back again.
+
 Type: `make help` to see the make options.
 
 Typing: `make` will begin all the building stage.
 
-### During make processes, automake does the following:
+### During make processes, _automake_ does the following:
 * Download Netgear firmware sources including toolchain;
 * Patch & compile the toolchain;
 * Patch & compile kernel & original netgear sources;
