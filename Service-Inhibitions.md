@@ -6,7 +6,7 @@ Not all services can be disabled because essentials.
 
 Services available for disabling are: 
 
-    check_conn check_fw dnrd dnshj apple iserver ntp potcounter printk schedule show_mem_log syslogd xCloud led_ctrl printserver
+    check_conn check_fw dnrd dnshj apple iserver ntp ftpd potcounter printk schedule show_mem_log syslogd xCloud led_ctrl printserver
 
 **GUI**:
 
@@ -38,6 +38,9 @@ Apple Itunes service. If no Apple/IOS client devices running Itunes are present 
 
 ### **ntp**
 This service activates netgear's own ntp client used to fetch & mantain/sync local time. Note that disabling this service the cron schedule functionalities like `wlan/led schedule` can't work properly.
+
+### **ftpd**
+Ftp server (`bftpd`) for usb mounted storage devices, usually working in conjunction with samba server.
 
 ### **potcounter**
 A traffic measurement counter. Note that this service is disabled as default.
