@@ -1,8 +1,8 @@
 `opkg update && opkg install minidlna`
 
-Dependencies: `zlib, libiconv, ancistrus-core`
+Dependencies: `zlib, libiconv, sqlite3, ancistrus-core`
 
-Binaries included: `minidlna` (embedding static libs: `ffmpeg,sqlite3,id3tag,exif,jpeg,ogg,vorbis,flac` )
+Binaries included: `minidlna` (embedding static libs: `ffmpeg,id3tag,exif,jpeg,ogg,vorbis,flac` )
 
 Config files: `/etc/minidlna.conf` (generated at startup)
 
