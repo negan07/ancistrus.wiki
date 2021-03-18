@@ -10,6 +10,8 @@ Edit a specific text file (script, config, ...).
 
 File must have an absolute path. If file name not existing a new file will be created on given path with `0755` attributes. 
 
+If the file path is not writable because nonexistent or without write permissions, it won't be created. 
+
 Note that editing a binary file obtains a file failure. Moreover, a wrong editing may bring failure or unwanted results.
 
 ## **Regenerate Web GUI Encryption Key and Cert**
