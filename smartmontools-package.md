@@ -85,7 +85,7 @@ Man page:
 ### **Select Device**
 **GUI: select the Device to Analize (`/dev/sd[a-h]`).**
 
-Note that the device letter assignement can be changed after reboot or after usb service reconfig.
+Note that the only connected storage devices are listed.
 
 ### **Show Device Infos**
 List of some common info commands.
