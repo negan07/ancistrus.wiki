@@ -41,6 +41,19 @@ If called without parameters, default values will be used.
 
 **GUI Click: _Regenerate PEM_** .
 
+## **Renew CA Bundle Certs**
+Here's possible to update/renew the `ca-bundle.crt` SSL certificate store file used when connecting an `https` web server through `curl` cmd/lib.
+
+For more related infos: [**CURL - SSL CA Certificates**](https://curl.se/docs/sslcerts.html)
+
+To update the key type: 
+
+`/usr/sbin/scripts/renew_crt.sh`
+
+**GUI Click: _Renew Certs_** .
+
+Note that if remote bundle cert file has not changed since the last update, it won't be downloaded.
+
 ## **Download Nvram Settings**
 Download full raw `/tmp/nvram` file settings into a binary `nvram.zip` archive. 
 
