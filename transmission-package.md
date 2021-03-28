@@ -1,6 +1,6 @@
 `opkg update && opkg install transmission`
 
-Dependencies: `zlib, libiconv, libevent, ancistrus-core ( >= 1.6.0 )`
+Dependencies: `zlib, libiconv, libevent, ancistrus-core` ( >= **1.5.0** )
 
 Binaries included: `transmission`
 
