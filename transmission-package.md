@@ -190,30 +190,38 @@ Revert to default typing:
 
 `rc_transmission reset`
 
-## **Media Server Name**
-Set this to customize the name that shows up on the DLNA clients.
+## **Select Home Dir Path**
+Select the desired `storage device Volume path` where Transmission will create its own config dirs and files.
+
+The Transmission config dir will be located into the device root mount point and named `.Transmission`
+
+(e.g. `/mnt/shares/U/.Transmission` )
 
 **GUI**
 
-Enter the desired DLNA server name on the related `Media Server Name` box then click: `Apply/Regen` .
+The list of the available volumes (`U`, `T`, `R`, `S`) is dynamically created when loading the web page.
+
+Select the desired `Storage Device Volume Letter Path` from the list then click: `Apply` .
+
+Note that changing the Volume Letter Path, next `Download Dir` must be changed accordingly.
 
 **CONSOLE**
 
-To setup, for example, `OWNDLNASERVERNAME` as media server friendly name, type:
+Enter the desired volume path typing:
 
-`nvram set media_server_name=OWNDLNASERVERNAME`
-
-Apply modifications, typing:
-
-`rc mediaserver start`
-
-Revert to default typing:
-
-`nvram unset media_server_name`
+`nvram set transmission_volumedir=/mnt/shares/U|T|R|S`
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc transmission start`
+
+Revert to default (the first volume available from the list) typing:
+
+`nvram unset transmission_volumedir`
+
+Apply modifications, typing:
+
+`rc transmission start`
 
 ## **Automatic Content Scan**
 Set this to enable/disable inotify monitoring of the files under `Media Directories` to automatically discover new files.
