@@ -71,7 +71,9 @@ Click `Apply` to save settings, apply changes & restart `transmission-daemon`. (
 `transmission_watchdir_enable = 0|1 (0)`
 
 # **Transmission Daemon**
-Transmission is a **BitTorrent** client, suitable to be used with embedded device router systems. It requires a mandatory **storage device** connected and correctly mounted through a router **USB** port, otherwise this service cannot be enabled.
+Transmission is a **BitTorrent** client, suitable to be used with embedded device router systems. 
+
+It requires a mandatory **storage device** connected and correctly mounted through a router **USB** port, otherwise this service cannot be enabled.
 
 ## **Transmission**
 **GUI**
@@ -170,21 +172,23 @@ Click `Apply` to completely restart Transmission Daemon.
 
 **CONSOLE**
 
-Type vi ``
+Type: 
 
-`nvram set media_server_name=OWNDLNASERVERNAME`
+`vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/settings.json`
 
-Apply modifications, typing:
+Type: `i` and make the modification needed, then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
 
-`rc mediaserver start`
+Apply modifications on running daemon typing: 
+
+`rc_transmission reloadconf`
+
+Restart daemon typing: 
+
+`rc_transmission restart`
 
 Revert to default typing:
 
-`nvram unset media_server_name`
-
-Apply modifications, typing:
-
-`rc mediaserver start`
+`rc_transmission reset`
 
 ## **Media Server Name**
 Set this to customize the name that shows up on the DLNA clients.
