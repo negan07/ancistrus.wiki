@@ -2,7 +2,7 @@
 
 Dependencies: `zlib, openssl, curl` ( >= **7.75-001** )`, libiconv, libevent, ancistrus-core` ( >= **1.6.0** )
 
-Binaries included: `transmission`
+Binaries included: `transmission-daemon`
 
 Config files: `/usr/transmission/settings.json` (copied into usb shared device `/mnt/shares/U|T|R|S/.Transmission/` config dir at first run or on settings reset only)
 
