@@ -203,7 +203,7 @@ The list of the available volumes (`U`, `T`, `R`, `S`) is dynamically created wh
 
 Select the desired `Storage Device Volume Letter Path` from the list then click: `Apply` .
 
-Note that changing the Volume Letter Path, next `Download Dir` must be changed accordingly.
+Note that changing the `Storage Device Volume Letter Path`, next `Download Dir` must be changed accordingly.
 
 **CONSOLE**
 
@@ -218,6 +218,37 @@ Apply modifications, typing:
 Revert to default (the first volume available from the list) typing:
 
 `nvram unset transmission_volumedir`
+
+Apply modifications, typing:
+
+`rc transmission start`
+
+## **Download Dir**
+Select the desired `storage device Download Dir` where Transmission will download all the torrent files.
+
+The Transmission download dir must be an absolute dir name and it must be located into the same device of `Transmission Home Dir` and can be named freely.
+
+(e.g. `/mnt/shares/U/Download` )
+
+**GUI**
+
+Enter the desired `Download Dir` into the box then click: `Apply` .
+
+Note that modifying the above `Storage Device Volume Letter Path`, the `Download Dir` must be changed accordingly.
+
+**CONSOLE**
+
+Enter the desired download dir typing:
+
+`nvram set transmission_dldir=/mnt/shares/U|T|R|S/<ANYNAME>`
+
+Apply modifications, typing:
+
+`rc transmission start`
+
+Revert to default typing:
+
+`nvram unset transmission_dldir`
 
 Apply modifications, typing:
 
