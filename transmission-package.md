@@ -1,6 +1,6 @@
 `opkg update && opkg install transmission`
 
-Dependencies: `zlib, libiconv, libevent, ancistrus-core` ( >= **1.6.0** )
+Dependencies: `zlib, openssl, curl` ( >= **7.75-001** )', libiconv, libevent, ancistrus-core` ( >= **1.6.0** )
 
 Binaries included: `transmission`
 
@@ -70,3 +70,185 @@ Click `Apply` to save settings, apply changes & restart `transmission-daemon`. (
 
 `transmission_watchdir_enable = 0|1 (0)`
 
+# **Transmission Daemon**
+Transmission is a **BitTorrent** client, suitable to be used with embedded device router systems. It requires a mandatory **storage device** connected and correctly mounted through a router **USB** port, otherwise this service cannot be enabled.
+
+## **Transmission**
+**GUI**
+
+To enable and run **Transmission** daemon tick/untick **Enable Transmission Daemon** then click **Apply** .
+
+**CONSOLE**
+
+To Enable service type:
+
+`nvram set transmission_enable=1`
+
+Then restart daemon typing:
+
+`rc transmission start`
+
+To Disable service type:
+
+`nvram set transmission_enable=0`
+
+`rc transmission stop`
+
+## **Skip SSL Certificate Verification**
+Set this to avoid SSL Certificate Verification when connecting to torrent trackers through https (`curl`). 
+
+Generally there's no need to skip SSL certs check and this option can be left disabled (unchecked).
+
+Note that if no bundle cert file `ca-bundle.crt` (provided by `curl` package) is available on the router, the skip will be automatically set.
+
+**GUI**
+
+To enable/disable Skip SSL Certificate Verification tick/untick **Skip SSL Certificate Verification** then click **Apply** .
+
+**CONSOLE**
+
+To skip SSL cert verification type:
+
+`nvram set transmission_nocert=1`
+
+To mantain SSL cert verification active type:
+
+`nvram set transmission_nocert=0`
+
+Apply modifications, typing:
+
+`rc transmission start`
+
+## **Web Server Port**
+TCP Port used for the internal RPC Transmission Web Server.
+Note that this port number differs from port-forwarded TCP/UDP `peer port` used for peer incoming connections.
+
+**GUI**
+
+Enter the `Web Server Port` then click: `Apply` .
+
+**CONSOLE**
+
+To change the web server port type:
+
+`nvram set transmission_rpc_port=<1-65534>`
+
+Apply modifications, typing:
+
+`rc transmission start`
+
+Revert to default typing:
+
+`nvram unset transmission_rpc_port`
+
+Apply modifications, typing:
+
+`rc transmission start`
+
+## **Edit Config File**
+All the transmission settings are included into [**JSON**](https://www.json.org/json-en.html) `setting.json` format file, located into the main transmission config dir `.Transmission`, located into the shared device volume root dir (e.g. `/mnt/shares/U/.Transmission/` )
+
+There are many settings. The exhaustive list and descriptions are present on the Transmission [**WIKI**](https://github.com/transmission/transmission/wiki) board guide itself:
+
+[**Config Options**](https://github.com/transmission/transmission/wiki/Editing-Configuration-Files#options)
+
+**GUI**
+
+Click `Edit Config` to edit `settings.json` config file content on the opening web page.
+
+Make the desired configuration taking care of Transmission [**Config Options**](https://github.com/transmission/transmission/wiki/Editing-Configuration-Files#options) descriptions above: in particular, take care of data types, brackets, quotes and spacing to avoid failures.
+
+Click `Save` to save settings and return to previous Transmission GUI page or `Cancel` to discard modifications.
+
+Click `Reload Conf` to apply settings on the fly during Transmission Daemon execution without losing actual peer connections and ul/dl sessions.
+
+Note that in this case Transmission Web Server page must be reloaded or closed/reopened to apply related changes on the GUI.
+
+Note also that if Transmission Daemon is not running, Transmission Web server is not running too.
+
+Click `Apply` to completely restart Transmission Daemon.
+
+**CONSOLE**
+
+Type vi ``
+
+`nvram set media_server_name=OWNDLNASERVERNAME`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+Revert to default typing:
+
+`nvram unset media_server_name`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+## **Media Server Name**
+Set this to customize the name that shows up on the DLNA clients.
+
+**GUI**
+
+Enter the desired DLNA server name on the related `Media Server Name` box then click: `Apply/Regen` .
+
+**CONSOLE**
+
+To setup, for example, `OWNDLNASERVERNAME` as media server friendly name, type:
+
+`nvram set media_server_name=OWNDLNASERVERNAME`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+Revert to default typing:
+
+`nvram unset media_server_name`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+## **Automatic Content Scan**
+Set this to enable/disable inotify monitoring of the files under `Media Directories` to automatically discover new files.
+
+**GUI**
+
+To enable/disable Auto Content Scan tick/untick **Automatic Content Scan on New Additions** then click **Apply/Regen** .
+
+**CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_inotify=1`
+
+To Disable service type:
+
+`nvram set media_server_inotify=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
+
+## **Strict DLNA Protocol**
+Set this to strictly adhere to **DLNA** standards. This will allow server-side downscaling of very large **JPEG** images, which may hurt **JPEG** serving performance on some **DLNA** products. Generally there's no need to activate this.
+
+**GUI**
+
+To enable/disable Strict DLNA protocol tick/untick **Strict DLNA Protocol** then click **Apply/Regen** .
+
+**CONSOLE**
+
+To Enable service type:
+
+`nvram set media_server_strictdlna=1`
+
+To Disable service type:
+
+`nvram set media_server_strictdlna=0`
+
+Apply modifications, typing:
+
+`rc mediaserver start`
