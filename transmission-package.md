@@ -4,11 +4,11 @@ Dependencies: `zlib, libiconv, libevent, ancistrus-core` ( >= **1.6.0** )
 
 Binaries included: `transmission`
 
-Config files: `/usr/transmission/settings.json` (copied into usb shared device '.Transmission' config dir at first run only or settings reset)
+Config files: `/usr/transmission/settings.json` (copied into usb shared device `/mnt/shares/U|T|R|S/.Transmission/` config dir at first run or on settings reset only)
 
 GUI section: `Storage`
 
-Web Server: `default` included
+Web Server: `default` included (no `QT`, no `GTK`)
 
 ## **Docs:** 
 [**TRANSMISSION**](https://transmissionbt.com/)
