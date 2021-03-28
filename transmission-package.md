@@ -193,7 +193,7 @@ Revert to default typing:
 ## **Select Home Dir Path**
 Select the desired `storage device Volume path` where Transmission will create its own config dirs and files.
 
-The Transmission config dir will be located into the device root mount point and named `.Transmission`
+The Transmission config dir will be located into the device root mount point and named `.Transmission` and cannot be changed until a new Volume Letter Path is set.
 
 (e.g. `/mnt/shares/U/.Transmission` )
 
@@ -254,44 +254,53 @@ Apply modifications, typing:
 
 `rc transmission start`
 
-## **Automatic Content Scan**
-Set this to enable/disable inotify monitoring of the files under `Media Directories` to automatically discover new files.
+## **Incomplete Dir**
+Set this to enable/disable the directory to keep files in until related torrent is complete.
+
+The directory is located in: `/mnt/shares/U|T|R|S/.Transmission/incomplete` and cannot be changed.
 
 **GUI**
 
-To enable/disable Auto Content Scan tick/untick **Automatic Content Scan on New Additions** then click **Apply/Regen** .
+To enable/disable `Incomplete Torrent Dir` tick/untick **Enable Incomplete Torrent Dir** then click **Apply** .
 
 **CONSOLE**
 
 To Enable service type:
 
-`nvram set media_server_inotify=1`
+`nvram set transmission_incdldir_enable=1`
 
 To Disable service type:
 
-`nvram set media_server_inotify=0`
+`nvram set transmission_incdldir_enable=0`
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc transmission start`
 
-## **Strict DLNA Protocol**
-Set this to strictly adhere to **DLNA** standards. This will allow server-side downscaling of very large **JPEG** images, which may hurt **JPEG** serving performance on some **DLNA** products. Generally there's no need to activate this.
+## **Watch Dir**
+Set this to enable/disable the directory watching for torrent files addition adding them to transmission.
+
+The directory is located in: `/mnt/shares/U|T|R|S/.Transmission/watch` and cannot be changed.
 
 **GUI**
 
-To enable/disable Strict DLNA protocol tick/untick **Strict DLNA Protocol** then click **Apply/Regen** .
+To enable/disable `Watch Torrent Dir` tick/untick **Enable Watch Torrent Dir** then click **Apply** .
 
 **CONSOLE**
 
 To Enable service type:
 
-`nvram set media_server_strictdlna=1`
+`nvram set transmission_watchdir_enable=1`
 
 To Disable service type:
 
-`nvram set media_server_strictdlna=0`
+`nvram set transmission_watchdir_enable=0`
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc transmission start`
+
+## **Torrent Finished Script**
+
+
+## **Install a Blocklist**
