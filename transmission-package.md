@@ -301,6 +301,55 @@ Apply modifications, typing:
 `rc transmission start`
 
 ## **Torrent Finished Script**
+Transmission can invoke a shell script when finished a torrent download: here it's possible to create and edit it.
 
+The script is located in: `/mnt/shares/U|T|R|S/.Transmission/transm_done.sh` and cannot be moved. 
+
+To enable script invocation the related `Config` file option: `"script-torrent-done-enabled"` must be set to `true` (see above [** Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)).
+
+Fore more infos & support:
+
+[**On Torrent Completion**](https://github.com/transmission/transmission/wiki/Scripts#On_Torrent_Completion)
+
+Here's a possible template example script:
+
+```
+#!/bin/sh
+mv -f "${TR_TORRENT_DIR}/${TR_TORRENT_NAME}" /mnt/shares/U/Finished
+exit 0
+```
+
+**GUI**
+
+Click `Create/Edit Script` to edit torrent-finished-script file content `bash` compatible (type: `busybox` for the available commands list).
+
+Click `Save` to save script file and return to previous Transmission GUI page or `Cancel` to discard modifications.
+
+To enable script invocation click `Edit Config` and setup: `"script-torrent-done-enabled": true,` (to change `Transmission` settings see above [** Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)), then click `Reload Conf` to apply settings on the fly while running daemon.
+
+Click `Apply` to completely restart Transmission Daemon.
+
+**CONSOLE**
+
+Type: 
+
+`vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/transm_done.sh`
+
+Type: `i` and make the modification needed, then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
+
+Apply modifications on running daemon typing: 
+
+`rc_transmission reloadconf`
+
+Restart daemon typing: 
+
+`rc_transmission restart`
 
 ## **Install a Blocklist**
+
+
+**GUI**
+
+
+**CONSOLE**
+
