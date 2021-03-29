@@ -325,7 +325,11 @@ Click `Create/Edit Script` to edit torrent-finished-script file content `bash` c
 
 Click `Save` to save script file and return to previous Transmission GUI page or `Cancel` to discard modifications.
 
-To enable script invocation click `Edit Config` and setup: `"script-torrent-done-enabled": true,` (to change `Transmission` settings, see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)), then click `Reload Conf` to apply settings on the fly while running daemon.
+To enable script invocation click `Edit Config` and setup: 
+
+`"script-torrent-done-enabled": true,`
+
+(to change `Transmission` settings, see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)), then click `Reload Conf` to apply settings on the fly while running daemon.
 
 Click `Apply` to completely restart Transmission Daemon.
 
