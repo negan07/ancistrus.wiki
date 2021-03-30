@@ -344,7 +344,7 @@ Type:
 
 `vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/transm_done.sh`
 
-Type: `i` and make the modification needed, then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
+Type: `i` and make the modification needed, then press `< ESC >` and: `:wq` to save settings, `:q!` to discard them.
 
 Then, to enable script invocation from Transmission settings: `vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/settings.json`
 
@@ -352,7 +352,7 @@ Type: `i`, fetch `script-torrent-done-enabled` line, edit it as follows:
 
 `"script-torrent-done-enabled": true,`
 
-Then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
+Then press `< ESC >` and: `:wq` to save settings, `:q!` to discard them.
 
 Apply modifications on running daemon typing: 
 
@@ -395,7 +395,7 @@ Type: `i`, fetch `script-torrent-done-enabled` line, edit it as follows:
 
 `"blocklist-enabled": true,`
 
-Then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
+Then press `< ESC >` and: `:wq` to save settings, `:q!` to discard them.
 
 Apply modifications on running daemon typing: 
 
