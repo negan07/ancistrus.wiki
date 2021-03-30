@@ -181,7 +181,7 @@ Type:
 
 `vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/settings.json`
 
-Type: `i` and make the modification needed, then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
+Type: `i` and make the modification needed, then press `< ESC >` and: `:wq` to save settings, `:q!` to discard them.
 
 Apply modifications on running daemon typing: 
 
