@@ -44,3 +44,5 @@ At the end of the check a restart of the device could be recommended.
 
 ## **Select Device Partition**
 Select the device partition to check. The device partition list is dynamically created when loading the web page.
+
+Click: `Check` then follow screen output.
