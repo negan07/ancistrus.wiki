@@ -374,6 +374,7 @@ Fore more infos & support:
 [**Blocklists**](https://github.com/transmission/transmission/wiki/Blocklists)
 
 **GUI**
+
 Select the blocklist and click: `Install` .
 
 To enable blocklist usage, click `Edit Config` and setup: 
