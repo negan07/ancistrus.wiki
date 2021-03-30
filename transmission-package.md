@@ -348,7 +348,7 @@ Type: `i` and make the modification needed, then press <ESC> and: `:wq` to save 
 
 Then, to enable script invocation from Transmission settings: `vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/settings.json`
 
-Type: `i`, fetch `script-torrent-done-enabled` line, edit it as: 
+Type: `i`, fetch `script-torrent-done-enabled` line, edit it as follows: 
 
 `"script-torrent-done-enabled": true,`
 
@@ -363,10 +363,43 @@ Restart daemon typing:
 `rc_transmission restart`
 
 ## **Install a Blocklist**
+A Blocklist is a list of peer addresses to block.
 
+The blocklist is located in: `/mnt/shares/U|T|R|S/.Transmission/blocklists/` dir and cannot be moved. 
+
+To enable blocklists usage, the related `Config` file option: `"blocklist-enabled"` must be set to `true` (see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)).
+
+Fore more infos & support: 
+
+[**Blocklists**](https://github.com/transmission/transmission/wiki/Blocklists)
 
 **GUI**
+Select the blocklist and click: `Install` .
 
+To enable blocklist usage, click `Edit Config` and setup: 
+
+`"blocklist-enabled": true,`
+
+(to change `Transmission` settings, see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)), then click `Reload Conf` to apply settings on the fly while running daemon.
+
+Click `Apply` to completely restart Transmission Daemon.
 
 **CONSOLE**
 
+Copy the blocklist file into: `/mnt/shares/U|T|R|S/.Transmission/blocklists/` dir in any way, (e.g. through `samba` sharing or `scp` ).
+
+Then, to enable script invocation from Transmission settings: `vi $(anc nvram drget transmission_volumedir /mnt/shares/U)/.Transmission/settings.json`
+
+Type: `i`, fetch `script-torrent-done-enabled` line, edit it as follows: 
+
+`"blocklist-enabled": true,`
+
+Then press <ESC> and: `:wq` to save settings, `:q!` to discard them.
+
+Apply modifications on running daemon typing: 
+
+`rc_transmission reloadconf`
+
+Restart daemon typing: 
+
+`rc_transmission restart`
