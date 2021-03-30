@@ -123,7 +123,8 @@ Apply modifications, typing:
 
 ## **Web Server Port**
 TCP Port used for the internal RPC Transmission Web Server.
-Note that this port number differs from port-forwarded TCP/UDP `peer port` used for peer incoming connections.
+
+Note that this port number differs from port-forwarded TCP/UDP `peer-port` used for peer incoming connections. The `peer-port` (random) number can be set on Transmission related [**JSON config file**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file) only (see later).
 
 **GUI**
 
@@ -148,7 +149,9 @@ Apply modifications, typing:
 `rc transmission start`
 
 ## **Edit Config File**
-All the transmission settings are included into [**JSON**](https://www.json.org/json-en.html) `setting.json` format file, located into the main transmission config dir `.Transmission`, located into the shared device volume root dir (e.g. `/mnt/shares/U/.Transmission/` )
+All the transmission settings are included into [**JSON**](https://www.json.org/json-en.html) `setting.json` format file, located into the main transmission config dir `.Transmission`, in turn located into the shared device volume root dir (e.g. `/mnt/shares/U/.Transmission/` )
+
+This setting file can be modified but cannot be moved, and its related `default` one is located in `/usr/transmission/` router dir. It is copied into the shared device volume root dir when clicking `Reset` ( `rc_transmission reset` ).
 
 There are many settings. The exhaustive list and descriptions are present on the Transmission [**WIKI**](https://github.com/transmission/transmission/wiki) board guide itself:
 
