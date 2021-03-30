@@ -24,6 +24,10 @@ With this package it's possible to check a Linux hdd storage `ext2/ext3/ext4` fi
 
 It requires a mandatory storage device connected and correctly mounted through a router USB port, otherwise this service cannot be enabled.
 
+**This operation could be potentially dangerous: it's strongly recommended to backup partition data before attempting to check and fix the partition data involved.**
+
+Moreover, make sure to temporary disable eventual background tools/packages working on the partition data, like media-server (`minidlna`), `transmission` and `smartd` monitor, otherwise device can't be able to unmount before starting.
+
 To start a partition device check type:
 
 `rc_e2fsck start /dev/sd[a-h][1-15]`
