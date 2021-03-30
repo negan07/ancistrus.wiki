@@ -124,7 +124,9 @@ Apply modifications, typing:
 ## **Web Server Port**
 TCP Port used for the internal RPC Transmission Web Server.
 
-Note that this port number differs from port-forwarded TCP/UDP `peer-port` used for peer incoming connections. The `peer-port` (random) number can be set on Transmission related [**JSON config file**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file) only (see later).
+Note that this port number differs from port-forwarded TCP/UDP `peer-port` used for peer incoming connections. 
+
+The `peer-port` (random) number can be set on Transmission related [**JSON config file**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file) only (see later).
 
 **GUI**
 
