@@ -208,7 +208,7 @@ The list of the available volumes (`U`, `T`, `R`, `S`) is dynamically created wh
 
 Select the desired `Storage Device Volume Letter Path` from the list then click: `Apply` .
 
-Note that changing the `Storage Device Volume Letter Path`, next `Download Dir` must be changed accordingly.
+Note that changing the `Storage Device Volume Letter Path`, next [`**Download Dir**`](https://github.com/negan07/ancistrus/wiki/transmission-package#download-dir) must be changed accordingly.
 
 **CONSOLE**
 
