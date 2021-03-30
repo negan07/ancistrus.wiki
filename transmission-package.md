@@ -239,7 +239,7 @@ The Transmission download dir must be an absolute dir name and it must be locate
 
 Enter the desired `Download Dir` into the box then click: `Apply` .
 
-Note that modifying the above `Storage Device Volume Letter Path`, the `Download Dir` must be changed accordingly.
+Note that modifying the above [**`Home Dir Path`**](https://github.com/negan07/ancistrus/wiki/transmission-package#select-home-dir-path), the `Download Dir` must be changed accordingly.
 
 **CONSOLE**
 
