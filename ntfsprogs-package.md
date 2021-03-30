@@ -43,9 +43,4 @@ The process doesn't fork to background while running.
 At the end of the check a restart of the device could be recommended.
 
 ## **Select Device Partition**
-Select the device to check.
-
-As default, the devices are named `/dev/sd[a-h]` .
-
-## **Select NTFS Partition**
 Select the device partition to check. The device partition list is dynamically created when loading the web page.
