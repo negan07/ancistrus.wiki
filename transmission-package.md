@@ -101,7 +101,7 @@ Set this to avoid SSL Certificate Verification when connecting to torrent tracke
 
 Generally there's no need to skip SSL certs check and this option can be left disabled (unchecked).
 
-Note that if no bundle cert file `ca-bundle.crt` (provided by `curl` package) is available on the router, the skip will be automatically set.
+Note that if no bundle cert file `ca-bundle.crt` (provided by `curl` package) is available on the router, the skip will be automatically set even if this option has not been selected (https trackers will be connected in unsecure mode).
 
 **GUI**
 
