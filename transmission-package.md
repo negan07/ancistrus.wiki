@@ -262,7 +262,7 @@ Apply modifications, typing:
 ## **Incomplete Dir**
 Set this to enable/disable the directory to keep files in until related torrent is complete.
 
-The directory is located in: `/mnt/shares/U|T|R|S/.Transmission/incomplete` and cannot be changed.
+The directory is located in: `/mnt/shares/U|T|R|S/.Transmission/incomplete/` and cannot be changed.
 
 **GUI**
 
