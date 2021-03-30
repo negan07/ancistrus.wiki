@@ -173,7 +173,7 @@ Note that in this case Transmission Web Server page must be reloaded or closed/r
 
 Note also that if Transmission Daemon is not running, Transmission Web server is not running too.
 
-Click `Apply` to completely restart Transmission Daemon.
+Click `Apply` , instead, to completely restart Transmission Daemon.
 
 **CONSOLE**
 
