@@ -55,3 +55,5 @@ The config file won't be saved after package removal/upgrade and after firmware 
 
 ## **Select Device Partition**
 Select the device partition to check. The device partition list is dynamically created when loading the web page.
+
+Click: `Analyze` then follow screen output.
