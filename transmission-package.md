@@ -285,7 +285,7 @@ Apply modifications, typing:
 ## **Watch Dir**
 Set this to enable/disable the directory watching for torrent files addition adding them to transmission.
 
-The directory is located in: `/mnt/shares/U|T|R|S/.Transmission/watch` and cannot be changed.
+The directory is located in: `/mnt/shares/U|T|R|S/.Transmission/watch/` and cannot be changed.
 
 **GUI**
 
