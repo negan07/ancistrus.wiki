@@ -334,7 +334,7 @@ To enable script invocation click `Edit Config` and setup:
 
 `"script-torrent-done-enabled": true,`
 
-to change `Transmission` settings (see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file))
+to change `Transmission` settings (see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)).
 
 Click `Reload Conf` to apply settings on the fly while running daemon or click `Apply` to completely restart Transmission Daemon.
 
@@ -381,7 +381,7 @@ To enable blocklist usage, click `Edit Config` and setup:
 
 `"blocklist-enabled": true,`
 
-to change `Transmission` settings (see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file))
+to change `Transmission` settings (see above [**Modify Transmission Daemon Configuration**](https://github.com/negan07/ancistrus/wiki/transmission-package#edit-config-file)).
 
 Click `Reload Conf` to apply settings on the fly while running daemon or click `Apply` to completely restart Transmission Daemon.
 
