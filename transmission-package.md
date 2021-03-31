@@ -1,6 +1,6 @@
 `opkg update && opkg install transmission`
 
-Dependencies: `zlib, openssl, curl` ( >= **7.76** )`, libiconv, libevent, ancistrus-core` ( >= **1.6.0** )
+Dependencies: `zlib, openssl, curl` ( >= **7.76.0** )`, libiconv, libevent, ancistrus-core` ( >= **1.6.0** )
 
 Binaries included: `transmission-daemon`
 
