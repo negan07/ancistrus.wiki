@@ -12,7 +12,7 @@ To add a command, edit with the internal editor `vi` the related pre script:
 
 `vi /etc/init.d/rc.pre/<service>_pre` 
 
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
+Press `i` then make additions before `exit 0` then save it pressing `< ESC >` then `:wq` (press: `:q!` to exit without saving) .
 
 Restart the service itself with: 
 
@@ -28,7 +28,7 @@ Add some command before **wifi restart** event:
 
 `vi /etc/init.d/rc.post/wlan_pre`
 
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
+Press `i` then make additions before `exit 0` then save it pressing `< ESC >` then `:wq` (press: `:q!` to exit without saving) .
 
 Restart service with: 
 
@@ -47,7 +47,7 @@ To add a command, edit with the internal editor `vi` the related post script:
 
 `vi /etc/init.d/rc.post/<service>_post` 
 
-Press `i` then make additions before `exit 0` then save it pressing <ESC> then `:wq` (press: `:q!` to exit without saving) .
+Press `i` then make additions before `exit 0` then save it pressing `< ESC >` then `:wq` (press: `:q!` to exit without saving) .
 
 Restart service with: 
 
