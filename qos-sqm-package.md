@@ -60,17 +60,17 @@ Used in conjuntion with general netgear code builtin command `rc qos` including 
 **rc qos stop** - stop qos-sqm: remove qdisc class filter & netfilter rules.
 
 ### **Other recipes**
-**/usr/sbin/rc_app/rc_qos startforced** - stop and start qos-sqm anyway without checking `qos_enable` nvram setting.
+**rc_qos startforced** - stop and start qos-sqm anyway without checking `qos_enable` nvram setting.
 
-**/usr/sbin/rc_app/rc_qos restartforced** - same as `startforced` .
+**rc_qos restartforced** - same as `startforced` .
 
-**/usr/sbin/rc_app/rc_qos details** - show sqm details.
+**rc_qos details** - show sqm details.
 
-**/usr/sbin/rc_app/rc_qos stats** - show sqm statistics.
+**rc_qos stats** - show sqm statistics.
 
-**/usr/sbin/rc_app/rc_qos reset** - turn off qos-sqm, reset original qos vars to default & unset qos-sqm vars.
+**rc_qos reset** - turn off qos-sqm, reset original qos vars to default & unset qos-sqm vars.
 
-**/usr/sbin/rc_app/rc_qos help** - help usage instructions.
+**rc_qos help** - help usage instructions.
 
 ### **Debug**
 To debug the scripts, in addition with previous there are this 2 last options ( _use as lasts in order_ ):
