@@ -17,15 +17,17 @@ Web Server: `default` included (no `QT`, no `GTK`)
 
 ## **Usage**:
 
-    rc_transmission < start restart startforced restartforced reloadconf stop fwup fwdown showlog clearlog reset > (<debug>)
+    rc_transmission < mount remount kmount init reconfig start restart startforced restartforced reloadconf umount kumount stop info fwup fwdown showlog clearlog reset > (<debug>)
 
-**rc_transmission start|restart** - Stop, create environmental vars, dirs & files and start **transmission-daemon** if enabled. 
+**rc_transmission start|restart|mount|remount|kmount|init|reconfig** - Stop, create environmental vars, dirs & files and start **transmission-daemon** if enabled. 
 
 **rc_transmission startforced|restartforced** - Stop and start transmission anyway without checking `transmission_enable` nvram setting.
 
 **rc_transmission reloadconf** - Used to reload `settings.json` config file (after making modifications) while running `transmission-daemon`.
 
-**rc_transmission stop** - Stop `transmission-daemon`.
+**rc_transmission umount|kumount|stop** - Stop `transmission-daemon`.
+
+**rc_transmission info** - Internal purpose usage only (do nothing).
 
 **rc_transmission fwup** - (Re)create peer port (tcp/udp) forward & inbound firewall nat rules.
 
@@ -36,6 +38,10 @@ Web Server: `default` included (no `QT`, no `GTK`)
 **rc_transmission clearlog** - Clear transmission log events file.
 
 **rc_transmission reset** - Stop `transmission-daemon` & restore the default nvram variables & settings.
+
+Note that some recipes are related to `rc_usb_service` caller script.
+
+`rc_usb_service [mount|umount|remount|kmount|kumount|init|reconfig|stop|info]` .
 
 ### **Debug**
 **rc_transmission start debug**
