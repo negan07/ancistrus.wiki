@@ -10,7 +10,7 @@ Database: `smart_drivedb.h`
 
 GUI section: `Storage`
 
-Usage: `rc_smontools < start restart startforced restartforced stop updatedb > (<debug>)`
+Usage: `rc_smontools < start restart startforced restartforced umount kumount stop mount remount kmount init reconfig info updatedb > (<debug>)`
 
 ## **Nvram variables:**
 `smartd_enable = 0|1 (0)`
