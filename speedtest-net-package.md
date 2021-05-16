@@ -43,7 +43,7 @@ It's recommended to run the test assuring:
 and in general as much as possible services disabled to free the most available internal resources to avoid test result perturbations.
 
 ## **Usage**
-    speedtest-net.sh (<...> ... <...>)
+    speedtest-net.sh --ca-certificate=/etc/ca-bundle.crt (<...> ... <...>)
 
 `Options (if present):`
 
