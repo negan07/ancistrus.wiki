@@ -20,7 +20,7 @@ Some **opkg** Docs:
 
 [https://code.google.com/archive/p/opkg/](https://code.google.com/archive/p/opkg/)
 
-[https://wiki.openwrt.org/doc/techref/opkg](https://wiki.openwrt.org/doc/techref/opkg)
+[https://openwrt.org/docs/guide-user/additional-software/opkg](https://openwrt.org/docs/guide-user/additional-software/opkg)
 
 ## Libarchive
 The **opkg** binary contains statically inside the **archive** lib, needed to treat the compressed archives inside **.ipk** packages.
