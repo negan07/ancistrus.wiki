@@ -28,7 +28,7 @@ This project is available in 2 ways:
 A set of different packages (scripts, apps, programs, libraries) based on .ipk format (**[opkg](https://github.com/negan07/ancistrus/wiki/opkg-package)**) can be installed on the fly **without any firmware version dependency** (all the firmwares available are similar each other).
 Some packages are **brand new**, some are **enhancement/upgrade/fix** of those included in the original firmware, some are **imported/adapted** from other projects.
 
-A quick way to start installing packages on running router is through the **[initialization script startup.sh](https://github.com/negan07/ancistrus/wiki/startup.sh)** .
+A quick way to start installing packages on running router is through the **[rescue firmware & initialization script startup.sh](https://github.com/negan07/ancistrus/wiki/Rescue-firmware-&-startup.sh)** .
 
 * **Flashing a monolithic firmware .img**
 
