@@ -20,7 +20,7 @@ IOS: `Termius`, `Iterminal` .
 
 # **Usage**
 
-This is the utelnetd daemon used to establish console connection to the router: it take place of `telnetenabled` originally run by `rc_debug_mode` service.
+This is the utelnetd daemon used to establish console connection to the router.
 
 According to the router login settings since **1.0.1.54** firmware the telnet connection **username** is always: _admin_ while **password** is the same of web intf. Before **1.0.1.54** firmware login username is _root_ .
 
