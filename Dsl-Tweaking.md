@@ -278,4 +278,4 @@ Enable/disable us0 profile (upstream band) with:
 
 `nvram set us0=<on|off> (on)`
 
-The profile named `BrcmPriv1` is an alias for `35b` profile: this profile is available only in conjunction with a 35b compatible driver package (still in progress).
+The profile named `BrcmPriv1` is an alias for `35b` profile: this profile is available only in conjunction with a 35b compatible hardware equipment.
