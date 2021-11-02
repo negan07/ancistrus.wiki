@@ -2,7 +2,7 @@
 Since **V1.0.1.80** firmware version, **debug mode** console access activation from web gui and `telnetenabled` udp magic packet, **have been removed** for preventive security reasons ( [**read**](https://ssd-disclosure.com/tag/remote_code_execution/) ), avoiding the possibility of initializing the router for package installations.
 
 The **rescue firmware** is the vendor .img firmware, recompiled with kernel & flag optimizations and garbage file removals, including: 
-`/usr/sbin/rc_app/rc_debug_mode` startup service script, and clearing some web gui connection recap webpages, originally showing router's **http password unencrypted**.
+`/usr/sbin/rc_app/rc_debug_mode` startup service script.
 
 **Telnet** daemon is activated as default setting.
 
