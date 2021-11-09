@@ -188,7 +188,7 @@ Empty rules typing:
 
 **Example:**
 
-Create a ruleset for an inbound ssh connection to the router (Note: **openssh package** does already this):
+Create a ruleset for an inbound ssh connection to the router (Note: [**openssh**](https://github.com/negan07/ancistrus/wiki/openssh-package) package does already this):
 
 Create the ruleset typing:
 
