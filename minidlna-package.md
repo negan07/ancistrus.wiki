@@ -2,7 +2,7 @@
 
 Dependencies: `zlib, libiconv, sqlite3, ancistrus-core`
 
-Binaries included: `minidlna` (embedding static libs: `ffmpeg,id3tag,exif,jpeg,ogg,vorbis,flac` )
+Binaries included: `minidlna` (embedding static libs: `ffmpeg,id3tag,exif,jpeg,ogg,vorbis,flac,opus,opusfile` )
 
 Config files: `/etc/minidlna.conf` (generated at startup)
 
