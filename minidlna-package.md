@@ -26,6 +26,8 @@ GUI section: `Storage`
 
 **rc_minidlna umount|kumount|stop** - Stop media server.
 
+**rc_minidlna info** - Internal purpose usage only (do nothing).
+
 **rc_minidlna dbclear** - Clear generated media database & artwork thumbnails.
 
 **rc_minidlna dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
@@ -33,6 +35,10 @@ GUI section: `Storage`
 **rc_minidlna showlog** - Show media server log events file.
 
 **rc_minidlna clearlog** - Clear media server log events file.
+
+Note that some recipes are related to `rc_usb_service` caller script.
+
+`rc_usb_service [mount|umount|remount|kmount|kumount|init|reconfig|stop|info]` .
 
 ### **Debug**
 **rc_minidlna start debug**
