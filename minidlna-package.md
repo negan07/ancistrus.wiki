@@ -79,7 +79,7 @@ Click `Apply/Regen` to save settings, apply changes & restart minidlna / regener
 
 `media_server_paths (/mnt/shares)`
 
-# **Mediaserver MINIDLNA**
+# **MINIDLNA**
 Minidlna is a **DLNA** (_Digital Living Network Alliance_)/**UPnP** (_Universal Plug & Play_) server, useful to connect media devices to router hdd storage.
 
 ## **Minidlna**
