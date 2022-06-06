@@ -18,30 +18,24 @@ GUI section: `Storage`
 
 ## **Usage**:
 
-    rc_mediaserver < start restart event startforced restartforced startorig stop dbregen dbclear dbpurge showlog clearlog * > (<debug>)
+    rc_minidlna < mount remount kmount init reconfig start restart dbregen startforced restartforced umount kumount stop info dbclear dbpurge showlog clearlog > (<debug>)
 
-**rc_mediaserver start|restart|dbregen** - Stop, create minidlna config file and start **minidlna** mediaserver (if DLNA mediaserver is enabled). Used also to regenerate media database & artwork thumbnails.
+**rc_minidlna mount|remount|kmount|init|reconfigstart|restart|dbregen** - Stop, create minidlna config file and start **minidlna** mediaserver (if DLNA mediaserver is enabled). Used also to regenerate media database & artwork thumbnails.
 
-**rc_mediaserver event** - For hotplug storage devices mount/umount/reconfig events support .
+**rc_minidlna startforced|restartforced** - Stop and start minidlna anyway without checking `media_server_enable` nvram setting.
 
-**rc_mediaserver startforced|restartforced** - Stop and start minidlna anyway without checking `media_server_enable` nvram setting.
+**rc_minidlna umount|kumount|stop** - Stop media server.
 
-**rc_mediaserver startorig** - Start minidlna with original settings (for debug purposes only).
+**rc_minidlna dbclear** - Clear generated media database & artwork thumbnails.
 
-**rc_mediaserver stop** - Stop media server.
+**rc_minidlna dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
 
-**rc_mediaserver dbclear** - Clear generated media database & artwork thumbnails.
+**rc_minidlna showlog** - Show media server log events file.
 
-**rc_mediaserver dbpurge** - Delete all minidlna related database, artwork thumbnails dir & log file.
-
-**rc_mediaserver showlog** - Show media server log events file.
-
-**rc_mediaserver clearlog** - Clear media server log events file.
-
-**rc_mediaserver '*'** - For original service parameters usage only.
+**rc_minidlna clearlog** - Clear media server log events file.
 
 ### **Debug**
-**rc_mediaserver start debug**
+**rc_minidlna start debug**
 
 Run **minidlna** in foreground mode showing all pedantic messages on console screen for debug purpose usage. Press _Ctrl+C_ to terminate.
 
@@ -50,11 +44,11 @@ Click `Cancel` to discard changes.
 
 Click `Show Status` to display minidlna's own server status recap webpage (stats, clients connected, open connections).
 
-Click `Show Log` to show media server log events file (`rc mediaserver showlog`).
+Click `Show Log` to show media server log events file (`rc minidlna showlog`).
 
-Click `Delete Log` to clear media server log events file (`rc mediaserver clearlog`).
+Click `Delete Log` to clear media server log events file (`rc minidlna clearlog`).
 
-Click `Apply/Regen` to save settings, apply changes & restart minidlna mediaserver / regenerate media database & artwork thumbnails. (`rc mediaserver start`)
+Click `Apply/Regen` to save settings, apply changes & restart minidlna / regenerate media database & artwork thumbnails. (`rc minidlna start`)
 
 ## **Nvram variables:**
 `media_server_enable = 0|1 (0)`
@@ -101,13 +95,13 @@ To Enable service type:
 
 Then restart daemon typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 To Disable service type:
 
 `nvram set media_server_enable=0`
 
-`rc mediaserver stop`
+`rc minidlna stop`
 
 # **Minidlna SETTINGS**
 **Minidlna** includes many settings read from `/etc/minidlna.conf` created at startup. The web **GUI** includes a selection & simplification of the mandatory & most important ones.
@@ -137,7 +131,7 @@ To setup, for example, `OWNDLNASERVERNAME` as media server friendly name, type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 Revert to default typing:
 
@@ -145,7 +139,7 @@ Revert to default typing:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **DLNA Server Port**
 Port used for **HTTP** (descriptions, **SOAP**, media transfer) traffic.
@@ -163,7 +157,7 @@ To change the server port type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 Revert to default typing:
 
@@ -171,7 +165,7 @@ Revert to default typing:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Notify Interval**
 Setup time interval between 2 DLNA notify server announcements on the LAN network. 
@@ -189,7 +183,7 @@ To change the notify interval type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 Revert to default typing:
 
@@ -197,7 +191,7 @@ Revert to default typing:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Max Connections Number**
 Specify maximum number of simultaneous connections. 
@@ -215,7 +209,7 @@ To change the max connection number type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 Revert to default typing:
 
@@ -223,7 +217,7 @@ Revert to default typing:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Automatic Content Scan**
 Set this to enable/disable inotify monitoring of the files under `Media Directories` to automatically discover new files.
@@ -244,7 +238,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Strict DLNA Protocol**
 Set this to strictly adhere to **DLNA** standards. This will allow server-side downscaling of very large **JPEG** images, which may hurt **JPEG** serving performance on some **DLNA** products. Generally there's no need to activate this.
@@ -265,7 +259,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Subtitles support on unknown clients**
 Set this to enable/disable subtitle support on unknown or generic clients. In case of troubles with subtitles viewing, disable it.
@@ -286,7 +280,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Artwork metadata thumbnails**
 Set this to enable/disable sending artwork **thumbnails** from file's metadata. In case of troubles with metadata thumbnails viewing, disable it.
@@ -307,7 +301,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Native filenames**
 Set this to only consider real own filename in place of metadata one when naming it in database. Disable it to use metadata name in place of real one.
@@ -328,7 +322,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Live browsing files under Media dir**
 Set this to enable live browsing of the files under current media dir while using a **DLNA** client. This means that every time a client is listening a dir the database is being updated. Disabling this option, the database will always contain the latest browsed results only.
@@ -351,7 +345,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **TiVo support**
 Set this to enable/disable support for streaming .jpg and .mp3 files to a **TiVo** supporting Home Media Option (**HMO**).
@@ -372,7 +366,7 @@ To Disable service type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Log verbosity level**
 Set this to change the verbosity of the information that is logged: `off`, `fatal`, `error`, `warn`, `info`, `debug` .
@@ -391,7 +385,7 @@ To change the Log Verbosity Level type:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 Revert to default typing:
 
@@ -399,7 +393,7 @@ Revert to default typing:
 
 Apply modifications, typing:
 
-`rc mediaserver start`
+`rc minidlna start`
 
 ## **Select Media Directories**
 Path to the directories containing the media files **Minidlna** should share. Use this option multiple times to share more than one directory. If no directories are selected, all the shared device contents of any category (`Audio`, `Video`, `Pictures`) will be included (`/mnt/shares` = root shared dir).
@@ -448,7 +442,7 @@ Note that for each media dir path the media types can be combined together (`AV`
 
 Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit`
 
-Restart the **DLNA** server typing: `rc mediaserver start` .
+Restart the **DLNA** server typing: `rc minidlna start` .
 
 **Examples**: 
 
@@ -478,7 +472,7 @@ to add all the media files included into `/mnt/shares/U/multimedia` , type:
 
 Save the settings to `nvram `partition typing: `nvram commit` .
 
-Then restart **DLNA** server, typing: `rc mediaserver start` .
+Then restart **DLNA** server, typing: `rc minidlna start` .
 
 **Delete Media Dir**
 
@@ -492,7 +486,7 @@ Note that _no physical files/dirs are being removed from the storage devices usi
 
 Repeat the syntax for the other media dirs if needed, then save the settings to `nvram `partition typing: `nvram commit` .
 
-Then restart **DLNA** server, typing: `rc mediaserver start` .
+Then restart **DLNA** server, typing: `rc minidlna start` .
 
 **Examples**:
 
@@ -516,7 +510,7 @@ To delete `/mnt/shares/U/December`, type:
 
 Save the settings to `nvram `partition typing: `nvram commit` .
 
-Then restart **DLNA** server, typing: `rc mediaserver start` .
+Then restart **DLNA** server, typing: `rc minidlna start` .
 
 **Clear Media List**
 
@@ -524,4 +518,4 @@ Revert to default (all storage devices shared paths: `/mnt/shares`) typing: `nvr
 
 Note that _no physical files/dirs are being removed from the storage devices using this procedure_.
 
-Restart **DLNA** server, typing: `rc mediaserver start` .
+Restart **DLNA** server, typing: `rc minidlna start` .
