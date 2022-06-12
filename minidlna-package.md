@@ -150,6 +150,7 @@ Apply modifications, typing:
 ## **DLNA Server Port**
 Port used for **HTTP** (descriptions, **SOAP**, media transfer) traffic.
 Note that changing this value from the default one may brings collateral effects on some clients.
+Generally there's no need to modify the default value.
 
 **GUI**
 
